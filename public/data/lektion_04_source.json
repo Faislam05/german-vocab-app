@@ -1,0 +1,1121 @@
+{
+  "lesson": 4,
+  "title": "Lektion 4",
+  "source_pages": [
+    41,
+    42
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,- means no change",
+    "'selbst' is printed twice: under Adverbien and under Funktionswörter"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "anfangen",
+        "references": [
+          52,
+          53
+        ]
+      },
+      {
+        "text": "anziehen",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "aufhören",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "aufmachen",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "aufräumen",
+        "references": [
+          50,
+          54
+        ]
+      },
+      {
+        "text": "aufstehen",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "bedienen",
+        "references": [
+          47,
+          50
+        ]
+      },
+      {
+        "text": "beschreiben",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "bringen",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "dürfen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "duschen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "einkaufen",
+        "references": [
+          48,
+          50,
+          54
+        ]
+      },
+      {
+        "text": "einladen",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "feiern",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "fernsehen",
+        "references": [
+          47,
+          48
+        ]
+      },
+      {
+        "text": "fotografieren",
+        "references": [
+          45,
+          55
+        ]
+      },
+      {
+        "text": "frühstücken",
+        "references": [
+          47,
+          50
+        ]
+      },
+      {
+        "text": "holen",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "kontrollieren",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "können",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "messen",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "mitbringen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "mitkommen",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "müssen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "ordnen",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "Rad fahren",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "rauchen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "schlafen",
+        "references": [
+          45,
+          47,
+          48
+        ]
+      },
+      {
+        "text": "schneiden",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "schwimmen",
+        "references": [
+          45,
+          47
+        ]
+      },
+      {
+        "text": "sehen",
+        "references": [
+          47,
+          54
+        ]
+      },
+      {
+        "text": "spazieren gehen",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "stattfinden",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "stören",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "tanzen",
+        "references": [
+          45,
+          47,
+          48
+        ]
+      },
+      {
+        "text": "treffen",
+        "references": [
+          51,
+          53
+        ]
+      },
+      {
+        "text": "vergessen",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "vergleichen",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "vorbereiten",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "vorhaben",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "zeichnen",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "zuhören",
+        "references": [
+          49
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Abend",
+        "printed": "r Abend,-e",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Ansichtskarte",
+        "printed": "e Ansichtskarte,-n",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "Arbeit",
+        "printed": "e Arbeit",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "Ausflug",
+        "printed": "r Ausflug,¨-e",
+        "references": [
+          52,
+          55
+        ]
+      },
+      {
+        "text": "Bäcker",
+        "printed": "r Bäcker,-",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Bank",
+        "printed": "e Bank,-en",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Bar",
+        "printed": "e Bar,-s",
+        "references": [
+          47,
+          52
+        ]
+      },
+      {
+        "text": "Bibliothek",
+        "printed": "e Bibliothek,-en",
+        "references": [
+          47,
+          52
+        ]
+      },
+      {
+        "text": "Buch",
+        "printed": "s Buch,¨-er",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Café",
+        "printed": "s Café,-s",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Diskothek",
+        "printed": "e Diskothek,-en",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Donnerstag",
+        "printed": "r Donnerstag",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Dusche",
+        "printed": "e Dusche,-n",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "Eintritt",
+        "printed": "r Eintritt",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "Essen",
+        "printed": "s Essen",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Fernsehen",
+        "printed": "s Fernsehen",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Fieber",
+        "printed": "s Fieber",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "Film",
+        "printed": "r Film,-e",
+        "references": [
+          47,
+          54
+        ]
+      },
+      {
+        "text": "Freitag",
+        "printed": "r Freitag",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Freizeit",
+        "printed": "e Freizeit",
+        "references": [
+          50,
+          55
+        ]
+      },
+      {
+        "text": "Friseurin/Friseur",
+        "printed": "e Friseurin,-nen / r Friseur,-e",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Gast",
+        "printed": "r Gast,¨-e",
+        "references": [
+          47,
+          58
+        ]
+      },
+      {
+        "text": "Gruß",
+        "printed": "r Gruß,¨-e",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "Juli",
+        "printed": "r Juli",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Kellnerin/Kellner",
+        "printed": "e Kellnerin,-nen / r Kellner,-",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Kino",
+        "printed": "s Kino,-s",
+        "references": [
+          47,
+          54
+        ]
+      },
+      {
+        "text": "Kleid",
+        "printed": "s Kleid,-er",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Konzert",
+        "printed": "s Konzert,-e",
+        "references": [
+          52,
+          54
+        ]
+      },
+      {
+        "text": "Krankenhaus",
+        "printed": "s Krankenhaus,¨-er",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Krankenschwester",
+        "printed": "e Krankenschwester,-n",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "Lehrerin/Lehrer",
+        "printed": "e Lehrerin,-nen / r Lehrer,-",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "Mannschaft",
+        "printed": "e Mannschaft,-en",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Maschine",
+        "printed": "e Maschine,-n",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Meer",
+        "printed": "s Meer,-e",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Mensch",
+        "printed": "r Mensch,-en",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Mittag",
+        "printed": "r Mittag,-e",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Mittagessen",
+        "printed": "s Mittagessen,-",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Mittwoch",
+        "printed": "r Mittwoch",
+        "references": [
+          52,
+          54
+        ]
+      },
+      {
+        "text": "Montag",
+        "printed": "r Montag",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Musik",
+        "printed": "e Musik",
+        "references": [
+          45,
+          47
+        ]
+      },
+      {
+        "text": "Passagier",
+        "printed": "r Passagier,-e",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Pause",
+        "printed": "e Pause,-n",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Restaurant",
+        "printed": "s Restaurant,-s",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "Samstag",
+        "printed": "r Samstag",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Satz",
+        "printed": "r Satz,¨-e",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "Schild",
+        "printed": "s Schild,-er",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "Schwimmbad",
+        "printed": "s Schwimmbad,¨-er",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Situation",
+        "printed": "e Situation,-en",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "Sonnabend",
+        "printed": "r Sonnabend",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Sonnenbad",
+        "printed": "s Sonnenbad,¨-er",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Sonntag",
+        "printed": "r Sonntag",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Spaziergang",
+        "printed": "r Spaziergang,¨-e",
+        "references": [
+          47,
+          50
+        ]
+      },
+      {
+        "text": "Tanz",
+        "printed": "r Tanz,¨-e",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Torte",
+        "printed": "e Torte,-n",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "Uhrzeit",
+        "printed": "e Uhrzeit,-en",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "Verband",
+        "printed": "r Verband,¨-e",
+        "references": [
+          51
+        ]
+      },
+      {
+        "text": "Viertel",
+        "printed": "s Viertel,-",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "Vortrag",
+        "printed": "r Vortrag,¨-e",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "Wohnung",
+        "printed": "e Wohnung,-en",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "Zeitung",
+        "printed": "e Zeitung,-en",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "Zigarette",
+        "printed": "e Zigarette,-n",
+        "references": [
+          49
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "früh",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "geöffnet",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "geschlossen",
+        "references": [
+          48,
+          52
+        ]
+      },
+      {
+        "text": "herrlich",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "herzlich",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "leise",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "lieb",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "nächst-",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "nett",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "obligatorisch",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "spät",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "verboten",
+        "references": [
+          48
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "eben",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "heute",
+        "references": [
+          48,
+          52,
+          53
+        ]
+      },
+      {
+        "text": "immer",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "meistens",
+        "references": [
+          55
+        ]
+      },
+      {
+        "text": "morgen",
+        "references": [
+          52,
+          53,
+          55
+        ]
+      },
+      {
+        "text": "nie",
+        "references": [
+          54
+        ]
+      },
+      {
+        "text": "selbst",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "vielleicht",
+        "references": [
+          53
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "also",
+        "references": [
+          53
+        ]
+      },
+      {
+        "text": "auf",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "bis",
+        "references": [
+          52,
+          53
+        ]
+      },
+      {
+        "text": "gegen",
+        "references": [
+          52,
+          55
+        ]
+      },
+      {
+        "text": "jemand",
+        "references": [
+          47
+        ]
+      },
+      {
+        "text": "nach",
+        "references": [
+          52,
+          55
+        ]
+      },
+      {
+        "text": "selbst",
+        "references": [
+          48
+        ]
+      },
+      {
+        "text": "von...bis...",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "wann?",
+        "references": [
+          50
+        ]
+      },
+      {
+        "text": "warum?",
+        "references": [
+          49
+        ]
+      },
+      {
+        "text": "wie lange?",
+        "references": [
+          52
+        ]
+      },
+      {
+        "text": "zwischen",
+        "references": [
+          51
+        ]
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "text": "Achtung!",
+      "references": [
+        52
+      ]
+    },
+    {
+      "text": "Betten machen",
+      "references": [
+        51
+      ]
+    },
+    {
+      "text": "das nächste Mal",
+      "references": [
+        53
+      ]
+    },
+    {
+      "text": "frei haben",
+      "references": [
+        54
+      ]
+    },
+    {
+      "text": "Leid tun",
+      "references": [
+        53
+      ]
+    },
+    {
+      "text": "los sein",
+      "references": [
+        52
+      ]
+    },
+    {
+      "text": "Lust haben",
+      "references": [
+        53
+      ]
+    },
+    {
+      "text": "Pause machen",
+      "references": [
+        51
+      ]
+    },
+    {
+      "text": "Schön.",
+      "references": [
+        53
+      ]
+    },
+    {
+      "text": "spät sein",
+      "references": [
+        53
+      ]
+    },
+    {
+      "text": "Tschüs!",
+      "references": [
+        53
+      ]
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Modalverben",
+      "english_topic": "Modal verbs",
+      "section_reference": "§25, §35",
+      "examples": [
+        {
+          "verb": "dürfen",
+          "de": "Sie dürfen hier nicht rauchen."
+        },
+        {
+          "verb": "können",
+          "de": "Man kann hier Bücher lesen."
+        },
+        {
+          "verb": "müssen",
+          "de": "Du musst jetzt aber schlafen."
+        },
+        {
+          "verb": "möchten",
+          "de": "Ich möchte das Konzert hören."
+        }
+      ]
+    },
+    {
+      "topic": "Verben mit trennbarem Verbzusatz",
+      "english_topic": "Separable verbs",
+      "section_reference": "§27, §36",
+      "examples": [
+        {
+          "verb": "anfangen",
+          "de": "Wann fängt der Kurs an?"
+        },
+        {
+          "verb": "aufstehen",
+          "de": "Sie steht um acht Uhr auf."
+        },
+        {
+          "verb": "einkaufen",
+          "de": "Hier kaufen wir immer ein."
+        },
+        {
+          "verb": "fernsehen",
+          "de": "Sie sieht heute nicht fern."
+        },
+        {
+          "verb": "mitkommen",
+          "de": "Ich komme gern mit."
+        },
+        {
+          "verb": "stattfinden",
+          "de": "Wann findet der Ausflug statt?"
+        },
+        {
+          "verb": "vorbereiten",
+          "de": "Er bereitet das Frühstück vor."
+        },
+        {
+          "verb": "zuhören",
+          "de": "Hören Sie bitte gut zu."
+        }
+      ]
+    },
+    {
+      "topic": "Uhrzeit",
+      "english_topic": "Telling the time",
+      "section_reference": "§19",
+      "examples": [
+        {
+          "question": "Wie spät ist es? / Wie viel Uhr ist es?",
+          "answers": [
+            "Sieben Uhr.",
+            "Fünf nach sieben."
+          ]
+        },
+        {
+          "question": "Wann kommt er? / Um wie viel Uhr kommt er?",
+          "answers": [
+            "Um sieben.",
+            "Um halb acht."
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Verben mit Vokalwechsel",
+      "english_topic": "Verbs with a vowel change",
+      "section_reference": "§23",
+      "forms": {
+        "essen": [
+          "du isst",
+          "er/sie isst"
+        ],
+        "fernsehen": [
+          "du siehst fern",
+          "er/sie sieht fern"
+        ],
+        "lesen": [
+          "du liest",
+          "er/sie liest"
+        ],
+        "messen": [
+          "du misst",
+          "er/sie misst"
+        ],
+        "nehmen": [
+          "du nimmst",
+          "er/sie nimmt"
+        ],
+        "schlafen": [
+          "du schläfst",
+          "er/sie schläft"
+        ],
+        "treffen": [
+          "du triffst",
+          "er/sie trifft"
+        ]
+      }
+    }
+  ]
+}

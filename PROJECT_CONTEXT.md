@@ -74,6 +74,7 @@ Current lessons:
 | Lektion 1 | `lektion_01_enriched_with_emojis.json` | 107 | 5–6 |
 | Lektion 2 | `lektion_02_enriched_with_emojis.json` | 76 | 19–20 |
 | Lektion 3 | `lektion_03_enriched_with_emojis.json` | 138 | 33–34 (assumed, not visible in the photos) |
+| Lektion 4 | `lektion_04_enriched_with_emojis.json` | 135 | 41–42 |
 
 Each lesson also has a `lektion_XX_source.json` with exactly what is printed in the book (words, page references, article codes, expressions and grammar tables). The app does not read the source files; they are kept so the enriched files can be rebuilt or checked. (`lektion_01_enriched.json` is an older Lektion 1 version that is not used.)
 
@@ -566,7 +567,7 @@ The cards (Study and Daily review) follow a "dark word card" mockup made by the 
 - **Dark word card** (graphite), **always the same height** (210px on phones, all 321 words, both directions, before and after revealing). Every line has a fixed place, and hidden parts keep their space:
   - a thin bar in the accent colour on the left
   - line 1: the article in a filled pill + round speaker (empty when there is no article, or while the German is hidden)
-  - line 2: the word without its article, in Fraunces, **the same size for every word** (24px on phones, 30px on computers): the size at which the longest words (*Fernsehapparat*, *Waschmaschine*) still fit on one line. If longer words are added, check they fit.
+  - line 2: the word without its article, in Fraunces, **the same size for every word** (21px on phones, 30px on computers): the size at which the longest word (*Krankenschwester*, Lektion 4) still fits on one line on a small phone. It was 24px until Lektion 4. The word type and plural rows are 13px on phones so long plurals (*Krankenschwestern*) fit. **Plan:** while adding the remaining lessons, collect the words that don't fit; once all lessons are in, decide whether to shrink all words again or let only the rare long words shrink by themselves.
   - line 3: the meaning in italics, room for two lines. Only the **first meaning** is shown (`shortMeaning()`: "to hear; to listen" → "to hear"); a note in brackets or after a dash is smaller and grey ("your (informal singular)"). All meanings stay in the JSON.
   - rows: WORD TYPE and PLURAL (shown once revealed)
   - right: the level badge (`cefr`) and the emoji, big, in a picture area that fills the rest of the right side. (Later idea: own pictures from a ChatGPT sheet, since emojis fill their box differently.)

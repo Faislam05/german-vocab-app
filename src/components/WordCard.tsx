@@ -153,8 +153,9 @@ export default function WordCard({
               </div>
 
               {/* Line 2: the word. Every word has the same size: the
-                  size at which the longest word still fits on one line */}
-              <h1 className="h-9 mt-0.5 font-serif font-semibold text-2xl sm:text-3xl leading-9 whitespace-nowrap">
+                  size at which the longest word (Krankenschwester) still
+                  fits on one line on a small phone */}
+              <h1 className="h-9 mt-0.5 font-serif font-semibold text-[21px] sm:text-3xl leading-9 whitespace-nowrap">
                 {germanVisible ? (
                   <span className={`block ${revealGerman}`}>{rest}</span>
                 ) : (
@@ -186,7 +187,7 @@ export default function WordCard({
 
               {/* Rows: the word type, and the plural (N/A when there is
                   none), which shows once revealed */}
-              <dl className="mt-2 text-sm">
+              <dl className="mt-2 text-[13px] sm:text-sm">
                 <div className="flex items-baseline gap-2 py-1 border-b border-white/10">
                   <dt className="w-[66px] shrink-0 whitespace-nowrap text-[11px] font-bold uppercase tracking-wide text-white/50">
                     Word type

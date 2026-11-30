@@ -1,0 +1,4331 @@
+{
+  "schema_version": 1,
+  "lesson": 4,
+  "title": "Lektion 4",
+  "source_pages": [
+    41,
+    42
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 4 pages (41-42) and enriched for app use.",
+    "Funktionswörter from the book were given specific part-of-speech labels (preposition, pronoun, question word); 'also' is labelled adverb.",
+    "'können' and 'heute' are listed in the book again but already exist in Lektion 2, so they are left out here (kept in the source file).",
+    "'selbst' is listed twice in the book (Adverbien and Funktionswörter); it is one card here.",
+    "Paired job nouns (Friseurin/Friseur, Kellnerin/Kellner, Lehrerin/Lehrer) are separate cards, as in Lektion 1.",
+    "'nächst-' is shown as 'nächste' (the form used in 'das nächste Mal').",
+    "'Leid tun' is the book's spelling; today it is written 'leidtun' ('Es tut mir leid').",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "anfangen",
+      "display": "anfangen",
+      "part_of_speech": "verb",
+      "english": "to begin; to start",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        53
+      ],
+      "tts_text": "anfangen",
+      "image_search": "to begin",
+      "examples": [
+        {
+          "de": "Der Kurs fängt um neun Uhr an.",
+          "en": "The course starts at nine o'clock."
+        },
+        {
+          "de": "Wann fängt der Film an?",
+          "en": "When does the film start?"
+        },
+        {
+          "de": "Wir fangen jetzt an.",
+          "en": "We're starting now."
+        }
+      ],
+      "emoji": "🏁"
+    },
+    {
+      "word": "anziehen",
+      "display": "anziehen",
+      "part_of_speech": "verb",
+      "english": "to put on (clothes); to get dressed",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "anziehen",
+      "image_search": "to put on",
+      "examples": [
+        {
+          "de": "Ich ziehe das Kleid an.",
+          "en": "I'm putting on the dress."
+        },
+        {
+          "de": "Was ziehst du heute an?",
+          "en": "What are you wearing today?"
+        },
+        {
+          "de": "Zieh dich bitte an!",
+          "en": "Get dressed, please!"
+        }
+      ],
+      "emoji": "👕"
+    },
+    {
+      "word": "aufhören",
+      "display": "aufhören",
+      "part_of_speech": "verb",
+      "english": "to stop; to quit",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "aufhören",
+      "image_search": "to stop",
+      "examples": [
+        {
+          "de": "Hör bitte auf!",
+          "en": "Please stop!"
+        },
+        {
+          "de": "Er hört um fünf Uhr auf.",
+          "en": "He stops at five o'clock."
+        },
+        {
+          "de": "Ich höre mit dem Rauchen auf.",
+          "en": "I'm quitting smoking."
+        }
+      ],
+      "emoji": "🛑"
+    },
+    {
+      "word": "aufmachen",
+      "display": "aufmachen",
+      "part_of_speech": "verb",
+      "english": "to open",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "aufmachen",
+      "image_search": "to open",
+      "examples": [
+        {
+          "de": "Mach bitte das Fenster auf!",
+          "en": "Please open the window!"
+        },
+        {
+          "de": "Wann macht die Bank auf?",
+          "en": "When does the bank open?"
+        },
+        {
+          "de": "Ich mache die Tür auf.",
+          "en": "I'm opening the door."
+        }
+      ],
+      "emoji": "🚪"
+    },
+    {
+      "word": "aufräumen",
+      "display": "aufräumen",
+      "part_of_speech": "verb",
+      "english": "to tidy up",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50,
+        54
+      ],
+      "tts_text": "aufräumen",
+      "image_search": "to tidy up",
+      "examples": [
+        {
+          "de": "Ich räume die Wohnung auf.",
+          "en": "I'm tidying up the flat."
+        },
+        {
+          "de": "Räumst du heute auf?",
+          "en": "Are you tidying up today?"
+        },
+        {
+          "de": "Am Samstag räumen wir auf.",
+          "en": "On Saturday we tidy up."
+        }
+      ],
+      "emoji": "🧹"
+    },
+    {
+      "word": "aufstehen",
+      "display": "aufstehen",
+      "part_of_speech": "verb",
+      "english": "to get up",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "aufstehen",
+      "image_search": "to get up",
+      "examples": [
+        {
+          "de": "Ich stehe um sieben Uhr auf.",
+          "en": "I get up at seven o'clock."
+        },
+        {
+          "de": "Wann stehst du auf?",
+          "en": "When do you get up?"
+        },
+        {
+          "de": "Sonntags stehe ich spät auf.",
+          "en": "On Sundays I get up late."
+        }
+      ],
+      "emoji": "⏰"
+    },
+    {
+      "word": "bedienen",
+      "display": "bedienen",
+      "part_of_speech": "verb",
+      "english": "to serve (customers); to wait on",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        50
+      ],
+      "tts_text": "bedienen",
+      "image_search": "to serve",
+      "examples": [
+        {
+          "de": "Der Kellner bedient die Gäste.",
+          "en": "The waiter serves the guests."
+        },
+        {
+          "de": "Wer bedient hier?",
+          "en": "Who is serving here?"
+        },
+        {
+          "de": "Sie bedient im Café.",
+          "en": "She waits tables in the café."
+        }
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "word": "beschreiben",
+      "display": "beschreiben",
+      "part_of_speech": "verb",
+      "english": "to describe",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "beschreiben",
+      "image_search": "to describe",
+      "examples": [
+        {
+          "de": "Beschreiben Sie das Bild!",
+          "en": "Describe the picture!"
+        },
+        {
+          "de": "Kannst du die Wohnung beschreiben?",
+          "en": "Can you describe the flat?"
+        },
+        {
+          "de": "Er beschreibt seinen Tag.",
+          "en": "He describes his day."
+        }
+      ],
+      "emoji": "📝"
+    },
+    {
+      "word": "bringen",
+      "display": "bringen",
+      "part_of_speech": "verb",
+      "english": "to bring",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "bringen",
+      "image_search": "to bring",
+      "examples": [
+        {
+          "de": "Der Kellner bringt den Kaffee.",
+          "en": "The waiter brings the coffee."
+        },
+        {
+          "de": "Bringst du mir ein Glas Wasser?",
+          "en": "Will you bring me a glass of water?"
+        },
+        {
+          "de": "Ich bringe das Buch morgen.",
+          "en": "I'll bring the book tomorrow."
+        }
+      ],
+      "emoji": "🤲"
+    },
+    {
+      "word": "dürfen",
+      "display": "dürfen",
+      "part_of_speech": "verb",
+      "english": "may; to be allowed to",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "dürfen",
+      "image_search": "may",
+      "examples": [
+        {
+          "de": "Hier darf man nicht rauchen.",
+          "en": "You're not allowed to smoke here."
+        },
+        {
+          "de": "Darf ich fotografieren?",
+          "en": "May I take photos?"
+        },
+        {
+          "de": "Du darfst heute fernsehen.",
+          "en": "You may watch TV today."
+        }
+      ],
+      "emoji": "✅"
+    },
+    {
+      "word": "duschen",
+      "display": "duschen",
+      "part_of_speech": "verb",
+      "english": "to shower",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "duschen",
+      "image_search": "to shower",
+      "examples": [
+        {
+          "de": "Ich dusche jeden Morgen.",
+          "en": "I shower every morning."
+        },
+        {
+          "de": "Er duscht nach dem Sport.",
+          "en": "He showers after sport."
+        },
+        {
+          "de": "Duschst du abends?",
+          "en": "Do you shower in the evening?"
+        }
+      ],
+      "emoji": "🚿"
+    },
+    {
+      "word": "einkaufen",
+      "display": "einkaufen",
+      "part_of_speech": "verb",
+      "english": "to shop; to go shopping",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48,
+        50,
+        54
+      ],
+      "tts_text": "einkaufen",
+      "image_search": "to shop",
+      "examples": [
+        {
+          "de": "Hier kaufen wir immer ein.",
+          "en": "We always shop here."
+        },
+        {
+          "de": "Wir kaufen am Samstag ein.",
+          "en": "We go shopping on Saturday."
+        },
+        {
+          "de": "Kaufst du heute ein?",
+          "en": "Are you going shopping today?"
+        }
+      ],
+      "emoji": "🛒"
+    },
+    {
+      "word": "einladen",
+      "display": "einladen",
+      "part_of_speech": "verb",
+      "english": "to invite",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "einladen",
+      "image_search": "to invite",
+      "examples": [
+        {
+          "de": "Ich lade dich zum Essen ein.",
+          "en": "I'm inviting you for a meal."
+        },
+        {
+          "de": "Wir laden unsere Freunde ein.",
+          "en": "We're inviting our friends."
+        },
+        {
+          "de": "Er lädt sie ins Kino ein.",
+          "en": "He invites her to the cinema."
+        }
+      ],
+      "emoji": "💌"
+    },
+    {
+      "word": "feiern",
+      "display": "feiern",
+      "part_of_speech": "verb",
+      "english": "to celebrate; to party",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "feiern",
+      "image_search": "to celebrate",
+      "examples": [
+        {
+          "de": "Wir feiern am Samstag.",
+          "en": "We're celebrating on Saturday."
+        },
+        {
+          "de": "Feierst du deinen Geburtstag?",
+          "en": "Are you celebrating your birthday?"
+        },
+        {
+          "de": "Sie feiern bis morgens.",
+          "en": "They party until the morning."
+        }
+      ],
+      "emoji": "🎉"
+    },
+    {
+      "word": "fernsehen",
+      "display": "fernsehen",
+      "part_of_speech": "verb",
+      "english": "to watch TV",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        48
+      ],
+      "tts_text": "fernsehen",
+      "image_search": "to watch TV",
+      "examples": [
+        {
+          "de": "Sie sieht heute nicht fern.",
+          "en": "She isn't watching TV today."
+        },
+        {
+          "de": "Abends sehe ich fern.",
+          "en": "In the evening I watch TV."
+        },
+        {
+          "de": "Siehst du gern fern?",
+          "en": "Do you like watching TV?"
+        }
+      ],
+      "emoji": "📺"
+    },
+    {
+      "word": "fotografieren",
+      "display": "fotografieren",
+      "part_of_speech": "verb",
+      "english": "to take photos; to photograph",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        45,
+        55
+      ],
+      "tts_text": "fotografieren",
+      "image_search": "to take photos",
+      "examples": [
+        {
+          "de": "Ich fotografiere gern.",
+          "en": "I like taking photos."
+        },
+        {
+          "de": "Darf man hier fotografieren?",
+          "en": "Are you allowed to take photos here?"
+        },
+        {
+          "de": "Er fotografiert das Meer.",
+          "en": "He photographs the sea."
+        }
+      ],
+      "emoji": "📷"
+    },
+    {
+      "word": "frühstücken",
+      "display": "frühstücken",
+      "part_of_speech": "verb",
+      "english": "to have breakfast",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        50
+      ],
+      "tts_text": "frühstücken",
+      "image_search": "to have breakfast",
+      "examples": [
+        {
+          "de": "Wir frühstücken um acht Uhr.",
+          "en": "We have breakfast at eight o'clock."
+        },
+        {
+          "de": "Frühstückst du gern?",
+          "en": "Do you like having breakfast?"
+        },
+        {
+          "de": "Am Sonntag frühstücke ich lange.",
+          "en": "On Sundays I have a long breakfast."
+        }
+      ],
+      "emoji": "🥐"
+    },
+    {
+      "word": "holen",
+      "display": "holen",
+      "part_of_speech": "verb",
+      "english": "to fetch; to get",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "holen",
+      "image_search": "to fetch",
+      "examples": [
+        {
+          "de": "Ich hole Brötchen.",
+          "en": "I'm getting bread rolls."
+        },
+        {
+          "de": "Holst du bitte die Zeitung?",
+          "en": "Will you get the newspaper, please?"
+        },
+        {
+          "de": "Er holt einen Kaffee.",
+          "en": "He's getting a coffee."
+        }
+      ],
+      "emoji": "🏃"
+    },
+    {
+      "word": "kontrollieren",
+      "display": "kontrollieren",
+      "part_of_speech": "verb",
+      "english": "to check; to inspect",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "kontrollieren",
+      "image_search": "to check",
+      "examples": [
+        {
+          "de": "Er kontrolliert die Karten.",
+          "en": "He checks the tickets."
+        },
+        {
+          "de": "Bitte kontrollieren Sie die Sätze!",
+          "en": "Please check the sentences!"
+        },
+        {
+          "de": "Hier kontrolliert die Polizei.",
+          "en": "The police are checking here."
+        }
+      ],
+      "emoji": "🔍"
+    },
+    {
+      "word": "messen",
+      "display": "messen",
+      "part_of_speech": "verb",
+      "english": "to measure; to take (a temperature)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "messen",
+      "image_search": "to measure",
+      "examples": [
+        {
+          "de": "Die Krankenschwester misst Fieber.",
+          "en": "The nurse takes the temperature."
+        },
+        {
+          "de": "Ich messe das Zimmer.",
+          "en": "I'm measuring the room."
+        },
+        {
+          "de": "Misst du bitte das Fenster?",
+          "en": "Will you measure the window, please?"
+        }
+      ],
+      "emoji": "🌡️"
+    },
+    {
+      "word": "mitbringen",
+      "display": "mitbringen",
+      "part_of_speech": "verb",
+      "english": "to bring along",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "mitbringen",
+      "image_search": "to bring along",
+      "examples": [
+        {
+          "de": "Ich bringe einen Kuchen mit.",
+          "en": "I'll bring a cake."
+        },
+        {
+          "de": "Was bringst du mit?",
+          "en": "What are you bringing?"
+        },
+        {
+          "de": "Bring bitte deine Freundin mit!",
+          "en": "Bring your girlfriend along, please!"
+        }
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "word": "mitkommen",
+      "display": "mitkommen",
+      "part_of_speech": "verb",
+      "english": "to come along",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "mitkommen",
+      "image_search": "to come along",
+      "examples": [
+        {
+          "de": "Ich komme gern mit.",
+          "en": "I'd love to come along."
+        },
+        {
+          "de": "Kommst du mit ins Kino?",
+          "en": "Are you coming to the cinema with us?"
+        },
+        {
+          "de": "Er kommt heute nicht mit.",
+          "en": "He isn't coming along today."
+        }
+      ],
+      "emoji": "🚶"
+    },
+    {
+      "word": "müssen",
+      "display": "müssen",
+      "part_of_speech": "verb",
+      "english": "must; to have to",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "müssen",
+      "image_search": "must",
+      "examples": [
+        {
+          "de": "Du musst jetzt aber schlafen.",
+          "en": "But now you have to sleep."
+        },
+        {
+          "de": "Ich muss heute arbeiten.",
+          "en": "I have to work today."
+        },
+        {
+          "de": "Müssen wir das machen?",
+          "en": "Do we have to do that?"
+        }
+      ],
+      "emoji": "❗"
+    },
+    {
+      "word": "ordnen",
+      "display": "ordnen",
+      "part_of_speech": "verb",
+      "english": "to put in order; to sort",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "ordnen",
+      "image_search": "to put in order",
+      "examples": [
+        {
+          "de": "Ordnen Sie die Sätze!",
+          "en": "Put the sentences in order!"
+        },
+        {
+          "de": "Ich ordne meine Bücher.",
+          "en": "I'm sorting my books."
+        },
+        {
+          "de": "Bitte ordnen Sie die Wörter.",
+          "en": "Please put the words in order."
+        }
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "word": "Rad fahren",
+      "display": "Rad fahren",
+      "part_of_speech": "verb",
+      "english": "to cycle; to ride a bike",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "Rad fahren",
+      "image_search": "to cycle",
+      "examples": [
+        {
+          "de": "Ich fahre gern Rad.",
+          "en": "I like cycling."
+        },
+        {
+          "de": "Fährst du heute Rad?",
+          "en": "Are you cycling today?"
+        },
+        {
+          "de": "Am Sonntag fahren wir Rad.",
+          "en": "On Sunday we go cycling."
+        }
+      ],
+      "emoji": "🚲"
+    },
+    {
+      "word": "rauchen",
+      "display": "rauchen",
+      "part_of_speech": "verb",
+      "english": "to smoke",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "rauchen",
+      "image_search": "to smoke",
+      "examples": [
+        {
+          "de": "Sie dürfen hier nicht rauchen.",
+          "en": "You're not allowed to smoke here."
+        },
+        {
+          "de": "Rauchen Sie?",
+          "en": "Do you smoke?"
+        },
+        {
+          "de": "Er raucht nicht mehr.",
+          "en": "He doesn't smoke any more."
+        }
+      ],
+      "emoji": "🚬"
+    },
+    {
+      "word": "schlafen",
+      "display": "schlafen",
+      "part_of_speech": "verb",
+      "english": "to sleep",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        45,
+        47,
+        48
+      ],
+      "tts_text": "schlafen",
+      "image_search": "to sleep",
+      "examples": [
+        {
+          "de": "Das Kind schläft.",
+          "en": "The child is sleeping."
+        },
+        {
+          "de": "Ich schlafe acht Stunden.",
+          "en": "I sleep for eight hours."
+        },
+        {
+          "de": "Schläfst du schon?",
+          "en": "Are you asleep already?"
+        }
+      ],
+      "emoji": "😴"
+    },
+    {
+      "word": "schneiden",
+      "display": "schneiden",
+      "part_of_speech": "verb",
+      "english": "to cut",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "schneiden",
+      "image_search": "to cut",
+      "examples": [
+        {
+          "de": "Die Friseurin schneidet die Haare.",
+          "en": "The hairdresser cuts the hair."
+        },
+        {
+          "de": "Ich schneide das Brot.",
+          "en": "I'm cutting the bread."
+        },
+        {
+          "de": "Schneidest du die Torte?",
+          "en": "Will you cut the cake?"
+        }
+      ],
+      "emoji": "✂️"
+    },
+    {
+      "word": "schwimmen",
+      "display": "schwimmen",
+      "part_of_speech": "verb",
+      "english": "to swim",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        45,
+        47
+      ],
+      "tts_text": "schwimmen",
+      "image_search": "to swim",
+      "examples": [
+        {
+          "de": "Ich schwimme gern.",
+          "en": "I like swimming."
+        },
+        {
+          "de": "Wir schwimmen im Meer.",
+          "en": "We swim in the sea."
+        },
+        {
+          "de": "Schwimmst du jeden Tag?",
+          "en": "Do you swim every day?"
+        }
+      ],
+      "emoji": "🏊"
+    },
+    {
+      "word": "sehen",
+      "display": "sehen",
+      "part_of_speech": "verb",
+      "english": "to see; to watch",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        54
+      ],
+      "tts_text": "sehen",
+      "image_search": "to see",
+      "examples": [
+        {
+          "de": "Ich sehe einen Film.",
+          "en": "I'm watching a film."
+        },
+        {
+          "de": "Siehst du das Schild?",
+          "en": "Can you see the sign?"
+        },
+        {
+          "de": "Wir sehen uns morgen.",
+          "en": "See you tomorrow."
+        }
+      ],
+      "emoji": "👀"
+    },
+    {
+      "word": "spazieren gehen",
+      "display": "spazieren gehen",
+      "part_of_speech": "verb",
+      "english": "to go for a walk",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "spazieren gehen",
+      "image_search": "to go for a walk",
+      "examples": [
+        {
+          "de": "Wir gehen am Sonntag spazieren.",
+          "en": "We go for a walk on Sunday."
+        },
+        {
+          "de": "Gehst du gern spazieren?",
+          "en": "Do you like going for walks?"
+        },
+        {
+          "de": "Ich gehe mit dem Hund spazieren.",
+          "en": "I'm walking the dog."
+        }
+      ],
+      "emoji": "🌳"
+    },
+    {
+      "word": "stattfinden",
+      "display": "stattfinden",
+      "part_of_speech": "verb",
+      "english": "to take place",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "stattfinden",
+      "image_search": "to take place",
+      "examples": [
+        {
+          "de": "Wann findet der Ausflug statt?",
+          "en": "When does the trip take place?"
+        },
+        {
+          "de": "Das Konzert findet heute statt.",
+          "en": "The concert takes place today."
+        },
+        {
+          "de": "Wo findet die Party statt?",
+          "en": "Where is the party taking place?"
+        }
+      ],
+      "emoji": "📅"
+    },
+    {
+      "word": "stören",
+      "display": "stören",
+      "part_of_speech": "verb",
+      "english": "to disturb; to bother",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "stören",
+      "image_search": "to disturb",
+      "examples": [
+        {
+          "de": "Störe ich?",
+          "en": "Am I disturbing you?"
+        },
+        {
+          "de": "Die Musik stört mich.",
+          "en": "The music bothers me."
+        },
+        {
+          "de": "Bitte nicht stören!",
+          "en": "Please do not disturb!"
+        }
+      ],
+      "emoji": "🙉"
+    },
+    {
+      "word": "tanzen",
+      "display": "tanzen",
+      "part_of_speech": "verb",
+      "english": "to dance",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        45,
+        47,
+        48
+      ],
+      "tts_text": "tanzen",
+      "image_search": "to dance",
+      "examples": [
+        {
+          "de": "Tanzt du gern?",
+          "en": "Do you like dancing?"
+        },
+        {
+          "de": "Wir tanzen in der Diskothek.",
+          "en": "We dance at the disco."
+        },
+        {
+          "de": "Sie tanzt sehr gut.",
+          "en": "She dances very well."
+        }
+      ],
+      "emoji": "💃"
+    },
+    {
+      "word": "treffen",
+      "display": "treffen",
+      "part_of_speech": "verb",
+      "english": "to meet",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51,
+        53
+      ],
+      "tts_text": "treffen",
+      "image_search": "to meet",
+      "examples": [
+        {
+          "de": "Ich treffe meine Freunde.",
+          "en": "I'm meeting my friends."
+        },
+        {
+          "de": "Wann treffen wir uns?",
+          "en": "When shall we meet?"
+        },
+        {
+          "de": "Er trifft sie im Café.",
+          "en": "He meets her at the café."
+        }
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "word": "vergessen",
+      "display": "vergessen",
+      "part_of_speech": "verb",
+      "english": "to forget",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "vergessen",
+      "image_search": "to forget",
+      "examples": [
+        {
+          "de": "Ich vergesse immer die Uhrzeit.",
+          "en": "I always forget the time."
+        },
+        {
+          "de": "Vergiss das nicht!",
+          "en": "Don't forget that!"
+        },
+        {
+          "de": "Er vergisst seinen Schlüssel.",
+          "en": "He forgets his key."
+        }
+      ],
+      "emoji": "🤦"
+    },
+    {
+      "word": "vergleichen",
+      "display": "vergleichen",
+      "part_of_speech": "verb",
+      "english": "to compare",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "vergleichen",
+      "image_search": "to compare",
+      "examples": [
+        {
+          "de": "Vergleichen Sie die Bilder!",
+          "en": "Compare the pictures!"
+        },
+        {
+          "de": "Wir vergleichen die Preise.",
+          "en": "We compare the prices."
+        },
+        {
+          "de": "Ich vergleiche die Sätze.",
+          "en": "I'm comparing the sentences."
+        }
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "word": "vorbereiten",
+      "display": "vorbereiten",
+      "part_of_speech": "verb",
+      "english": "to prepare",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "vorbereiten",
+      "image_search": "to prepare",
+      "examples": [
+        {
+          "de": "Er bereitet das Frühstück vor.",
+          "en": "He's preparing breakfast."
+        },
+        {
+          "de": "Ich bereite den Vortrag vor.",
+          "en": "I'm preparing the talk."
+        },
+        {
+          "de": "Wir bereiten die Party vor.",
+          "en": "We're preparing the party."
+        }
+      ],
+      "emoji": "📋"
+    },
+    {
+      "word": "vorhaben",
+      "display": "vorhaben",
+      "part_of_speech": "verb",
+      "english": "to plan; to have planned",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "vorhaben",
+      "image_search": "to plan",
+      "examples": [
+        {
+          "de": "Was hast du heute Abend vor?",
+          "en": "What are you doing this evening?"
+        },
+        {
+          "de": "Ich habe morgen nichts vor.",
+          "en": "I have no plans tomorrow."
+        },
+        {
+          "de": "Hast du am Samstag etwas vor?",
+          "en": "Do you have plans on Saturday?"
+        }
+      ],
+      "emoji": "🗓️"
+    },
+    {
+      "word": "zeichnen",
+      "display": "zeichnen",
+      "part_of_speech": "verb",
+      "english": "to draw",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "zeichnen",
+      "image_search": "to draw",
+      "examples": [
+        {
+          "de": "Ich zeichne ein Bild.",
+          "en": "I'm drawing a picture."
+        },
+        {
+          "de": "Zeichnest du gern?",
+          "en": "Do you like drawing?"
+        },
+        {
+          "de": "Das Kind zeichnet ein Haus.",
+          "en": "The child is drawing a house."
+        }
+      ],
+      "emoji": "✏️"
+    },
+    {
+      "word": "zuhören",
+      "display": "zuhören",
+      "part_of_speech": "verb",
+      "english": "to listen",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "zuhören",
+      "image_search": "to listen",
+      "examples": [
+        {
+          "de": "Hören Sie bitte gut zu!",
+          "en": "Please listen carefully!"
+        },
+        {
+          "de": "Ich höre dir zu.",
+          "en": "I'm listening to you."
+        },
+        {
+          "de": "Er hört nie zu.",
+          "en": "He never listens."
+        }
+      ],
+      "emoji": "👂"
+    },
+    {
+      "word": "Abend",
+      "display": "der Abend",
+      "part_of_speech": "noun",
+      "english": "evening",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "der Abend",
+      "image_search": "evening sky",
+      "examples": [
+        {
+          "de": "Guten Abend!",
+          "en": "Good evening!"
+        },
+        {
+          "de": "Was machst du heute Abend?",
+          "en": "What are you doing this evening?"
+        },
+        {
+          "de": "Der Abend ist herrlich.",
+          "en": "The evening is wonderful."
+        }
+      ],
+      "emoji": "🌆",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Abende",
+      "source_text": "r Abend,-e"
+    },
+    {
+      "word": "Ansichtskarte",
+      "display": "die Ansichtskarte",
+      "part_of_speech": "noun",
+      "english": "picture postcard",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "die Ansichtskarte",
+      "image_search": "picture postcard",
+      "examples": [
+        {
+          "de": "Ich schreibe eine Ansichtskarte.",
+          "en": "I'm writing a postcard."
+        },
+        {
+          "de": "Die Ansichtskarte ist aus Berlin.",
+          "en": "The postcard is from Berlin."
+        },
+        {
+          "de": "Schreibst du mir eine Ansichtskarte?",
+          "en": "Will you write me a postcard?"
+        }
+      ],
+      "emoji": "🏞️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ansichtskarten",
+      "source_text": "e Ansichtskarte,-n"
+    },
+    {
+      "word": "Arbeit",
+      "display": "die Arbeit",
+      "part_of_speech": "noun",
+      "english": "work; job",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "die Arbeit",
+      "image_search": "office work",
+      "examples": [
+        {
+          "de": "Ich gehe zur Arbeit.",
+          "en": "I'm going to work."
+        },
+        {
+          "de": "Die Arbeit macht Spaß.",
+          "en": "The work is fun."
+        },
+        {
+          "de": "Nach der Arbeit gehe ich schwimmen.",
+          "en": "After work I go swimming."
+        }
+      ],
+      "emoji": "💼",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Arbeit"
+    },
+    {
+      "word": "Ausflug",
+      "display": "der Ausflug",
+      "part_of_speech": "noun",
+      "english": "trip; outing",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        55
+      ],
+      "tts_text": "der Ausflug",
+      "image_search": "day trip",
+      "examples": [
+        {
+          "de": "Wir machen einen Ausflug.",
+          "en": "We're going on a trip."
+        },
+        {
+          "de": "Der Ausflug findet am Samstag statt.",
+          "en": "The trip takes place on Saturday."
+        },
+        {
+          "de": "Kommst du mit zum Ausflug?",
+          "en": "Are you coming on the trip?"
+        }
+      ],
+      "emoji": "🚌",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ausflüge",
+      "source_text": "r Ausflug,¨-e"
+    },
+    {
+      "word": "Bäcker",
+      "display": "der Bäcker",
+      "part_of_speech": "noun",
+      "english": "baker",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "der Bäcker",
+      "image_search": "baker",
+      "examples": [
+        {
+          "de": "Der Bäcker backt Brot.",
+          "en": "The baker bakes bread."
+        },
+        {
+          "de": "Ich gehe zum Bäcker.",
+          "en": "I'm going to the baker's."
+        },
+        {
+          "de": "Der Bäcker steht früh auf.",
+          "en": "The baker gets up early."
+        }
+      ],
+      "emoji": "🥖",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bäcker",
+      "source_text": "r Bäcker,-"
+    },
+    {
+      "word": "Bank",
+      "display": "die Bank",
+      "part_of_speech": "noun",
+      "english": "bank (for money)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "die Bank",
+      "image_search": "bank building",
+      "examples": [
+        {
+          "de": "Die Bank ist heute geschlossen.",
+          "en": "The bank is closed today."
+        },
+        {
+          "de": "Er arbeitet bei der Bank.",
+          "en": "He works at the bank."
+        },
+        {
+          "de": "Wann macht die Bank auf?",
+          "en": "When does the bank open?"
+        }
+      ],
+      "emoji": "🏦",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Banken",
+      "source_text": "e Bank,-en"
+    },
+    {
+      "word": "Bar",
+      "display": "die Bar",
+      "part_of_speech": "noun",
+      "english": "bar",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        52
+      ],
+      "tts_text": "die Bar",
+      "image_search": "cocktail bar",
+      "examples": [
+        {
+          "de": "Wir treffen uns in der Bar.",
+          "en": "We're meeting in the bar."
+        },
+        {
+          "de": "Die Bar ist bis zwei Uhr geöffnet.",
+          "en": "The bar is open until two o'clock."
+        },
+        {
+          "de": "Sie arbeitet in einer Bar.",
+          "en": "She works in a bar."
+        }
+      ],
+      "emoji": "🍸",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bars",
+      "source_text": "e Bar,-s"
+    },
+    {
+      "word": "Bibliothek",
+      "display": "die Bibliothek",
+      "part_of_speech": "noun",
+      "english": "library",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        52
+      ],
+      "tts_text": "die Bibliothek",
+      "image_search": "library",
+      "examples": [
+        {
+          "de": "Ich lese in der Bibliothek.",
+          "en": "I read in the library."
+        },
+        {
+          "de": "Die Bibliothek ist am Sonntag geschlossen.",
+          "en": "The library is closed on Sunday."
+        },
+        {
+          "de": "In der Bibliothek muss man leise sein.",
+          "en": "You have to be quiet in the library."
+        }
+      ],
+      "emoji": "📚",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bibliotheken",
+      "source_text": "e Bibliothek,-en"
+    },
+    {
+      "word": "Buch",
+      "display": "das Buch",
+      "part_of_speech": "noun",
+      "english": "book",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "das Buch",
+      "image_search": "book",
+      "examples": [
+        {
+          "de": "Ich lese ein Buch.",
+          "en": "I'm reading a book."
+        },
+        {
+          "de": "Das Buch ist sehr gut.",
+          "en": "The book is very good."
+        },
+        {
+          "de": "Er bringt die Bücher in die Bibliothek.",
+          "en": "He takes the books to the library."
+        }
+      ],
+      "emoji": "📖",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Bücher",
+      "source_text": "s Buch,¨-er"
+    },
+    {
+      "word": "Café",
+      "display": "das Café",
+      "part_of_speech": "noun",
+      "english": "café",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "das Café",
+      "image_search": "café",
+      "examples": [
+        {
+          "de": "Wir treffen uns im Café.",
+          "en": "We're meeting at the café."
+        },
+        {
+          "de": "Das Café ist sehr nett.",
+          "en": "The café is very nice."
+        },
+        {
+          "de": "Im Café trinke ich Kaffee.",
+          "en": "At the café I drink coffee."
+        }
+      ],
+      "emoji": "☕",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Cafés",
+      "source_text": "s Café,-s"
+    },
+    {
+      "word": "Diskothek",
+      "display": "die Diskothek",
+      "part_of_speech": "noun",
+      "english": "disco; nightclub",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "die Diskothek",
+      "image_search": "disco",
+      "examples": [
+        {
+          "de": "Wir gehen in die Diskothek.",
+          "en": "We're going to the disco."
+        },
+        {
+          "de": "In der Diskothek tanzen wir.",
+          "en": "We dance at the disco."
+        },
+        {
+          "de": "Die Diskothek macht um zehn Uhr auf.",
+          "en": "The disco opens at ten o'clock."
+        }
+      ],
+      "emoji": "🪩",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Diskotheken",
+      "source_text": "e Diskothek,-en"
+    },
+    {
+      "word": "Donnerstag",
+      "display": "der Donnerstag",
+      "part_of_speech": "noun",
+      "english": "Thursday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Donnerstag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Donnerstag habe ich frei.",
+          "en": "I'm off on Thursday."
+        },
+        {
+          "de": "Der Kurs ist am Donnerstag.",
+          "en": "The course is on Thursday."
+        },
+        {
+          "de": "Bis Donnerstag!",
+          "en": "See you on Thursday!"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Donnerstag"
+    },
+    {
+      "word": "Dusche",
+      "display": "die Dusche",
+      "part_of_speech": "noun",
+      "english": "shower",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "die Dusche",
+      "image_search": "shower",
+      "examples": [
+        {
+          "de": "Die Dusche ist kaputt.",
+          "en": "The shower is broken."
+        },
+        {
+          "de": "Ich bin unter der Dusche.",
+          "en": "I'm in the shower."
+        },
+        {
+          "de": "Die Wohnung hat eine Dusche.",
+          "en": "The flat has a shower."
+        }
+      ],
+      "emoji": "🚿",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Duschen",
+      "source_text": "e Dusche,-n"
+    },
+    {
+      "word": "Eintritt",
+      "display": "der Eintritt",
+      "part_of_speech": "noun",
+      "english": "admission; entry",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "der Eintritt",
+      "image_search": "entrance ticket",
+      "examples": [
+        {
+          "de": "Der Eintritt ist frei.",
+          "en": "Admission is free."
+        },
+        {
+          "de": "Was kostet der Eintritt?",
+          "en": "How much is admission?"
+        },
+        {
+          "de": "Eintritt verboten!",
+          "en": "No entry!"
+        }
+      ],
+      "emoji": "🎟️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Eintritt"
+    },
+    {
+      "word": "Essen",
+      "display": "das Essen",
+      "part_of_speech": "noun",
+      "english": "food; meal",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "das Essen",
+      "image_search": "meal on a table",
+      "examples": [
+        {
+          "de": "Das Essen ist fertig.",
+          "en": "The food is ready."
+        },
+        {
+          "de": "Das Essen schmeckt herrlich.",
+          "en": "The meal tastes wonderful."
+        },
+        {
+          "de": "Wir laden euch zum Essen ein.",
+          "en": "We're inviting you for a meal."
+        }
+      ],
+      "emoji": "🍲",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Essen"
+    },
+    {
+      "word": "Fernsehen",
+      "display": "das Fernsehen",
+      "part_of_speech": "noun",
+      "english": "television; TV",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "das Fernsehen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Was gibt es heute im Fernsehen?",
+          "en": "What's on TV today?"
+        },
+        {
+          "de": "Im Fernsehen kommt ein Film.",
+          "en": "There's a film on TV."
+        },
+        {
+          "de": "Das Fernsehen ist heute langweilig.",
+          "en": "TV is boring today."
+        }
+      ],
+      "emoji": "📺",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Fernsehen"
+    },
+    {
+      "word": "Fieber",
+      "display": "das Fieber",
+      "part_of_speech": "noun",
+      "english": "fever; temperature",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "das Fieber",
+      "image_search": "thermometer",
+      "examples": [
+        {
+          "de": "Das Kind hat Fieber.",
+          "en": "The child has a temperature."
+        },
+        {
+          "de": "Die Krankenschwester misst Fieber.",
+          "en": "The nurse takes the temperature."
+        },
+        {
+          "de": "Hast du Fieber?",
+          "en": "Do you have a fever?"
+        }
+      ],
+      "emoji": "🤒",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Fieber"
+    },
+    {
+      "word": "Film",
+      "display": "der Film",
+      "part_of_speech": "noun",
+      "english": "film; movie",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        54
+      ],
+      "tts_text": "der Film",
+      "image_search": "cinema film",
+      "examples": [
+        {
+          "de": "Der Film fängt um acht Uhr an.",
+          "en": "The film starts at eight o'clock."
+        },
+        {
+          "de": "Wir sehen einen Film.",
+          "en": "We're watching a film."
+        },
+        {
+          "de": "Der Film ist herrlich.",
+          "en": "The film is wonderful."
+        }
+      ],
+      "emoji": "🎬",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Filme",
+      "source_text": "r Film,-e"
+    },
+    {
+      "word": "Freitag",
+      "display": "der Freitag",
+      "part_of_speech": "noun",
+      "english": "Friday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Freitag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Freitag gehen wir ins Kino.",
+          "en": "On Friday we're going to the cinema."
+        },
+        {
+          "de": "Freitag habe ich frei.",
+          "en": "I'm off on Friday."
+        },
+        {
+          "de": "Bis Freitag!",
+          "en": "See you on Friday!"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Freitag"
+    },
+    {
+      "word": "Freizeit",
+      "display": "die Freizeit",
+      "part_of_speech": "noun",
+      "english": "free time; leisure time",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50,
+        55
+      ],
+      "tts_text": "die Freizeit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Was machst du in der Freizeit?",
+          "en": "What do you do in your free time?"
+        },
+        {
+          "de": "In der Freizeit schwimme ich.",
+          "en": "In my free time I swim."
+        },
+        {
+          "de": "Ich habe heute keine Freizeit.",
+          "en": "I have no free time today."
+        }
+      ],
+      "emoji": "🎨",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Freizeit"
+    },
+    {
+      "word": "Friseurin",
+      "display": "die Friseurin",
+      "part_of_speech": "noun",
+      "english": "female hairdresser",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "die Friseurin",
+      "image_search": "female hairdresser",
+      "examples": [
+        {
+          "de": "Die Friseurin schneidet die Haare.",
+          "en": "The hairdresser cuts the hair."
+        },
+        {
+          "de": "Sie ist Friseurin.",
+          "en": "She's a hairdresser."
+        },
+        {
+          "de": "Die Friseurin ist sehr nett.",
+          "en": "The hairdresser is very nice."
+        }
+      ],
+      "emoji": "💇",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Friseurinnen",
+      "source_text": "e Friseurin,-nen / r Friseur,-e"
+    },
+    {
+      "word": "Friseur",
+      "display": "der Friseur",
+      "part_of_speech": "noun",
+      "english": "male hairdresser",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "der Friseur",
+      "image_search": "barber",
+      "examples": [
+        {
+          "de": "Er ist Friseur.",
+          "en": "He's a hairdresser."
+        },
+        {
+          "de": "Ich gehe zum Friseur.",
+          "en": "I'm going to the hairdresser's."
+        },
+        {
+          "de": "Der Friseur arbeitet am Samstag.",
+          "en": "The hairdresser works on Saturday."
+        }
+      ],
+      "emoji": "💈",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Friseure",
+      "source_text": "e Friseurin,-nen / r Friseur,-e"
+    },
+    {
+      "word": "Gast",
+      "display": "der Gast",
+      "part_of_speech": "noun",
+      "english": "guest",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        58
+      ],
+      "tts_text": "der Gast",
+      "image_search": "restaurant guests",
+      "examples": [
+        {
+          "de": "Der Gast bestellt einen Kaffee.",
+          "en": "The guest orders a coffee."
+        },
+        {
+          "de": "Wir haben heute Gäste.",
+          "en": "We have guests today."
+        },
+        {
+          "de": "Der Kellner bedient die Gäste.",
+          "en": "The waiter serves the guests."
+        }
+      ],
+      "emoji": "🙋",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gäste",
+      "source_text": "r Gast,¨-e"
+    },
+    {
+      "word": "Gruß",
+      "display": "der Gruß",
+      "part_of_speech": "noun",
+      "english": "greeting",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "der Gruß",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Viele Grüße aus Berlin!",
+          "en": "Greetings from Berlin!"
+        },
+        {
+          "de": "Herzliche Grüße!",
+          "en": "Best wishes!"
+        },
+        {
+          "de": "Einen Gruß an deine Mutter!",
+          "en": "Say hello to your mother!"
+        }
+      ],
+      "emoji": "👋",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Grüße",
+      "source_text": "r Gruß,¨-e"
+    },
+    {
+      "word": "Juli",
+      "display": "der Juli",
+      "part_of_speech": "noun",
+      "english": "July",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Juli",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Juli fahren wir ans Meer.",
+          "en": "In July we're going to the sea."
+        },
+        {
+          "de": "Der Ausflug ist im Juli.",
+          "en": "The trip is in July."
+        },
+        {
+          "de": "Im Juli ist es warm.",
+          "en": "It's warm in July."
+        }
+      ],
+      "emoji": "☀️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Juli"
+    },
+    {
+      "word": "Kellnerin",
+      "display": "die Kellnerin",
+      "part_of_speech": "noun",
+      "english": "waitress",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "die Kellnerin",
+      "image_search": "waitress",
+      "examples": [
+        {
+          "de": "Die Kellnerin bringt das Essen.",
+          "en": "The waitress brings the food."
+        },
+        {
+          "de": "Sie ist Kellnerin.",
+          "en": "She's a waitress."
+        },
+        {
+          "de": "Die Kellnerin bedient die Gäste.",
+          "en": "The waitress serves the guests."
+        }
+      ],
+      "emoji": "🍽️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kellnerinnen",
+      "source_text": "e Kellnerin,-nen / r Kellner,-"
+    },
+    {
+      "word": "Kellner",
+      "display": "der Kellner",
+      "part_of_speech": "noun",
+      "english": "waiter",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "der Kellner",
+      "image_search": "waiter",
+      "examples": [
+        {
+          "de": "Er ist Kellner.",
+          "en": "He's a waiter."
+        },
+        {
+          "de": "Der Kellner bringt die Rechnung.",
+          "en": "The waiter brings the bill."
+        },
+        {
+          "de": "Der Kellner ist sehr nett.",
+          "en": "The waiter is very nice."
+        }
+      ],
+      "emoji": "🤵",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kellner",
+      "source_text": "e Kellnerin,-nen / r Kellner,-"
+    },
+    {
+      "word": "Kino",
+      "display": "das Kino",
+      "part_of_speech": "noun",
+      "english": "cinema",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        54
+      ],
+      "tts_text": "das Kino",
+      "image_search": "cinema",
+      "examples": [
+        {
+          "de": "Wir gehen ins Kino.",
+          "en": "We're going to the cinema."
+        },
+        {
+          "de": "Das Kino ist heute geschlossen.",
+          "en": "The cinema is closed today."
+        },
+        {
+          "de": "Was läuft im Kino?",
+          "en": "What's on at the cinema?"
+        }
+      ],
+      "emoji": "🍿",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kinos",
+      "source_text": "s Kino,-s"
+    },
+    {
+      "word": "Kleid",
+      "display": "das Kleid",
+      "part_of_speech": "noun",
+      "english": "dress",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "das Kleid",
+      "image_search": "dress",
+      "examples": [
+        {
+          "de": "Das Kleid ist schön.",
+          "en": "The dress is beautiful."
+        },
+        {
+          "de": "Sie zieht ein Kleid an.",
+          "en": "She's putting on a dress."
+        },
+        {
+          "de": "Wie viel kostet das Kleid?",
+          "en": "How much is the dress?"
+        }
+      ],
+      "emoji": "👗",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Kleider",
+      "source_text": "s Kleid,-er"
+    },
+    {
+      "word": "Konzert",
+      "display": "das Konzert",
+      "part_of_speech": "noun",
+      "english": "concert",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        54
+      ],
+      "tts_text": "das Konzert",
+      "image_search": "concert",
+      "examples": [
+        {
+          "de": "Das Konzert fängt um acht an.",
+          "en": "The concert starts at eight."
+        },
+        {
+          "de": "Ich möchte das Konzert hören.",
+          "en": "I'd like to hear the concert."
+        },
+        {
+          "de": "Kommst du mit ins Konzert?",
+          "en": "Are you coming to the concert?"
+        }
+      ],
+      "emoji": "🎻",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Konzerte",
+      "source_text": "s Konzert,-e"
+    },
+    {
+      "word": "Krankenhaus",
+      "display": "das Krankenhaus",
+      "part_of_speech": "noun",
+      "english": "hospital",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "das Krankenhaus",
+      "image_search": "hospital",
+      "examples": [
+        {
+          "de": "Er arbeitet im Krankenhaus.",
+          "en": "He works at the hospital."
+        },
+        {
+          "de": "Sie ist im Krankenhaus.",
+          "en": "She's in hospital."
+        },
+        {
+          "de": "Das Krankenhaus ist groß.",
+          "en": "The hospital is big."
+        }
+      ],
+      "emoji": "🏥",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Krankenhäuser",
+      "source_text": "s Krankenhaus,¨-er"
+    },
+    {
+      "word": "Krankenschwester",
+      "display": "die Krankenschwester",
+      "part_of_speech": "noun",
+      "english": "nurse",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "die Krankenschwester",
+      "image_search": "nurse",
+      "examples": [
+        {
+          "de": "Die Krankenschwester misst Fieber.",
+          "en": "The nurse takes the temperature."
+        },
+        {
+          "de": "Sie ist Krankenschwester.",
+          "en": "She's a nurse."
+        },
+        {
+          "de": "Die Krankenschwester arbeitet im Krankenhaus.",
+          "en": "The nurse works at the hospital."
+        }
+      ],
+      "emoji": "🧑‍⚕️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Krankenschwestern",
+      "source_text": "e Krankenschwester,-n"
+    },
+    {
+      "word": "Lehrerin",
+      "display": "die Lehrerin",
+      "part_of_speech": "noun",
+      "english": "female teacher",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "die Lehrerin",
+      "image_search": "female teacher",
+      "examples": [
+        {
+          "de": "Sie ist Lehrerin.",
+          "en": "She's a teacher."
+        },
+        {
+          "de": "Die Lehrerin ist sehr nett.",
+          "en": "The teacher is very nice."
+        },
+        {
+          "de": "Die Lehrerin beschreibt das Bild.",
+          "en": "The teacher describes the picture."
+        }
+      ],
+      "emoji": "👩‍🏫",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Lehrerinnen",
+      "source_text": "e Lehrerin,-nen / r Lehrer,-"
+    },
+    {
+      "word": "Lehrer",
+      "display": "der Lehrer",
+      "part_of_speech": "noun",
+      "english": "male teacher",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "der Lehrer",
+      "image_search": "male teacher",
+      "examples": [
+        {
+          "de": "Er ist Lehrer.",
+          "en": "He's a teacher."
+        },
+        {
+          "de": "Der Lehrer kontrolliert die Sätze.",
+          "en": "The teacher checks the sentences."
+        },
+        {
+          "de": "Hören Sie bitte dem Lehrer zu!",
+          "en": "Please listen to the teacher!"
+        }
+      ],
+      "emoji": "👨‍🏫",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Lehrer",
+      "source_text": "e Lehrerin,-nen / r Lehrer,-"
+    },
+    {
+      "word": "Mannschaft",
+      "display": "die Mannschaft",
+      "part_of_speech": "noun",
+      "english": "team",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "die Mannschaft",
+      "image_search": "football team",
+      "examples": [
+        {
+          "de": "Unsere Mannschaft spielt heute.",
+          "en": "Our team is playing today."
+        },
+        {
+          "de": "Die Mannschaft trifft sich am Montag.",
+          "en": "The team meets on Monday."
+        },
+        {
+          "de": "Welche Mannschaft gewinnt?",
+          "en": "Which team is winning?"
+        }
+      ],
+      "emoji": "⚽",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mannschaften",
+      "source_text": "e Mannschaft,-en"
+    },
+    {
+      "word": "Maschine",
+      "display": "die Maschine",
+      "part_of_speech": "noun",
+      "english": "machine",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "die Maschine",
+      "image_search": "machine",
+      "examples": [
+        {
+          "de": "Die Maschine ist kaputt.",
+          "en": "The machine is broken."
+        },
+        {
+          "de": "Er kontrolliert die Maschine.",
+          "en": "He checks the machine."
+        },
+        {
+          "de": "Die Maschine ist neu.",
+          "en": "The machine is new."
+        }
+      ],
+      "emoji": "⚙️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Maschinen",
+      "source_text": "e Maschine,-n",
+      "review_note": "Page 47 has several job pictures (Passagier, kontrollieren); 'Maschine' may mean an aircraft here ('die Maschine nach Berlin'). Check the meaning on page 47."
+    },
+    {
+      "word": "Meer",
+      "display": "das Meer",
+      "part_of_speech": "noun",
+      "english": "sea",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "das Meer",
+      "image_search": "sea",
+      "examples": [
+        {
+          "de": "Wir fahren ans Meer.",
+          "en": "We're going to the sea."
+        },
+        {
+          "de": "Das Meer ist herrlich.",
+          "en": "The sea is wonderful."
+        },
+        {
+          "de": "Ich schwimme im Meer.",
+          "en": "I swim in the sea."
+        }
+      ],
+      "emoji": "🌊",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Meere",
+      "source_text": "s Meer,-e"
+    },
+    {
+      "word": "Mensch",
+      "display": "der Mensch",
+      "part_of_speech": "noun",
+      "english": "person; human being",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "der Mensch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist ein netter Mensch.",
+          "en": "He's a nice person."
+        },
+        {
+          "de": "Im Café sind viele Menschen.",
+          "en": "There are many people in the café."
+        },
+        {
+          "de": "Alle Menschen brauchen Freizeit.",
+          "en": "All people need free time."
+        }
+      ],
+      "emoji": "🧑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Menschen",
+      "source_text": "r Mensch,-en"
+    },
+    {
+      "word": "Mittag",
+      "display": "der Mittag",
+      "part_of_speech": "noun",
+      "english": "midday; noon",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "der Mittag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es ist schon Mittag.",
+          "en": "It's already midday."
+        },
+        {
+          "de": "Wir treffen uns am Mittag.",
+          "en": "We're meeting at midday."
+        },
+        {
+          "de": "Am Mittag mache ich Pause.",
+          "en": "At noon I take a break."
+        }
+      ],
+      "emoji": "🕛",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mittage",
+      "source_text": "r Mittag,-e"
+    },
+    {
+      "word": "Mittagessen",
+      "display": "das Mittagessen",
+      "part_of_speech": "noun",
+      "english": "lunch",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "das Mittagessen",
+      "image_search": "lunch",
+      "examples": [
+        {
+          "de": "Das Mittagessen ist fertig.",
+          "en": "Lunch is ready."
+        },
+        {
+          "de": "Was gibt es zum Mittagessen?",
+          "en": "What's for lunch?"
+        },
+        {
+          "de": "Nach dem Mittagessen mache ich Pause.",
+          "en": "After lunch I take a break."
+        }
+      ],
+      "emoji": "🥗",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Mittagessen",
+      "source_text": "s Mittagessen,-"
+    },
+    {
+      "word": "Mittwoch",
+      "display": "der Mittwoch",
+      "part_of_speech": "noun",
+      "english": "Wednesday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        54
+      ],
+      "tts_text": "der Mittwoch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Mittwoch gehe ich schwimmen.",
+          "en": "On Wednesday I go swimming."
+        },
+        {
+          "de": "Das Konzert ist am Mittwoch.",
+          "en": "The concert is on Wednesday."
+        },
+        {
+          "de": "Bis Mittwoch!",
+          "en": "See you on Wednesday!"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Mittwoch"
+    },
+    {
+      "word": "Montag",
+      "display": "der Montag",
+      "part_of_speech": "noun",
+      "english": "Monday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Montag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Montag arbeite ich.",
+          "en": "On Monday I work."
+        },
+        {
+          "de": "Der Kurs fängt am Montag an.",
+          "en": "The course starts on Monday."
+        },
+        {
+          "de": "Montags ist das Kino geschlossen.",
+          "en": "The cinema is closed on Mondays."
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Montag"
+    },
+    {
+      "word": "Musik",
+      "display": "die Musik",
+      "part_of_speech": "noun",
+      "english": "music",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        45,
+        47
+      ],
+      "tts_text": "die Musik",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich höre gern Musik.",
+          "en": "I like listening to music."
+        },
+        {
+          "de": "Die Musik ist zu laut.",
+          "en": "The music is too loud."
+        },
+        {
+          "de": "Wir tanzen zur Musik.",
+          "en": "We dance to the music."
+        }
+      ],
+      "emoji": "🎵",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Musik"
+    },
+    {
+      "word": "Passagier",
+      "display": "der Passagier",
+      "part_of_speech": "noun",
+      "english": "passenger",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "der Passagier",
+      "image_search": "plane passengers",
+      "examples": [
+        {
+          "de": "Die Passagiere warten.",
+          "en": "The passengers are waiting."
+        },
+        {
+          "de": "Der Passagier hat eine Karte.",
+          "en": "The passenger has a ticket."
+        },
+        {
+          "de": "Wie viele Passagiere sind da?",
+          "en": "How many passengers are there?"
+        }
+      ],
+      "emoji": "✈️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Passagiere",
+      "source_text": "r Passagier,-e"
+    },
+    {
+      "word": "Pause",
+      "display": "die Pause",
+      "part_of_speech": "noun",
+      "english": "break",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "die Pause",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir machen eine Pause.",
+          "en": "We're taking a break."
+        },
+        {
+          "de": "Die Pause ist um zwölf Uhr.",
+          "en": "The break is at twelve o'clock."
+        },
+        {
+          "de": "Die Pause dauert zehn Minuten.",
+          "en": "The break lasts ten minutes."
+        }
+      ],
+      "emoji": "⏸️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pausen",
+      "source_text": "e Pause,-n"
+    },
+    {
+      "word": "Restaurant",
+      "display": "das Restaurant",
+      "part_of_speech": "noun",
+      "english": "restaurant",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "das Restaurant",
+      "image_search": "restaurant",
+      "examples": [
+        {
+          "de": "Wir essen im Restaurant.",
+          "en": "We're eating at the restaurant."
+        },
+        {
+          "de": "Das Restaurant ist sehr gut.",
+          "en": "The restaurant is very good."
+        },
+        {
+          "de": "Das Restaurant ist am Montag geschlossen.",
+          "en": "The restaurant is closed on Monday."
+        }
+      ],
+      "emoji": "🍴",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Restaurants",
+      "source_text": "s Restaurant,-s"
+    },
+    {
+      "word": "Samstag",
+      "display": "der Samstag",
+      "part_of_speech": "noun",
+      "english": "Saturday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Samstag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Samstag kaufe ich ein.",
+          "en": "On Saturday I go shopping."
+        },
+        {
+          "de": "Samstag habe ich frei.",
+          "en": "I'm off on Saturday."
+        },
+        {
+          "de": "Was machst du am Samstag?",
+          "en": "What are you doing on Saturday?"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Samstag"
+    },
+    {
+      "word": "Satz",
+      "display": "der Satz",
+      "part_of_speech": "noun",
+      "english": "sentence",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "der Satz",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Lesen Sie den Satz!",
+          "en": "Read the sentence!"
+        },
+        {
+          "de": "Der Satz ist richtig.",
+          "en": "The sentence is correct."
+        },
+        {
+          "de": "Ordnen Sie die Sätze!",
+          "en": "Put the sentences in order!"
+        }
+      ],
+      "emoji": "💬",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sätze",
+      "source_text": "r Satz,¨-e"
+    },
+    {
+      "word": "Schild",
+      "display": "das Schild",
+      "part_of_speech": "noun",
+      "english": "sign",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "das Schild",
+      "image_search": "sign",
+      "examples": [
+        {
+          "de": "Auf dem Schild steht: Rauchen verboten.",
+          "en": "The sign says: no smoking."
+        },
+        {
+          "de": "Siehst du das Schild?",
+          "en": "Do you see the sign?"
+        },
+        {
+          "de": "Was steht auf dem Schild?",
+          "en": "What does the sign say?"
+        }
+      ],
+      "emoji": "🪧",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schilder",
+      "source_text": "s Schild,-er"
+    },
+    {
+      "word": "Schwimmbad",
+      "display": "das Schwimmbad",
+      "part_of_speech": "noun",
+      "english": "swimming pool",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "das Schwimmbad",
+      "image_search": "swimming pool",
+      "examples": [
+        {
+          "de": "Wir gehen ins Schwimmbad.",
+          "en": "We're going to the swimming pool."
+        },
+        {
+          "de": "Das Schwimmbad ist geöffnet.",
+          "en": "The swimming pool is open."
+        },
+        {
+          "de": "Im Schwimmbad ist es heute voll.",
+          "en": "The pool is crowded today."
+        }
+      ],
+      "emoji": "🏊",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schwimmbäder",
+      "source_text": "s Schwimmbad,¨-er"
+    },
+    {
+      "word": "Situation",
+      "display": "die Situation",
+      "part_of_speech": "noun",
+      "english": "situation",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "die Situation",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Beschreiben Sie die Situation!",
+          "en": "Describe the situation!"
+        },
+        {
+          "de": "Die Situation ist schwierig.",
+          "en": "The situation is difficult."
+        },
+        {
+          "de": "Das ist eine neue Situation.",
+          "en": "That's a new situation."
+        }
+      ],
+      "emoji": "🤔",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Situationen",
+      "source_text": "e Situation,-en"
+    },
+    {
+      "word": "Sonnabend",
+      "display": "der Sonnabend",
+      "part_of_speech": "noun",
+      "english": "Saturday (mainly in northern Germany)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Sonnabend",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Sonnabend gehen wir ins Kino.",
+          "en": "On Saturday we're going to the cinema."
+        },
+        {
+          "de": "Sonnabend ist ein anderes Wort für Samstag.",
+          "en": "Sonnabend is another word for Saturday."
+        },
+        {
+          "de": "Bis Sonnabend!",
+          "en": "See you on Saturday!"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Sonnabend"
+    },
+    {
+      "word": "Sonnenbad",
+      "display": "das Sonnenbad",
+      "part_of_speech": "noun",
+      "english": "sunbathing; sunbath",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "das Sonnenbad",
+      "image_search": "sunbathing on the beach",
+      "examples": [
+        {
+          "de": "Ich nehme ein Sonnenbad.",
+          "en": "I'm sunbathing."
+        },
+        {
+          "de": "Ein Sonnenbad am Meer ist herrlich.",
+          "en": "Sunbathing by the sea is wonderful."
+        },
+        {
+          "de": "Nach dem Schwimmen nehmen wir ein Sonnenbad.",
+          "en": "After swimming we sunbathe."
+        }
+      ],
+      "emoji": "🏖️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Sonnenbäder",
+      "source_text": "s Sonnenbad,¨-er"
+    },
+    {
+      "word": "Sonntag",
+      "display": "der Sonntag",
+      "part_of_speech": "noun",
+      "english": "Sunday",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "der Sonntag",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Sonntag schlafe ich lange.",
+          "en": "On Sunday I sleep in."
+        },
+        {
+          "de": "Sonntags ist die Bank geschlossen.",
+          "en": "The bank is closed on Sundays."
+        },
+        {
+          "de": "Was machst du am Sonntag?",
+          "en": "What are you doing on Sunday?"
+        }
+      ],
+      "emoji": "📅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Sonntag"
+    },
+    {
+      "word": "Spaziergang",
+      "display": "der Spaziergang",
+      "part_of_speech": "noun",
+      "english": "walk; stroll",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47,
+        50
+      ],
+      "tts_text": "der Spaziergang",
+      "image_search": "walk in the park",
+      "examples": [
+        {
+          "de": "Wir machen einen Spaziergang.",
+          "en": "We're going for a walk."
+        },
+        {
+          "de": "Der Spaziergang ist herrlich.",
+          "en": "The walk is wonderful."
+        },
+        {
+          "de": "Nach dem Essen machen wir einen Spaziergang.",
+          "en": "After the meal we go for a walk."
+        }
+      ],
+      "emoji": "🌳",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Spaziergänge",
+      "source_text": "r Spaziergang,¨-e"
+    },
+    {
+      "word": "Tanz",
+      "display": "der Tanz",
+      "part_of_speech": "noun",
+      "english": "dance",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "der Tanz",
+      "image_search": "couple dancing",
+      "examples": [
+        {
+          "de": "Darf ich um diesen Tanz bitten?",
+          "en": "May I have this dance?"
+        },
+        {
+          "de": "Der Tanz ist sehr schön.",
+          "en": "The dance is very beautiful."
+        },
+        {
+          "de": "Nach dem Tanz machen wir eine Pause.",
+          "en": "After the dance we take a break."
+        }
+      ],
+      "emoji": "🕺",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tänze",
+      "source_text": "r Tanz,¨-e"
+    },
+    {
+      "word": "Torte",
+      "display": "die Torte",
+      "part_of_speech": "noun",
+      "english": "cake (layer cake, gateau)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "die Torte",
+      "image_search": "cream cake",
+      "examples": [
+        {
+          "de": "Die Torte schmeckt herrlich.",
+          "en": "The cake tastes wonderful."
+        },
+        {
+          "de": "Ich backe eine Torte.",
+          "en": "I'm baking a cake."
+        },
+        {
+          "de": "Schneidest du die Torte?",
+          "en": "Will you cut the cake?"
+        }
+      ],
+      "emoji": "🎂",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Torten",
+      "source_text": "e Torte,-n"
+    },
+    {
+      "word": "Uhrzeit",
+      "display": "die Uhrzeit",
+      "part_of_speech": "noun",
+      "english": "time (of day)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "die Uhrzeit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich vergesse immer die Uhrzeit.",
+          "en": "I always forget the time."
+        },
+        {
+          "de": "Welche Uhrzeit passt dir?",
+          "en": "What time suits you?"
+        },
+        {
+          "de": "Schreiben Sie die Uhrzeit!",
+          "en": "Write the time!"
+        }
+      ],
+      "emoji": "🕐",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Uhrzeiten",
+      "source_text": "e Uhrzeit,-en"
+    },
+    {
+      "word": "Verband",
+      "display": "der Verband",
+      "part_of_speech": "noun",
+      "english": "bandage",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "der Verband",
+      "image_search": "bandage",
+      "examples": [
+        {
+          "de": "Die Krankenschwester macht einen Verband.",
+          "en": "The nurse puts on a bandage."
+        },
+        {
+          "de": "Der Verband ist neu.",
+          "en": "The bandage is new."
+        },
+        {
+          "de": "Ich brauche einen Verband.",
+          "en": "I need a bandage."
+        }
+      ],
+      "emoji": "🩹",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Verbände",
+      "source_text": "r Verband,¨-e",
+      "review_note": "'Verband' can mean 'bandage' or 'association/club'. Bandage was chosen because the nearby words are about a nurse (Fieber messen, page 50-51). Check page 51."
+    },
+    {
+      "word": "Viertel",
+      "display": "das Viertel",
+      "part_of_speech": "noun",
+      "english": "quarter",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "das Viertel",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es ist Viertel nach acht.",
+          "en": "It's quarter past eight."
+        },
+        {
+          "de": "Es ist Viertel vor neun.",
+          "en": "It's quarter to nine."
+        },
+        {
+          "de": "Ein Viertel der Torte ist für dich.",
+          "en": "A quarter of the cake is for you."
+        }
+      ],
+      "emoji": "🕒",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Viertel",
+      "source_text": "s Viertel,-"
+    },
+    {
+      "word": "Vortrag",
+      "display": "der Vortrag",
+      "part_of_speech": "noun",
+      "english": "talk; lecture",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "der Vortrag",
+      "image_search": "lecture",
+      "examples": [
+        {
+          "de": "Der Vortrag fängt um sieben an.",
+          "en": "The talk starts at seven."
+        },
+        {
+          "de": "Ich bereite einen Vortrag vor.",
+          "en": "I'm preparing a talk."
+        },
+        {
+          "de": "Der Vortrag ist interessant.",
+          "en": "The lecture is interesting."
+        }
+      ],
+      "emoji": "🎤",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorträge",
+      "source_text": "r Vortrag,¨-e"
+    },
+    {
+      "word": "Wohnung",
+      "display": "die Wohnung",
+      "part_of_speech": "noun",
+      "english": "flat; apartment",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "die Wohnung",
+      "image_search": "apartment",
+      "examples": [
+        {
+          "de": "Die Wohnung ist groß.",
+          "en": "The flat is big."
+        },
+        {
+          "de": "Ich räume die Wohnung auf.",
+          "en": "I'm tidying up the flat."
+        },
+        {
+          "de": "Wir suchen eine Wohnung.",
+          "en": "We're looking for a flat."
+        }
+      ],
+      "emoji": "🏠",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wohnungen",
+      "source_text": "e Wohnung,-en"
+    },
+    {
+      "word": "Zeitung",
+      "display": "die Zeitung",
+      "part_of_speech": "noun",
+      "english": "newspaper",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "die Zeitung",
+      "image_search": "newspaper",
+      "examples": [
+        {
+          "de": "Ich lese die Zeitung.",
+          "en": "I'm reading the newspaper."
+        },
+        {
+          "de": "Holst du die Zeitung?",
+          "en": "Will you get the newspaper?"
+        },
+        {
+          "de": "Die Zeitung ist von heute.",
+          "en": "The newspaper is from today."
+        }
+      ],
+      "emoji": "📰",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zeitungen",
+      "source_text": "e Zeitung,-en"
+    },
+    {
+      "word": "Zigarette",
+      "display": "die Zigarette",
+      "part_of_speech": "noun",
+      "english": "cigarette",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "die Zigarette",
+      "image_search": "cigarette",
+      "examples": [
+        {
+          "de": "Er raucht eine Zigarette.",
+          "en": "He's smoking a cigarette."
+        },
+        {
+          "de": "Hier sind Zigaretten verboten.",
+          "en": "Cigarettes are not allowed here."
+        },
+        {
+          "de": "Möchten Sie eine Zigarette?",
+          "en": "Would you like a cigarette?"
+        }
+      ],
+      "emoji": "🚬",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Zigaretten",
+      "source_text": "e Zigarette,-n"
+    },
+    {
+      "word": "früh",
+      "display": "früh",
+      "part_of_speech": "adjective",
+      "english": "early",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "früh",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich stehe früh auf.",
+          "en": "I get up early."
+        },
+        {
+          "de": "Es ist noch früh.",
+          "en": "It's still early."
+        },
+        {
+          "de": "Der Bäcker arbeitet früh.",
+          "en": "The baker works early."
+        }
+      ],
+      "emoji": "🌅"
+    },
+    {
+      "word": "geöffnet",
+      "display": "geöffnet",
+      "part_of_speech": "adjective",
+      "english": "open",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "geöffnet",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Bank ist geöffnet.",
+          "en": "The bank is open."
+        },
+        {
+          "de": "Das Café ist bis acht Uhr geöffnet.",
+          "en": "The café is open until eight o'clock."
+        },
+        {
+          "de": "Ist das Schwimmbad heute geöffnet?",
+          "en": "Is the swimming pool open today?"
+        }
+      ],
+      "emoji": "🔓"
+    },
+    {
+      "word": "geschlossen",
+      "display": "geschlossen",
+      "part_of_speech": "adjective",
+      "english": "closed",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48,
+        52
+      ],
+      "tts_text": "geschlossen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Restaurant ist geschlossen.",
+          "en": "The restaurant is closed."
+        },
+        {
+          "de": "Am Sonntag ist die Bank geschlossen.",
+          "en": "The bank is closed on Sunday."
+        },
+        {
+          "de": "Die Bibliothek ist heute geschlossen.",
+          "en": "The library is closed today."
+        }
+      ],
+      "emoji": "🔒"
+    },
+    {
+      "word": "herrlich",
+      "display": "herrlich",
+      "part_of_speech": "adjective",
+      "english": "wonderful; lovely",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "herrlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Wetter ist herrlich.",
+          "en": "The weather is wonderful."
+        },
+        {
+          "de": "Das Meer ist herrlich.",
+          "en": "The sea is lovely."
+        },
+        {
+          "de": "Die Torte schmeckt herrlich.",
+          "en": "The cake tastes wonderful."
+        }
+      ],
+      "emoji": "🌈"
+    },
+    {
+      "word": "herzlich",
+      "display": "herzlich",
+      "part_of_speech": "adjective",
+      "english": "warm; sincere",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "herzlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Herzliche Grüße!",
+          "en": "Best wishes!"
+        },
+        {
+          "de": "Herzlich willkommen!",
+          "en": "A warm welcome!"
+        },
+        {
+          "de": "Sie ist sehr herzlich.",
+          "en": "She's very warm-hearted."
+        }
+      ],
+      "emoji": "❤️"
+    },
+    {
+      "word": "leise",
+      "display": "leise",
+      "part_of_speech": "adjective",
+      "english": "quiet; quietly",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "leise",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Bitte sei leise!",
+          "en": "Please be quiet!"
+        },
+        {
+          "de": "Die Musik ist sehr leise.",
+          "en": "The music is very quiet."
+        },
+        {
+          "de": "Er spricht leise.",
+          "en": "He speaks quietly."
+        }
+      ],
+      "emoji": "🤫"
+    },
+    {
+      "word": "lieb",
+      "display": "lieb",
+      "part_of_speech": "adjective",
+      "english": "dear; kind",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "lieb",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Liebe Anna, wie geht es dir?",
+          "en": "Dear Anna, how are you?"
+        },
+        {
+          "de": "Das ist sehr lieb von dir.",
+          "en": "That's very kind of you."
+        },
+        {
+          "de": "Lieber Peter, viele Grüße aus Berlin!",
+          "en": "Dear Peter, greetings from Berlin!"
+        }
+      ],
+      "emoji": "💌"
+    },
+    {
+      "word": "nächste",
+      "display": "nächste",
+      "part_of_speech": "adjective",
+      "english": "next",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "nächste",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das nächste Mal komme ich mit.",
+          "en": "Next time I'll come along."
+        },
+        {
+          "de": "Nächste Woche fahren wir ans Meer.",
+          "en": "Next week we're going to the sea."
+        },
+        {
+          "de": "Wann fährt der nächste Bus?",
+          "en": "When does the next bus leave?"
+        }
+      ],
+      "emoji": "⏭️",
+      "source_text": "nächst-"
+    },
+    {
+      "word": "nett",
+      "display": "nett",
+      "part_of_speech": "adjective",
+      "english": "nice; kind",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "nett",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Kellnerin ist sehr nett.",
+          "en": "The waitress is very nice."
+        },
+        {
+          "de": "Das ist nett von dir.",
+          "en": "That's nice of you."
+        },
+        {
+          "de": "Er ist ein netter Lehrer.",
+          "en": "He's a nice teacher."
+        }
+      ],
+      "emoji": "😊"
+    },
+    {
+      "word": "obligatorisch",
+      "display": "obligatorisch",
+      "part_of_speech": "adjective",
+      "english": "compulsory; obligatory",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "obligatorisch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Kurs ist obligatorisch.",
+          "en": "The course is compulsory."
+        },
+        {
+          "de": "Ist der Vortrag obligatorisch?",
+          "en": "Is the talk compulsory?"
+        },
+        {
+          "de": "Das ist nicht obligatorisch.",
+          "en": "That's not compulsory."
+        }
+      ],
+      "emoji": "📌"
+    },
+    {
+      "word": "spät",
+      "display": "spät",
+      "part_of_speech": "adjective",
+      "english": "late",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "spät",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es ist schon spät.",
+          "en": "It's already late."
+        },
+        {
+          "de": "Wie spät ist es?",
+          "en": "What time is it?"
+        },
+        {
+          "de": "Ich komme heute spät.",
+          "en": "I'm coming late today."
+        }
+      ],
+      "emoji": "🌙"
+    },
+    {
+      "word": "verboten",
+      "display": "verboten",
+      "part_of_speech": "adjective",
+      "english": "forbidden; not allowed",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "verboten",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Rauchen ist hier verboten.",
+          "en": "Smoking is forbidden here."
+        },
+        {
+          "de": "Fotografieren verboten!",
+          "en": "No photography!"
+        },
+        {
+          "de": "Das ist verboten.",
+          "en": "That's not allowed."
+        }
+      ],
+      "emoji": "🚫"
+    },
+    {
+      "word": "eben",
+      "display": "eben",
+      "part_of_speech": "adverb",
+      "english": "just; simply",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "eben",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich hole eben die Zeitung.",
+          "en": "I'll just get the newspaper."
+        },
+        {
+          "de": "Warte eben!",
+          "en": "Wait a moment!"
+        },
+        {
+          "de": "Das ist eben so.",
+          "en": "That's just the way it is."
+        }
+      ],
+      "emoji": "⏱️",
+      "review_note": "'eben' has several meanings ('just now', 'simply', 'flat'). Check page 49 for the one used in the book."
+    },
+    {
+      "word": "immer",
+      "display": "immer",
+      "part_of_speech": "adverb",
+      "english": "always",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "immer",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Hier kaufen wir immer ein.",
+          "en": "We always shop here."
+        },
+        {
+          "de": "Er kommt immer spät.",
+          "en": "He always comes late."
+        },
+        {
+          "de": "Ich frühstücke immer um sieben.",
+          "en": "I always have breakfast at seven."
+        }
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "word": "meistens",
+      "display": "meistens",
+      "part_of_speech": "adverb",
+      "english": "usually; mostly",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        55
+      ],
+      "tts_text": "meistens",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich stehe meistens früh auf.",
+          "en": "I usually get up early."
+        },
+        {
+          "de": "Meistens trinke ich Tee.",
+          "en": "Mostly I drink tea."
+        },
+        {
+          "de": "Am Sonntag schlafe ich meistens lange.",
+          "en": "On Sundays I usually sleep in."
+        }
+      ],
+      "emoji": "📊"
+    },
+    {
+      "word": "morgen",
+      "display": "morgen",
+      "part_of_speech": "adverb",
+      "english": "tomorrow",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        53,
+        55
+      ],
+      "tts_text": "morgen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Bis morgen!",
+          "en": "See you tomorrow!"
+        },
+        {
+          "de": "Morgen habe ich frei.",
+          "en": "I'm off tomorrow."
+        },
+        {
+          "de": "Was machst du morgen?",
+          "en": "What are you doing tomorrow?"
+        }
+      ],
+      "emoji": "📆"
+    },
+    {
+      "word": "nie",
+      "display": "nie",
+      "part_of_speech": "adverb",
+      "english": "never",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "nie",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich rauche nie.",
+          "en": "I never smoke."
+        },
+        {
+          "de": "Er hört nie zu.",
+          "en": "He never listens."
+        },
+        {
+          "de": "Sie kommt nie zu spät.",
+          "en": "She's never late."
+        }
+      ],
+      "emoji": "⛔"
+    },
+    {
+      "word": "selbst",
+      "display": "selbst",
+      "part_of_speech": "adverb",
+      "english": "myself; yourself; himself (etc.)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        48
+      ],
+      "tts_text": "selbst",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich mache das selbst.",
+          "en": "I'll do it myself."
+        },
+        {
+          "de": "Kochst du selbst?",
+          "en": "Do you cook yourself?"
+        },
+        {
+          "de": "Er räumt selbst auf.",
+          "en": "He tidies up himself."
+        }
+      ],
+      "emoji": "🙋"
+    },
+    {
+      "word": "vielleicht",
+      "display": "vielleicht",
+      "part_of_speech": "adverb",
+      "english": "maybe; perhaps",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "vielleicht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Vielleicht komme ich mit.",
+          "en": "Maybe I'll come along."
+        },
+        {
+          "de": "Hast du morgen Zeit? – Vielleicht.",
+          "en": "Are you free tomorrow? – Maybe."
+        },
+        {
+          "de": "Vielleicht regnet es heute.",
+          "en": "Perhaps it will rain today."
+        }
+      ],
+      "emoji": "🤷"
+    },
+    {
+      "word": "also",
+      "display": "also",
+      "part_of_speech": "adverb",
+      "english": "so; well",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "also",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Also, wann treffen wir uns?",
+          "en": "So, when shall we meet?"
+        },
+        {
+          "de": "Es ist spät, also gehe ich.",
+          "en": "It's late, so I'm going."
+        },
+        {
+          "de": "Also gut!",
+          "en": "All right then!"
+        }
+      ],
+      "emoji": "💡"
+    },
+    {
+      "word": "auf",
+      "display": "auf",
+      "part_of_speech": "preposition",
+      "english": "on; at",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "auf",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Buch liegt auf dem Tisch.",
+          "en": "The book is on the table."
+        },
+        {
+          "de": "Sie ist auf einem Konzert.",
+          "en": "She's at a concert."
+        },
+        {
+          "de": "Auf Wiedersehen!",
+          "en": "Goodbye!"
+        }
+      ],
+      "emoji": "⬆️"
+    },
+    {
+      "word": "bis",
+      "display": "bis",
+      "part_of_speech": "preposition",
+      "english": "until; till",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        53
+      ],
+      "tts_text": "bis",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Bis morgen!",
+          "en": "See you tomorrow!"
+        },
+        {
+          "de": "Das Café ist bis acht Uhr geöffnet.",
+          "en": "The café is open until eight o'clock."
+        },
+        {
+          "de": "Ich arbeite bis fünf.",
+          "en": "I work until five."
+        }
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "word": "gegen",
+      "display": "gegen",
+      "part_of_speech": "preposition",
+      "english": "around (a time); against",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        55
+      ],
+      "tts_text": "gegen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich komme gegen acht Uhr.",
+          "en": "I'll come around eight o'clock."
+        },
+        {
+          "de": "Gegen Mittag machen wir Pause.",
+          "en": "Around midday we take a break."
+        },
+        {
+          "de": "Wir spielen gegen eine gute Mannschaft.",
+          "en": "We're playing against a good team."
+        }
+      ],
+      "emoji": "🕗"
+    },
+    {
+      "word": "jemand",
+      "display": "jemand",
+      "part_of_speech": "pronoun",
+      "english": "someone; anyone",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        47
+      ],
+      "tts_text": "jemand",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ist da jemand?",
+          "en": "Is somebody there?"
+        },
+        {
+          "de": "Jemand klingelt.",
+          "en": "Someone is ringing the bell."
+        },
+        {
+          "de": "Kennst du hier jemand?",
+          "en": "Do you know anyone here?"
+        }
+      ],
+      "emoji": "👤"
+    },
+    {
+      "word": "nach",
+      "display": "nach",
+      "part_of_speech": "preposition",
+      "english": "after; past (in times)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52,
+        55
+      ],
+      "tts_text": "nach",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es ist fünf nach sieben.",
+          "en": "It's five past seven."
+        },
+        {
+          "de": "Nach der Arbeit gehe ich schwimmen.",
+          "en": "After work I go swimming."
+        },
+        {
+          "de": "Es ist Viertel nach acht.",
+          "en": "It's quarter past eight."
+        }
+      ],
+      "emoji": "⏩"
+    },
+    {
+      "word": "von...bis...",
+      "display": "von ... bis ...",
+      "part_of_speech": "preposition",
+      "english": "from ... to ...",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "von ... bis",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich arbeite von acht bis fünf.",
+          "en": "I work from eight to five."
+        },
+        {
+          "de": "Die Bank ist von neun bis vier geöffnet.",
+          "en": "The bank is open from nine to four."
+        },
+        {
+          "de": "Der Kurs geht von Montag bis Freitag.",
+          "en": "The course runs from Monday to Friday."
+        }
+      ],
+      "emoji": "↔️",
+      "source_text": "von...bis..."
+    },
+    {
+      "word": "wann",
+      "display": "wann",
+      "part_of_speech": "question_word",
+      "english": "when?",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        50
+      ],
+      "tts_text": "wann",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wann kommst du?",
+          "en": "When are you coming?"
+        },
+        {
+          "de": "Wann fängt der Film an?",
+          "en": "When does the film start?"
+        },
+        {
+          "de": "Wann hast du frei?",
+          "en": "When are you off?"
+        }
+      ],
+      "emoji": "🕰️",
+      "source_text": "wann?"
+    },
+    {
+      "word": "warum",
+      "display": "warum",
+      "part_of_speech": "question_word",
+      "english": "why?",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        49
+      ],
+      "tts_text": "warum",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Warum kommst du nicht mit?",
+          "en": "Why aren't you coming along?"
+        },
+        {
+          "de": "Warum lachst du?",
+          "en": "Why are you laughing?"
+        },
+        {
+          "de": "Warum ist das verboten?",
+          "en": "Why is that forbidden?"
+        }
+      ],
+      "emoji": "❔",
+      "source_text": "warum?"
+    },
+    {
+      "word": "wie lange",
+      "display": "wie lange",
+      "part_of_speech": "question_word",
+      "english": "how long?",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "wie lange",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wie lange dauert der Film?",
+          "en": "How long is the film?"
+        },
+        {
+          "de": "Wie lange bleibst du?",
+          "en": "How long are you staying?"
+        },
+        {
+          "de": "Wie lange ist das Café geöffnet?",
+          "en": "How long is the café open?"
+        }
+      ],
+      "emoji": "⌛",
+      "source_text": "wie lange?"
+    },
+    {
+      "word": "zwischen",
+      "display": "zwischen",
+      "part_of_speech": "preposition",
+      "english": "between",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "zwischen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Café ist zwischen der Bank und dem Kino.",
+          "en": "The café is between the bank and the cinema."
+        },
+        {
+          "de": "Ich komme zwischen sieben und acht.",
+          "en": "I'll come between seven and eight."
+        },
+        {
+          "de": "Zwischen zwölf und eins mache ich Pause.",
+          "en": "Between twelve and one I take a break."
+        }
+      ],
+      "emoji": "🔀"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "Achtung!",
+      "english": "Attention!; Watch out!",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "Achtung!",
+      "example": "Achtung, das Schwimmbad ist heute geschlossen!"
+    },
+    {
+      "text": "Betten machen",
+      "english": "to make the beds",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "Betten machen",
+      "example": "Am Morgen mache ich die Betten."
+    },
+    {
+      "text": "das nächste Mal",
+      "english": "next time",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "das nächste Mal",
+      "example": "Das nächste Mal komme ich mit."
+    },
+    {
+      "text": "frei haben",
+      "english": "to be off (work); to have time off",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        54
+      ],
+      "tts_text": "frei haben",
+      "example": "Am Montag habe ich frei."
+    },
+    {
+      "text": "Leid tun",
+      "english": "to be sorry",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "Leid tun",
+      "example": "Es tut mir leid."
+    },
+    {
+      "text": "los sein",
+      "english": "to be going on; to be happening",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        52
+      ],
+      "tts_text": "los sein",
+      "example": "Was ist los?"
+    },
+    {
+      "text": "Lust haben",
+      "english": "to feel like (doing something)",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "Lust haben",
+      "example": "Hast du Lust auf Kino?"
+    },
+    {
+      "text": "Pause machen",
+      "english": "to take a break",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        51
+      ],
+      "tts_text": "Pause machen",
+      "example": "Wir machen jetzt Pause."
+    },
+    {
+      "text": "Schön.",
+      "english": "Fine.; Good.",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "Schön.",
+      "example": "Schön, bis morgen!"
+    },
+    {
+      "text": "spät sein",
+      "english": "to be late",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "spät sein",
+      "example": "Es ist schon spät."
+    },
+    {
+      "text": "Tschüs!",
+      "english": "Bye!",
+      "cefr": "A1",
+      "lesson": 4,
+      "references": [
+        53
+      ],
+      "tts_text": "Tschüs!",
+      "example": "Tschüs, bis morgen!"
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Modalverben",
+      "english_topic": "Modal verbs",
+      "section_reference": "§25, §35",
+      "examples": [
+        {
+          "verb": "dürfen",
+          "de": "Sie dürfen hier nicht rauchen."
+        },
+        {
+          "verb": "können",
+          "de": "Man kann hier Bücher lesen."
+        },
+        {
+          "verb": "müssen",
+          "de": "Du musst jetzt aber schlafen."
+        },
+        {
+          "verb": "möchten",
+          "de": "Ich möchte das Konzert hören."
+        }
+      ]
+    },
+    {
+      "topic": "Verben mit trennbarem Verbzusatz",
+      "english_topic": "Separable verbs",
+      "section_reference": "§27, §36",
+      "examples": [
+        {
+          "verb": "anfangen",
+          "de": "Wann fängt der Kurs an?"
+        },
+        {
+          "verb": "aufstehen",
+          "de": "Sie steht um acht Uhr auf."
+        },
+        {
+          "verb": "einkaufen",
+          "de": "Hier kaufen wir immer ein."
+        },
+        {
+          "verb": "fernsehen",
+          "de": "Sie sieht heute nicht fern."
+        },
+        {
+          "verb": "mitkommen",
+          "de": "Ich komme gern mit."
+        },
+        {
+          "verb": "stattfinden",
+          "de": "Wann findet der Ausflug statt?"
+        },
+        {
+          "verb": "vorbereiten",
+          "de": "Er bereitet das Frühstück vor."
+        },
+        {
+          "verb": "zuhören",
+          "de": "Hören Sie bitte gut zu."
+        }
+      ]
+    },
+    {
+      "topic": "Uhrzeit",
+      "english_topic": "Telling the time",
+      "section_reference": "§19",
+      "examples": [
+        {
+          "question": "Wie spät ist es? / Wie viel Uhr ist es?",
+          "answers": [
+            "Sieben Uhr.",
+            "Fünf nach sieben."
+          ]
+        },
+        {
+          "question": "Wann kommt er? / Um wie viel Uhr kommt er?",
+          "answers": [
+            "Um sieben.",
+            "Um halb acht."
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Verben mit Vokalwechsel",
+      "english_topic": "Verbs with a vowel change",
+      "section_reference": "§23",
+      "forms": {
+        "essen": [
+          "du isst",
+          "er/sie isst"
+        ],
+        "fernsehen": [
+          "du siehst fern",
+          "er/sie sieht fern"
+        ],
+        "lesen": [
+          "du liest",
+          "er/sie liest"
+        ],
+        "messen": [
+          "du misst",
+          "er/sie misst"
+        ],
+        "nehmen": [
+          "du nimmst",
+          "er/sie nimmt"
+        ],
+        "schlafen": [
+          "du schläfst",
+          "er/sie schläft"
+        ],
+        "treffen": [
+          "du triffst",
+          "er/sie trifft"
+        ]
+      }
+    }
+  ]
+}
