@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import Fox from "@/components/Fox";
 import { HINTS, HintId } from "@/lib/hints";
 
 type HintProps = {
@@ -32,6 +33,7 @@ const PAD = 6;
 const GAP = 12;
 const EDGE = 16; // keep the bubble this far from the screen edges
 const RADIUS = 16; // roundness of the clear window (matches rounded-2xl)
+const FOX_HEIGHT = 56; // the presenting fox on the bubble
 
 type Box = { top: number; left: number; width: number; height: number };
 
@@ -182,17 +184,28 @@ function Spotlight({
         : target.left + target.width / 2 - width / 2;
   const left = Math.max(EDGE, Math.min(wantedLeft, screenWidth - EDGE - width));
 
-  // Above or below; flip if it would not fit on the screen
-  const fitsBelow = hole.bottom + GAP + bubbleHeight <= screenHeight - EDGE;
-  const fitsAbove = hole.top - GAP - bubbleHeight >= EDGE;
-  const side =
-    placement === "below"
-      ? fitsBelow || !fitsAbove
-        ? "below"
-        : "above"
-      : fitsAbove || !fitsBelow
-        ? "above"
-        : "below";
+  // Above or below. The fox goes on the bubble's far side (away from
+  // the thing), so it never covers it: sitting on top of a bubble that
+  // is above the thing, standing under a bubble that is below it.
+  // Prefer a side with room for bubble and fox; then a side with room
+  // for the bubble alone (no fox); flip if it would not fit at all.
+  const fits = {
+    below: hole.bottom + GAP + bubbleHeight <= screenHeight - EDGE,
+    above: hole.top - GAP - bubbleHeight >= EDGE,
+  };
+  const foxFits = {
+    below: hole.bottom + GAP + bubbleHeight + FOX_HEIGHT <= screenHeight - EDGE,
+    above: hole.top - GAP - bubbleHeight - FOX_HEIGHT >= EDGE,
+  };
+  const other = placement === "below" ? "above" : "below";
+  const side = foxFits[placement]
+    ? placement
+    : foxFits[other]
+      ? other
+      : fits[placement] || !fits[other]
+        ? placement
+        : other;
+  const showFox = foxFits[side];
   const top =
     side === "below" ? hole.bottom + GAP : hole.top - GAP - bubbleHeight;
 
@@ -262,6 +275,19 @@ function Spotlight({
           style={{ left: arrowLeft }}
           aria-hidden="true"
         />
+
+        {/* The fox presenting the tip (pointing at it), on the side away
+            from the thing */}
+        {showFox && (
+          <span
+            className={`absolute left-2.5 flex pointer-events-none ${
+              side === "above" ? "bottom-[calc(100%-4px)]" : "top-full"
+            }`}
+            aria-hidden="true"
+          >
+            <Fox pose="presenting" height={FOX_HEIGHT} pop />
+          </span>
+        )}
 
         <p className="text-xs font-extrabold text-black mb-1">Tip</p>
 

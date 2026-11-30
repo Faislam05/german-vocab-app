@@ -11,6 +11,8 @@ const POSES = {
   sleeping: { width: 391, height: 360 },
   encouraging: { width: 281, height: 360 },
   reading: { width: 272, height: 360 },
+  peeking: { width: 384, height: 360 }, // head and paws, flat bottom
+  presenting: { width: 308, height: 360 }, // points to its right
   head: { width: 360, height: 360 }, // the face: logo and profile button
 } as const;
 

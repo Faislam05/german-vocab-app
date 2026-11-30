@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Fox from "@/components/Fox";
 import Hint from "@/components/Hint";
 import { useHints } from "@/lib/hints";
 import { ReviewCards, loadReviewCards } from "@/lib/review";
@@ -19,6 +20,11 @@ import {
   wordTypesIn,
 } from "@/lib/vocabulary";
 
+
+// The peeking fox on the progress bar: its size in pixels (the image is
+// 384×360)
+const FOX_HEIGHT = 30;
+const FOX_WIDTH = Math.round((384 / 360) * FOX_HEIGHT);
 // A small rounded choice button (word type chips, direction switch):
 // filled when chosen, white otherwise.
 function choiceStyle(isChosen: boolean) {
@@ -178,16 +184,30 @@ export default function LessonOverview({ lessonId }: LessonOverviewProps) {
             </div>
           </div>
 
-          {/* Two-tone bar: dark = Mastered, light = learned in Daily review */}
-          <div className="flex w-full h-2.5 mt-2.5 sm:mt-3.5 bg-white/15 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-marker-strong"
-              style={{ width: `${percent(masteredAll)}%` }}
-            />
-            <div
-              className="h-full bg-marker"
-              style={{ width: `${percent(learnedNotMastered)}%` }}
-            />
+          {/* Two-tone bar: dark = Mastered, light = learned in Daily review.
+              The peeking fox holds on to the bar where your progress ends,
+              so it moves along as you learn. */}
+          <div className="relative mt-6 sm:mt-7">
+            <div className="flex w-full h-2.5 bg-white/15 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-marker-strong"
+                style={{ width: `${percent(masteredAll)}%` }}
+              />
+              <div
+                className="h-full bg-marker"
+                style={{ width: `${percent(learnedNotMastered)}%` }}
+              />
+            </div>
+
+            <span
+              className="absolute -bottom-1 flex"
+              style={{
+                // Centred on the end of the progress, but kept on the bar
+                left: `clamp(0px, calc(${percent(masteredAll) + percent(learnedNotMastered)}% - ${FOX_WIDTH / 2}px), calc(100% - ${FOX_WIDTH}px))`,
+              }}
+            >
+              <Fox pose="peeking" height={FOX_HEIGHT} />
+            </span>
           </div>
 
           <p className="flex items-center gap-1.5 text-xs text-white/75 mt-1.5">

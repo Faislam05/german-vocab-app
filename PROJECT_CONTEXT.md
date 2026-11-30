@@ -146,7 +146,7 @@ Opened with the fox button at the top right of Home (`src/app/profile/page.tsx`)
 The choices for studying one lesson (`src/app/lesson/[id]/`). `[id]` in the folder name means "any value": Next.js passes it in as `params.id` (read with `await` in this Next.js version). It shows:
 
 - "← Home" button (white pill)
-- a dark **cover** (graphite, like the Today card on Home): the lesson number in a white square, "Lektion 2", the German chapter title (always room for two lines, so every cover has the same height), its English meaning and the word count (one line), and the **two-tone bar** from Home (learned / mastered) with "18% learned · 4% mastered"
+- a dark **cover** (graphite, like the Today card on Home): the lesson number in a white square, "Lektion 2", the German chapter title (always room for two lines, so every cover has the same height), its English meaning and the word count (one line), and the **two-tone bar** from Home (learned / mastered) with "18% learned · 4% mastered". The **peeking fox** holds on to the bar with its paws where the progress ends, so it moves along as you learn (kept inside the bar at 0% and 100%)
 - a white **settings card** ("how you'll study") with two small labelled groups:
   - **Word type** chips (see "Word Type Filter"): "All 76" on its own full-width row, then `Nouns 43` `Verbs 16` … which stretch (`grow`) so every row ends flush at the right edge, in a fixed order; on short screens (under 700px tall) they are one row you can swipe sideways. (Re-ordering chips to pack rows was considered and rejected: the order would change per lesson and screen.)
   - **Direction**: two rounded buttons, German → English and English → German (see "Study Direction")
@@ -593,8 +593,10 @@ A friendly fox, used for **moments** (hello, well done, nothing to do), not on e
 | reading | Home, on the dark Today card while there are words to learn or review ("Learn new words, repeat old ones") |
 | encouraging | Daily review, after **Again**: pops up over the picture on the dark card saying "Kein Problem!" for about 1.5s, then fades away (`.fox-moment`, passed as `overPicture`); the card doesn't change size, and taps go through it |
 | head | Profile button on Home and the Profile cover (on dark yellow); also the future logo / app icon |
+| peeking | Lesson screen, holding on to the progress bar where your progress ends (30px) |
+| presenting | Every first-time tip, on the bubble's side away from the highlighted thing: sitting on top of the bubble, or standing under it (56px); hidden if there is no room on screen |
 
-Ready but not used yet (PNGs on the Desktop): peeking (over the Today card), presenting (for the tips), thinking (der/die/das quiz), neutral.
+Ready but not used yet (PNGs on the Desktop): thinking (der/die/das quiz), neutral.
 
 ---
 
@@ -647,7 +649,7 @@ Small tips that explain a feature the first time you see it (`src/lib/hints.ts` 
 | Daily review | Again / Got it | (only once the answer is shown) Again = back tomorrow |
 
 - **One tip at a time** per screen, in the order above. A tip waits until the thing it points at is on screen (`ready`).
-- **Spotlight:** the page is blurred and dimmed, the thing stays sharp in a rounded window with a mustard outline, and a mustard speech bubble (black "Tip" label, dark "Got it" button) floats next to it. The blur and bubble are drawn in a portal at the top of the page; the bubble flips above/below to stay on screen and follows the thing every frame while open (so scrolling or animations don't misplace it).
+- **Spotlight:** the page is blurred and dimmed, the thing stays sharp in a rounded window with a mustard outline, and a mustard speech bubble (black "Tip" label, dark "Got it" button) floats next to it. The blur and bubble are drawn in a portal at the top of the page; the bubble flips above/below to stay on screen and follows the thing every frame while open (so scrolling or animations don't misplace it). The presenting fox sits on the bubble's far side; a side with room for bubble and fox is preferred, otherwise the bubble shows without the fox.
 - Closing: **Got it**, **Esc**, or tapping the blurred area. **Skip all tips** turns them all off. **"Show again"** (Tips, on the Profile screen) brings them back.
 - Saved in localStorage: `seenHints` (list of ids) and `hintsSkipped`. Like all progress, per device/browser.
 - To add a tip: add it to `HINTS` in `src/lib/hints.ts`, wrap the thing in `<Hint id=…>` and add it to that screen's `useHints([...])` list.
