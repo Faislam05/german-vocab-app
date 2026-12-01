@@ -1,0 +1,3849 @@
+{
+  "schema_version": 1,
+  "lesson": 5,
+  "title": "Lektion 5",
+  "source_pages": [
+    54,
+    55
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 5 pages (54-55) and enriched for app use.",
+    "Funktionswörter from the book were given specific part-of-speech labels (preposition, pronoun, possessive, question word); 'trotzdem' and 'gar nicht' are labelled adverb.",
+    "'frei' (Lektion 1), 'herzlich' (Lektion 4), 'auf' (Lektion 4), 'in' (Lektion 1) and 'zu mit Adjektiv' (Lektion 2) are listed again but already exist, so they are left out here (kept in the source file).",
+    "'r Balkon,-e/-s' has two plurals in the book; 'Balkone' is stored.",
+    "'r Stock,-werke': the plural is 'Stockwerke'; 'r Streit, Streitigkeiten': the plural is 'Streitigkeiten'.",
+    "'m²' (Quadratmeter) is listed under Ausdrücke und Abkürzungen; it is stored as an abbreviation.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "anrufen",
+      "display": "anrufen",
+      "part_of_speech": "verb",
+      "english": "to call; to phone",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "anrufen",
+      "image_search": "to call",
+      "examples": [
+        {
+          "de": "Ich rufe dich morgen an.",
+          "en": "I'll call you tomorrow."
+        },
+        {
+          "de": "Ruf bitte den Vermieter an!",
+          "en": "Please call the landlord!"
+        },
+        {
+          "de": "Wer ruft so spät an?",
+          "en": "Who's calling so late?"
+        }
+      ],
+      "emoji": "📞"
+    },
+    {
+      "word": "aussehen",
+      "display": "aussehen",
+      "part_of_speech": "verb",
+      "english": "to look (like); to appear",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        60
+      ],
+      "tts_text": "aussehen",
+      "image_search": "to look",
+      "examples": [
+        {
+          "de": "Die Wohnung sieht schön aus.",
+          "en": "The flat looks nice."
+        },
+        {
+          "de": "Du siehst gut aus!",
+          "en": "You look good!"
+        },
+        {
+          "de": "Wie sieht dein Zimmer aus?",
+          "en": "What does your room look like?"
+        }
+      ],
+      "emoji": "😎"
+    },
+    {
+      "word": "baden",
+      "display": "baden",
+      "part_of_speech": "verb",
+      "english": "to have a bath; to bathe",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58,
+        68
+      ],
+      "tts_text": "baden",
+      "image_search": "to have a bath",
+      "examples": [
+        {
+          "de": "Ich bade am Abend.",
+          "en": "I have a bath in the evening."
+        },
+        {
+          "de": "Die Kinder baden im Meer.",
+          "en": "The children are bathing in the sea."
+        },
+        {
+          "de": "Badest du oder duschst du?",
+          "en": "Do you have a bath or a shower?"
+        }
+      ],
+      "emoji": "🛁"
+    },
+    {
+      "word": "bauen",
+      "display": "bauen",
+      "part_of_speech": "verb",
+      "english": "to build",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "bauen",
+      "image_search": "to build",
+      "examples": [
+        {
+          "de": "Wir bauen ein Haus.",
+          "en": "We're building a house."
+        },
+        {
+          "de": "Hier baut man ein Hochhaus.",
+          "en": "They're building a high-rise here."
+        },
+        {
+          "de": "Mein Vater baut einen Schrank.",
+          "en": "My father is building a cupboard."
+        }
+      ],
+      "emoji": "🏗️"
+    },
+    {
+      "word": "buchen",
+      "display": "buchen",
+      "part_of_speech": "verb",
+      "english": "to book",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "buchen",
+      "image_search": "to book",
+      "examples": [
+        {
+          "de": "Ich buche ein Hotel.",
+          "en": "I'm booking a hotel."
+        },
+        {
+          "de": "Wir buchen den Urlaub im Reisebüro.",
+          "en": "We book the holiday at the travel agency."
+        },
+        {
+          "de": "Buchst du die Reise?",
+          "en": "Are you booking the trip?"
+        }
+      ],
+      "emoji": "✍️"
+    },
+    {
+      "word": "diskutieren",
+      "display": "diskutieren",
+      "part_of_speech": "verb",
+      "english": "to discuss; to argue",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "diskutieren",
+      "image_search": "to discuss",
+      "examples": [
+        {
+          "de": "Wir diskutieren über die Miete.",
+          "en": "We're discussing the rent."
+        },
+        {
+          "de": "Die Nachbarn diskutieren laut.",
+          "en": "The neighbours are arguing loudly."
+        },
+        {
+          "de": "Darüber diskutiere ich nicht.",
+          "en": "I'm not discussing that."
+        }
+      ],
+      "emoji": "🗣️"
+    },
+    {
+      "word": "einziehen",
+      "display": "einziehen",
+      "part_of_speech": "verb",
+      "english": "to move in",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "einziehen",
+      "image_search": "to move in",
+      "examples": [
+        {
+          "de": "Wir ziehen am Montag ein.",
+          "en": "We're moving in on Monday."
+        },
+        {
+          "de": "Wann ziehst du in die Wohnung ein?",
+          "en": "When are you moving into the flat?"
+        },
+        {
+          "de": "Neue Nachbarn ziehen ein.",
+          "en": "New neighbours are moving in."
+        }
+      ],
+      "emoji": "📦"
+    },
+    {
+      "word": "finden",
+      "display": "finden",
+      "part_of_speech": "verb",
+      "english": "to find; to think (of)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        60
+      ],
+      "tts_text": "finden",
+      "image_search": "to find",
+      "examples": [
+        {
+          "de": "Ich finde meinen Schlüssel nicht.",
+          "en": "I can't find my key."
+        },
+        {
+          "de": "Wie findest du die Wohnung?",
+          "en": "What do you think of the flat?"
+        },
+        {
+          "de": "Ich finde das Zimmer schön.",
+          "en": "I think the room is nice."
+        }
+      ],
+      "emoji": "🔎"
+    },
+    {
+      "word": "gucken",
+      "display": "gucken",
+      "part_of_speech": "verb",
+      "english": "to look; to watch (informal)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        61
+      ],
+      "tts_text": "gucken",
+      "image_search": "to look",
+      "examples": [
+        {
+          "de": "Guck mal!",
+          "en": "Look!"
+        },
+        {
+          "de": "Wir gucken einen Film.",
+          "en": "We're watching a film."
+        },
+        {
+          "de": "Er guckt aus dem Fenster.",
+          "en": "He looks out of the window."
+        }
+      ],
+      "emoji": "🫣"
+    },
+    {
+      "word": "herstellen",
+      "display": "herstellen",
+      "part_of_speech": "verb",
+      "english": "to make; to produce",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "herstellen",
+      "image_search": "to make",
+      "examples": [
+        {
+          "de": "Die Firma stellt Möbel her.",
+          "en": "The company makes furniture."
+        },
+        {
+          "de": "Hier stellt man Autos her.",
+          "en": "Cars are made here."
+        },
+        {
+          "de": "Was stellt die Firma her?",
+          "en": "What does the company produce?"
+        }
+      ],
+      "emoji": "🧰"
+    },
+    {
+      "word": "informieren",
+      "display": "informieren",
+      "part_of_speech": "verb",
+      "english": "to inform",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "informieren",
+      "image_search": "to inform",
+      "examples": [
+        {
+          "de": "Bitte informieren Sie den Vermieter.",
+          "en": "Please inform the landlord."
+        },
+        {
+          "de": "Ich informiere mich im Reisebüro.",
+          "en": "I get information at the travel agency."
+        },
+        {
+          "de": "Wir informieren die Nachbarn.",
+          "en": "We inform the neighbours."
+        }
+      ],
+      "emoji": "ℹ️"
+    },
+    {
+      "word": "leihen",
+      "display": "leihen",
+      "part_of_speech": "verb",
+      "english": "to lend; to borrow",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "leihen",
+      "image_search": "to lend",
+      "examples": [
+        {
+          "de": "Kannst du mir dein Fahrrad leihen?",
+          "en": "Can you lend me your bike?"
+        },
+        {
+          "de": "Ich leihe mir ein Buch.",
+          "en": "I'm borrowing a book."
+        },
+        {
+          "de": "Er leiht mir zehn Euro.",
+          "en": "He lends me ten euros."
+        }
+      ],
+      "emoji": "🔁"
+    },
+    {
+      "word": "liegen",
+      "display": "liegen",
+      "part_of_speech": "verb",
+      "english": "to lie; to be (somewhere)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        18,
+        62
+      ],
+      "tts_text": "liegen",
+      "image_search": "to lie",
+      "examples": [
+        {
+          "de": "Das Buch liegt auf dem Tisch.",
+          "en": "The book is on the table."
+        },
+        {
+          "de": "Die Wohnung liegt im Erdgeschoss.",
+          "en": "The flat is on the ground floor."
+        },
+        {
+          "de": "Der Teppich liegt im Wohnzimmer.",
+          "en": "The carpet is in the living room."
+        }
+      ],
+      "emoji": "📍"
+    },
+    {
+      "word": "schauen",
+      "display": "schauen",
+      "part_of_speech": "verb",
+      "english": "to look; to watch",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        60,
+        61
+      ],
+      "tts_text": "schauen",
+      "image_search": "to look",
+      "examples": [
+        {
+          "de": "Schau mal, ein Vogel!",
+          "en": "Look, a bird!"
+        },
+        {
+          "de": "Wir schauen einen Film.",
+          "en": "We're watching a film."
+        },
+        {
+          "de": "Sie schaut aus dem Fenster.",
+          "en": "She looks out of the window."
+        }
+      ],
+      "emoji": "👁️"
+    },
+    {
+      "word": "suchen",
+      "display": "suchen",
+      "part_of_speech": "verb",
+      "english": "to look for; to search",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63,
+        66
+      ],
+      "tts_text": "suchen",
+      "image_search": "to look for",
+      "examples": [
+        {
+          "de": "Wir suchen eine Wohnung.",
+          "en": "We're looking for a flat."
+        },
+        {
+          "de": "Was suchst du?",
+          "en": "What are you looking for?"
+        },
+        {
+          "de": "Ich suche meinen Schlüssel.",
+          "en": "I'm looking for my key."
+        }
+      ],
+      "emoji": "🕵️"
+    },
+    {
+      "word": "tun",
+      "display": "tun",
+      "part_of_speech": "verb",
+      "english": "to do",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        65
+      ],
+      "tts_text": "tun",
+      "image_search": "to do",
+      "examples": [
+        {
+          "de": "Was tust du da?",
+          "en": "What are you doing there?"
+        },
+        {
+          "de": "Das tut mir leid.",
+          "en": "I'm sorry."
+        },
+        {
+          "de": "Ich habe viel zu tun.",
+          "en": "I have a lot to do."
+        }
+      ],
+      "emoji": "🛠️"
+    },
+    {
+      "word": "umziehen",
+      "display": "umziehen",
+      "part_of_speech": "verb",
+      "english": "to move (house)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "umziehen",
+      "image_search": "to move",
+      "examples": [
+        {
+          "de": "Wir ziehen nach Berlin um.",
+          "en": "We're moving to Berlin."
+        },
+        {
+          "de": "Wann ziehst du um?",
+          "en": "When are you moving?"
+        },
+        {
+          "de": "Meine Eltern ziehen bald um.",
+          "en": "My parents are moving soon."
+        }
+      ],
+      "emoji": "🚚"
+    },
+    {
+      "word": "verbieten",
+      "display": "verbieten",
+      "part_of_speech": "verb",
+      "english": "to forbid; to ban",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "verbieten",
+      "image_search": "to forbid",
+      "examples": [
+        {
+          "de": "Der Vermieter verbietet Haustiere.",
+          "en": "The landlord doesn't allow pets."
+        },
+        {
+          "de": "Ich verbiete dir das!",
+          "en": "I forbid you to do that!"
+        },
+        {
+          "de": "Die Stadt verbietet Autos im Zentrum.",
+          "en": "The city bans cars in the centre."
+        }
+      ],
+      "emoji": "🚷"
+    },
+    {
+      "word": "verdienen",
+      "display": "verdienen",
+      "part_of_speech": "verb",
+      "english": "to earn",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "verdienen",
+      "image_search": "to earn",
+      "examples": [
+        {
+          "de": "Er verdient gut.",
+          "en": "He earns well."
+        },
+        {
+          "de": "Wie viel verdienst du?",
+          "en": "How much do you earn?"
+        },
+        {
+          "de": "Sie verdient 2000 Euro im Monat.",
+          "en": "She earns 2,000 euros a month."
+        }
+      ],
+      "emoji": "💶"
+    },
+    {
+      "word": "wollen",
+      "display": "wollen",
+      "part_of_speech": "verb",
+      "english": "to want",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "wollen",
+      "image_search": "to want",
+      "examples": [
+        {
+          "de": "Ich will eine große Wohnung.",
+          "en": "I want a big flat."
+        },
+        {
+          "de": "Willst du mitkommen?",
+          "en": "Do you want to come along?"
+        },
+        {
+          "de": "Wir wollen bald umziehen.",
+          "en": "We want to move soon."
+        }
+      ],
+      "emoji": "🙏"
+    },
+    {
+      "word": "Appartement",
+      "display": "das Appartement",
+      "part_of_speech": "noun",
+      "english": "studio flat; small apartment",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "das Appartement",
+      "image_search": "studio apartment",
+      "examples": [
+        {
+          "de": "Das Appartement ist klein.",
+          "en": "The studio flat is small."
+        },
+        {
+          "de": "Ich miete ein Appartement.",
+          "en": "I'm renting a studio flat."
+        },
+        {
+          "de": "Das Appartement hat einen Balkon.",
+          "en": "The studio flat has a balcony."
+        }
+      ],
+      "emoji": "🏢",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Appartements",
+      "source_text": "s Appartement,-s"
+    },
+    {
+      "word": "Aufzug",
+      "display": "der Aufzug",
+      "part_of_speech": "noun",
+      "english": "lift; elevator",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Aufzug",
+      "image_search": "elevator",
+      "examples": [
+        {
+          "de": "Der Aufzug ist kaputt.",
+          "en": "The lift is broken."
+        },
+        {
+          "de": "Wir nehmen den Aufzug.",
+          "en": "We take the lift."
+        },
+        {
+          "de": "Gibt es hier einen Aufzug?",
+          "en": "Is there a lift here?"
+        }
+      ],
+      "emoji": "🛗",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Aufzüge",
+      "source_text": "r Aufzug,¨-e"
+    },
+    {
+      "word": "Bad",
+      "display": "das Bad",
+      "part_of_speech": "noun",
+      "english": "bathroom; bath",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        58
+      ],
+      "tts_text": "das Bad",
+      "image_search": "bathroom",
+      "examples": [
+        {
+          "de": "Das Bad ist sehr klein.",
+          "en": "The bathroom is very small."
+        },
+        {
+          "de": "Die Wohnung hat zwei Bäder.",
+          "en": "The flat has two bathrooms."
+        },
+        {
+          "de": "Ich nehme ein Bad.",
+          "en": "I'm having a bath."
+        }
+      ],
+      "emoji": "🛀",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Bäder",
+      "source_text": "s Bad,¨-er"
+    },
+    {
+      "word": "Balkon",
+      "display": "der Balkon",
+      "part_of_speech": "noun",
+      "english": "balcony",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        58,
+        62
+      ],
+      "tts_text": "der Balkon",
+      "image_search": "balcony",
+      "examples": [
+        {
+          "de": "Die Wohnung hat einen Balkon.",
+          "en": "The flat has a balcony."
+        },
+        {
+          "de": "Wir frühstücken auf dem Balkon.",
+          "en": "We have breakfast on the balcony."
+        },
+        {
+          "de": "Der Balkon ist sonnig.",
+          "en": "The balcony is sunny."
+        }
+      ],
+      "emoji": "🪴",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Balkone",
+      "source_text": "r Balkon,-e/-s"
+    },
+    {
+      "word": "Dach",
+      "display": "das Dach",
+      "part_of_speech": "noun",
+      "english": "roof",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        64
+      ],
+      "tts_text": "das Dach",
+      "image_search": "roof",
+      "examples": [
+        {
+          "de": "Das Dach ist alt.",
+          "en": "The roof is old."
+        },
+        {
+          "de": "Die Katze sitzt auf dem Dach.",
+          "en": "The cat is sitting on the roof."
+        },
+        {
+          "de": "Wir wohnen direkt unter dem Dach.",
+          "en": "We live right under the roof."
+        }
+      ],
+      "emoji": "🛖",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Dächer",
+      "source_text": "s Dach,¨-er"
+    },
+    {
+      "word": "Ehepaar",
+      "display": "das Ehepaar",
+      "part_of_speech": "noun",
+      "english": "married couple",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "das Ehepaar",
+      "image_search": "married couple",
+      "examples": [
+        {
+          "de": "Das Ehepaar sucht eine Wohnung.",
+          "en": "The married couple is looking for a flat."
+        },
+        {
+          "de": "Neben uns wohnt ein Ehepaar.",
+          "en": "A married couple lives next to us."
+        },
+        {
+          "de": "Das Ehepaar hat zwei Kinder.",
+          "en": "The couple has two children."
+        }
+      ],
+      "emoji": "💑",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Ehepaare",
+      "source_text": "s Ehepaar,-e"
+    },
+    {
+      "word": "Einkommen",
+      "display": "das Einkommen",
+      "part_of_speech": "noun",
+      "english": "income",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "das Einkommen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sein Einkommen ist gut.",
+          "en": "His income is good."
+        },
+        {
+          "de": "Wie hoch ist Ihr Einkommen?",
+          "en": "How high is your income?"
+        },
+        {
+          "de": "Die Miete ist zu hoch für unser Einkommen.",
+          "en": "The rent is too high for our income."
+        }
+      ],
+      "emoji": "💰",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Einkommen",
+      "source_text": "s Einkommen,-"
+    },
+    {
+      "word": "Ende",
+      "display": "das Ende",
+      "part_of_speech": "noun",
+      "english": "end",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "das Ende",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Ende des Films ist gut.",
+          "en": "The end of the film is good."
+        },
+        {
+          "de": "Am Ende der Straße ist ein Kiosk.",
+          "en": "At the end of the street there's a kiosk."
+        },
+        {
+          "de": "Ende Juli ziehen wir um.",
+          "en": "We're moving at the end of July."
+        }
+      ],
+      "emoji": "🔚",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Ende"
+    },
+    {
+      "word": "Erdgeschoss",
+      "display": "das Erdgeschoss",
+      "part_of_speech": "noun",
+      "english": "ground floor",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        67
+      ],
+      "tts_text": "das Erdgeschoss",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir wohnen im Erdgeschoss.",
+          "en": "We live on the ground floor."
+        },
+        {
+          "de": "Im Erdgeschoss ist ein Café.",
+          "en": "There's a café on the ground floor."
+        },
+        {
+          "de": "Die Wohnung im Erdgeschoss ist frei.",
+          "en": "The ground-floor flat is available."
+        }
+      ],
+      "emoji": "🏬",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Erdgeschosse",
+      "source_text": "s Erdgeschoss,-e"
+    },
+    {
+      "word": "Erlaubnis",
+      "display": "die Erlaubnis",
+      "part_of_speech": "noun",
+      "english": "permission",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "die Erlaubnis",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich brauche eine Erlaubnis.",
+          "en": "I need permission."
+        },
+        {
+          "de": "Haben Sie eine Erlaubnis?",
+          "en": "Do you have permission?"
+        },
+        {
+          "de": "Ohne Erlaubnis darf man hier nicht bauen.",
+          "en": "You can't build here without permission."
+        }
+      ],
+      "emoji": "📝",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Erlaubnis"
+    },
+    {
+      "word": "Familie",
+      "display": "die Familie",
+      "part_of_speech": "noun",
+      "english": "family",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "die Familie",
+      "image_search": "family",
+      "examples": [
+        {
+          "de": "Meine Familie ist groß.",
+          "en": "My family is big."
+        },
+        {
+          "de": "Die Familie sucht eine Wohnung.",
+          "en": "The family is looking for a flat."
+        },
+        {
+          "de": "Ich besuche meine Familie.",
+          "en": "I'm visiting my family."
+        }
+      ],
+      "emoji": "👨‍👩‍👧",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Familien",
+      "source_text": "e Familie,-n"
+    },
+    {
+      "word": "Fenster",
+      "display": "das Fenster",
+      "part_of_speech": "noun",
+      "english": "window",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58,
+        64
+      ],
+      "tts_text": "das Fenster",
+      "image_search": "window",
+      "examples": [
+        {
+          "de": "Mach bitte das Fenster auf!",
+          "en": "Please open the window!"
+        },
+        {
+          "de": "Das Zimmer hat zwei Fenster.",
+          "en": "The room has two windows."
+        },
+        {
+          "de": "Er schaut aus dem Fenster.",
+          "en": "He looks out of the window."
+        }
+      ],
+      "emoji": "🪟",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Fenster",
+      "source_text": "s Fenster,-"
+    },
+    {
+      "word": "Flur",
+      "display": "der Flur",
+      "part_of_speech": "noun",
+      "english": "hallway; corridor",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        58,
+        59
+      ],
+      "tts_text": "der Flur",
+      "image_search": "hallway",
+      "examples": [
+        {
+          "de": "Die Garderobe ist im Flur.",
+          "en": "The coat rack is in the hallway."
+        },
+        {
+          "de": "Der Flur ist lang.",
+          "en": "The hallway is long."
+        },
+        {
+          "de": "Warte bitte im Flur.",
+          "en": "Please wait in the hallway."
+        }
+      ],
+      "emoji": "🚪",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Flure",
+      "source_text": "r Flur,-e"
+    },
+    {
+      "word": "Fußboden",
+      "display": "der Fußboden",
+      "part_of_speech": "noun",
+      "english": "floor",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Fußboden",
+      "image_search": "wooden floor",
+      "examples": [
+        {
+          "de": "Der Fußboden ist sauber.",
+          "en": "The floor is clean."
+        },
+        {
+          "de": "Das Buch liegt auf dem Fußboden.",
+          "en": "The book is on the floor."
+        },
+        {
+          "de": "Der Fußboden ist aus Holz.",
+          "en": "The floor is made of wood."
+        }
+      ],
+      "emoji": "🟫",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fußböden",
+      "source_text": "r Fußboden,¨"
+    },
+    {
+      "word": "Garage",
+      "display": "die Garage",
+      "part_of_speech": "noun",
+      "english": "garage",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "die Garage",
+      "image_search": "garage",
+      "examples": [
+        {
+          "de": "Das Auto steht in der Garage.",
+          "en": "The car is in the garage."
+        },
+        {
+          "de": "Das Haus hat eine Garage.",
+          "en": "The house has a garage."
+        },
+        {
+          "de": "Die Garage kostet 50 Euro im Monat.",
+          "en": "The garage costs 50 euros a month."
+        }
+      ],
+      "emoji": "🚗",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Garagen",
+      "source_text": "e Garage,-n"
+    },
+    {
+      "word": "Garderobe",
+      "display": "die Garderobe",
+      "part_of_speech": "noun",
+      "english": "coat rack; cloakroom",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "die Garderobe",
+      "image_search": "coat rack",
+      "examples": [
+        {
+          "de": "Die Jacke hängt an der Garderobe.",
+          "en": "The jacket is hanging on the coat rack."
+        },
+        {
+          "de": "Die Garderobe ist im Flur.",
+          "en": "The coat rack is in the hallway."
+        },
+        {
+          "de": "Wo ist die Garderobe?",
+          "en": "Where is the cloakroom?"
+        }
+      ],
+      "emoji": "🧥",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Garderoben",
+      "source_text": "e Garderobe,-n"
+    },
+    {
+      "word": "Garten",
+      "display": "der Garten",
+      "part_of_speech": "noun",
+      "english": "garden",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Garten",
+      "image_search": "garden",
+      "examples": [
+        {
+          "de": "Das Haus hat einen Garten.",
+          "en": "The house has a garden."
+        },
+        {
+          "de": "Die Kinder spielen im Garten.",
+          "en": "The children are playing in the garden."
+        },
+        {
+          "de": "Im Garten ist es ruhig.",
+          "en": "It's quiet in the garden."
+        }
+      ],
+      "emoji": "🌷",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gärten",
+      "source_text": "r Garten,¨"
+    },
+    {
+      "word": "Glück",
+      "display": "das Glück",
+      "part_of_speech": "noun",
+      "english": "luck; happiness",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "das Glück",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Viel Glück!",
+          "en": "Good luck!"
+        },
+        {
+          "de": "Wir haben Glück: Die Wohnung ist frei.",
+          "en": "We're lucky: the flat is available."
+        },
+        {
+          "de": "Das ist Glück!",
+          "en": "That's lucky!"
+        }
+      ],
+      "emoji": "🍀",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Glück"
+    },
+    {
+      "word": "Hochhaus",
+      "display": "das Hochhaus",
+      "part_of_speech": "noun",
+      "english": "high-rise; tower block",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "das Hochhaus",
+      "image_search": "tower block",
+      "examples": [
+        {
+          "de": "Wir wohnen in einem Hochhaus.",
+          "en": "We live in a tower block."
+        },
+        {
+          "de": "Das Hochhaus hat zwanzig Stockwerke.",
+          "en": "The high-rise has twenty floors."
+        },
+        {
+          "de": "Im Hochhaus gibt es einen Aufzug.",
+          "en": "There's a lift in the high-rise."
+        }
+      ],
+      "emoji": "🏙️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hochhäuser",
+      "source_text": "s Hochhaus,¨-er"
+    },
+    {
+      "word": "Hof",
+      "display": "der Hof",
+      "part_of_speech": "noun",
+      "english": "courtyard; yard",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Hof",
+      "image_search": "courtyard",
+      "examples": [
+        {
+          "de": "Die Kinder spielen im Hof.",
+          "en": "The children play in the courtyard."
+        },
+        {
+          "de": "Das Fahrrad steht im Hof.",
+          "en": "The bike is in the yard."
+        },
+        {
+          "de": "Der Hof ist ruhig.",
+          "en": "The courtyard is quiet."
+        }
+      ],
+      "emoji": "🏘️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Höfe",
+      "source_text": "r Hof,¨-e"
+    },
+    {
+      "word": "Hotel",
+      "display": "das Hotel",
+      "part_of_speech": "noun",
+      "english": "hotel",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "das Hotel",
+      "image_search": "hotel",
+      "examples": [
+        {
+          "de": "Wir buchen ein Hotel.",
+          "en": "We're booking a hotel."
+        },
+        {
+          "de": "Das Hotel liegt am Strand.",
+          "en": "The hotel is on the beach."
+        },
+        {
+          "de": "Das Hotel ist teuer.",
+          "en": "The hotel is expensive."
+        }
+      ],
+      "emoji": "🏨",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hotels",
+      "source_text": "s Hotel,-s"
+    },
+    {
+      "word": "Industrie",
+      "display": "die Industrie",
+      "part_of_speech": "noun",
+      "english": "industry",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Industrie",
+      "image_search": "factory",
+      "examples": [
+        {
+          "de": "Hier gibt es viel Industrie.",
+          "en": "There's a lot of industry here."
+        },
+        {
+          "de": "Die Industrie macht Lärm.",
+          "en": "Industry makes noise."
+        },
+        {
+          "de": "Er arbeitet in der Industrie.",
+          "en": "He works in industry."
+        }
+      ],
+      "emoji": "🏭",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Industrien",
+      "source_text": "e Industrie,-n"
+    },
+    {
+      "word": "Insel",
+      "display": "die Insel",
+      "part_of_speech": "noun",
+      "english": "island",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Insel",
+      "image_search": "island",
+      "examples": [
+        {
+          "de": "Wir machen Urlaub auf einer Insel.",
+          "en": "We're on holiday on an island."
+        },
+        {
+          "de": "Die Insel ist klein.",
+          "en": "The island is small."
+        },
+        {
+          "de": "Auf der Insel gibt es keine Autos.",
+          "en": "There are no cars on the island."
+        }
+      ],
+      "emoji": "🏝️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Inseln",
+      "source_text": "e Insel,-n"
+    },
+    {
+      "word": "Keller",
+      "display": "der Keller",
+      "part_of_speech": "noun",
+      "english": "cellar; basement",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        62,
+        67
+      ],
+      "tts_text": "der Keller",
+      "image_search": "cellar",
+      "examples": [
+        {
+          "de": "Das Fahrrad steht im Keller.",
+          "en": "The bike is in the cellar."
+        },
+        {
+          "de": "Der Keller ist dunkel.",
+          "en": "The cellar is dark."
+        },
+        {
+          "de": "Die Wohnung hat einen Keller.",
+          "en": "The flat has a cellar."
+        }
+      ],
+      "emoji": "🪜",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Keller",
+      "source_text": "r Keller,-"
+    },
+    {
+      "word": "Kiosk",
+      "display": "der Kiosk",
+      "part_of_speech": "noun",
+      "english": "kiosk",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "der Kiosk",
+      "image_search": "kiosk",
+      "examples": [
+        {
+          "de": "Ich kaufe die Zeitung am Kiosk.",
+          "en": "I buy the newspaper at the kiosk."
+        },
+        {
+          "de": "Der Kiosk ist an der Ecke.",
+          "en": "The kiosk is on the corner."
+        },
+        {
+          "de": "Der Kiosk ist bis zehn Uhr geöffnet.",
+          "en": "The kiosk is open until ten o'clock."
+        }
+      ],
+      "emoji": "🗞️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kioske",
+      "source_text": "r Kiosk,-e"
+    },
+    {
+      "word": "Komfort",
+      "display": "der Komfort",
+      "part_of_speech": "noun",
+      "english": "comfort; modern conveniences",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Komfort",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung hat viel Komfort.",
+          "en": "The flat is very comfortable."
+        },
+        {
+          "de": "Komfort ist mir wichtig.",
+          "en": "Comfort is important to me."
+        },
+        {
+          "de": "Das Hotel hat wenig Komfort.",
+          "en": "The hotel isn't very comfortable."
+        }
+      ],
+      "emoji": "✨",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Komfort",
+      "review_note": "'Komfort' in flat adverts (page 62) usually means modern conveniences (central heating, bathroom). Check page 62."
+    },
+    {
+      "word": "Krach",
+      "display": "der Krach",
+      "part_of_speech": "noun",
+      "english": "noise; row (argument)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Krach",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Nachbarn machen Krach.",
+          "en": "The neighbours are making noise."
+        },
+        {
+          "de": "Was ist das für ein Krach?",
+          "en": "What's that noise?"
+        },
+        {
+          "de": "Wir haben Krach mit dem Vermieter.",
+          "en": "We're having a row with the landlord."
+        }
+      ],
+      "emoji": "💥",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Krach"
+    },
+    {
+      "word": "Lärm",
+      "display": "der Lärm",
+      "part_of_speech": "noun",
+      "english": "noise",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "der Lärm",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Lärm ist schrecklich.",
+          "en": "The noise is terrible."
+        },
+        {
+          "de": "Hier gibt es viel Lärm.",
+          "en": "There's a lot of noise here."
+        },
+        {
+          "de": "Bei dem Lärm kann ich nicht schlafen.",
+          "en": "I can't sleep with this noise."
+        }
+      ],
+      "emoji": "🔊",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Lärm"
+    },
+    {
+      "word": "Leben",
+      "display": "das Leben",
+      "part_of_speech": "noun",
+      "english": "life",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        61
+      ],
+      "tts_text": "das Leben",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Leben in der Stadt ist teuer.",
+          "en": "Life in the city is expensive."
+        },
+        {
+          "de": "Das Leben ist schön.",
+          "en": "Life is beautiful."
+        },
+        {
+          "de": "Sie ist glücklich mit ihrem Leben.",
+          "en": "She's happy with her life."
+        }
+      ],
+      "emoji": "🌱",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Leben",
+      "source_text": "s Leben,-"
+    },
+    {
+      "word": "Miete",
+      "display": "die Miete",
+      "part_of_speech": "noun",
+      "english": "rent",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        64,
+        66,
+        67
+      ],
+      "tts_text": "die Miete",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Miete ist zu hoch.",
+          "en": "The rent is too high."
+        },
+        {
+          "de": "Wie hoch ist die Miete?",
+          "en": "How much is the rent?"
+        },
+        {
+          "de": "Ich bezahle die Miete am Montag.",
+          "en": "I pay the rent on Monday."
+        }
+      ],
+      "emoji": "🧾",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mieten",
+      "source_text": "e Miete,-n"
+    },
+    {
+      "word": "Mietvertrag",
+      "display": "der Mietvertrag",
+      "part_of_speech": "noun",
+      "english": "rental contract; lease",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        64
+      ],
+      "tts_text": "der Mietvertrag",
+      "image_search": "rental contract",
+      "examples": [
+        {
+          "de": "Ich unterschreibe den Mietvertrag.",
+          "en": "I'm signing the lease."
+        },
+        {
+          "de": "Der Mietvertrag ist für zwei Jahre.",
+          "en": "The lease is for two years."
+        },
+        {
+          "de": "Lesen Sie den Mietvertrag genau!",
+          "en": "Read the lease carefully!"
+        }
+      ],
+      "emoji": "📄",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mietverträge",
+      "source_text": "r Mietvertrag,¨-e"
+    },
+    {
+      "word": "Mutter",
+      "display": "die Mutter",
+      "part_of_speech": "noun",
+      "english": "mother",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        61
+      ],
+      "tts_text": "die Mutter",
+      "image_search": "mother and child",
+      "examples": [
+        {
+          "de": "Meine Mutter wohnt in Köln.",
+          "en": "My mother lives in Cologne."
+        },
+        {
+          "de": "Die Mutter spielt mit dem Kind.",
+          "en": "The mother plays with the child."
+        },
+        {
+          "de": "Ich rufe meine Mutter an.",
+          "en": "I'm calling my mother."
+        }
+      ],
+      "emoji": "👩",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mütter",
+      "source_text": "e Mutter,¨"
+    },
+    {
+      "word": "Nachbar",
+      "display": "der Nachbar",
+      "part_of_speech": "noun",
+      "english": "neighbour",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Nachbar",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Unser Nachbar ist nett.",
+          "en": "Our neighbour is nice."
+        },
+        {
+          "de": "Die Nachbarn machen Krach.",
+          "en": "The neighbours are making noise."
+        },
+        {
+          "de": "Kennst du deine Nachbarn?",
+          "en": "Do you know your neighbours?"
+        }
+      ],
+      "emoji": "🧑‍🤝‍🧑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Nachbarn",
+      "source_text": "r Nachbar,-n"
+    },
+    {
+      "word": "Natur",
+      "display": "die Natur",
+      "part_of_speech": "noun",
+      "english": "nature",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Natur",
+      "image_search": "nature",
+      "examples": [
+        {
+          "de": "Ich liebe die Natur.",
+          "en": "I love nature."
+        },
+        {
+          "de": "Wir wohnen mitten in der Natur.",
+          "en": "We live in the middle of nature."
+        },
+        {
+          "de": "Am Wochenende sind wir in der Natur.",
+          "en": "At the weekend we're out in nature."
+        }
+      ],
+      "emoji": "🌿",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Natur"
+    },
+    {
+      "word": "Nummer",
+      "display": "die Nummer",
+      "part_of_speech": "noun",
+      "english": "number",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "die Nummer",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wie ist deine Nummer?",
+          "en": "What's your number?"
+        },
+        {
+          "de": "Das Haus hat die Nummer 12.",
+          "en": "The house is number 12."
+        },
+        {
+          "de": "Das Zimmer hat die Nummer 5.",
+          "en": "The room is number 5."
+        }
+      ],
+      "emoji": "#️⃣",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nummern",
+      "source_text": "e Nummer,-n"
+    },
+    {
+      "word": "Quadratmeter",
+      "display": "der Quadratmeter",
+      "part_of_speech": "noun",
+      "english": "square metre",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Quadratmeter",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung hat 60 Quadratmeter.",
+          "en": "The flat is 60 square metres."
+        },
+        {
+          "de": "Wie viele Quadratmeter hat das Zimmer?",
+          "en": "How many square metres is the room?"
+        },
+        {
+          "de": "Ein Quadratmeter kostet zehn Euro.",
+          "en": "One square metre costs ten euros."
+        }
+      ],
+      "emoji": "📐",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Quadratmeter",
+      "source_text": "r Quadratmeter,-"
+    },
+    {
+      "word": "Raum",
+      "display": "der Raum",
+      "part_of_speech": "noun",
+      "english": "room; space",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "der Raum",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Raum ist groß und hell.",
+          "en": "The room is big and bright."
+        },
+        {
+          "de": "Die Wohnung hat drei Räume.",
+          "en": "The flat has three rooms."
+        },
+        {
+          "de": "Wir brauchen mehr Raum.",
+          "en": "We need more space."
+        }
+      ],
+      "emoji": "🧱",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Räume",
+      "source_text": "r Raum,¨-e"
+    },
+    {
+      "word": "Reisebüro",
+      "display": "das Reisebüro",
+      "part_of_speech": "noun",
+      "english": "travel agency",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "das Reisebüro",
+      "image_search": "travel agency",
+      "examples": [
+        {
+          "de": "Ich buche den Urlaub im Reisebüro.",
+          "en": "I book the holiday at the travel agency."
+        },
+        {
+          "de": "Das Reisebüro ist geschlossen.",
+          "en": "The travel agency is closed."
+        },
+        {
+          "de": "Sie arbeitet in einem Reisebüro.",
+          "en": "She works at a travel agency."
+        }
+      ],
+      "emoji": "🧳",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Reisebüros",
+      "source_text": "s Reisebüro,-s"
+    },
+    {
+      "word": "Rezeption",
+      "display": "die Rezeption",
+      "part_of_speech": "noun",
+      "english": "reception (desk)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Rezeption",
+      "image_search": "hotel reception",
+      "examples": [
+        {
+          "de": "Fragen Sie an der Rezeption!",
+          "en": "Ask at reception!"
+        },
+        {
+          "de": "Die Rezeption ist immer geöffnet.",
+          "en": "Reception is always open."
+        },
+        {
+          "de": "Der Schlüssel ist an der Rezeption.",
+          "en": "The key is at reception."
+        }
+      ],
+      "emoji": "🛎️",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Rezeption"
+    },
+    {
+      "word": "Ruhe",
+      "display": "die Ruhe",
+      "part_of_speech": "noun",
+      "english": "peace and quiet; rest",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Ruhe",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich brauche Ruhe.",
+          "en": "I need some peace and quiet."
+        },
+        {
+          "de": "Hier hat man Ruhe.",
+          "en": "You get peace and quiet here."
+        },
+        {
+          "de": "Ruhe, bitte!",
+          "en": "Quiet, please!"
+        }
+      ],
+      "emoji": "😌",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Ruhe"
+    },
+    {
+      "word": "Schlafzimmer",
+      "display": "das Schlafzimmer",
+      "part_of_speech": "noun",
+      "english": "bedroom",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        58
+      ],
+      "tts_text": "das Schlafzimmer",
+      "image_search": "bedroom",
+      "examples": [
+        {
+          "de": "Das Schlafzimmer ist klein.",
+          "en": "The bedroom is small."
+        },
+        {
+          "de": "Im Schlafzimmer steht ein Bett.",
+          "en": "There's a bed in the bedroom."
+        },
+        {
+          "de": "Die Wohnung hat zwei Schlafzimmer.",
+          "en": "The flat has two bedrooms."
+        }
+      ],
+      "emoji": "🛏️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Schlafzimmer",
+      "source_text": "s Schlafzimmer,-"
+    },
+    {
+      "word": "Schreibtisch",
+      "display": "der Schreibtisch",
+      "part_of_speech": "noun",
+      "english": "desk",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "der Schreibtisch",
+      "image_search": "desk",
+      "examples": [
+        {
+          "de": "Der Schreibtisch steht am Fenster.",
+          "en": "The desk is by the window."
+        },
+        {
+          "de": "Ich arbeite am Schreibtisch.",
+          "en": "I work at the desk."
+        },
+        {
+          "de": "Der Schreibtisch ist neu.",
+          "en": "The desk is new."
+        }
+      ],
+      "emoji": "🖥️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schreibtische",
+      "source_text": "r Schreibtisch,-e"
+    },
+    {
+      "word": "Sessel",
+      "display": "der Sessel",
+      "part_of_speech": "noun",
+      "english": "armchair",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "der Sessel",
+      "image_search": "armchair",
+      "examples": [
+        {
+          "de": "Der Sessel ist bequem.",
+          "en": "The armchair is comfortable."
+        },
+        {
+          "de": "Opa sitzt im Sessel.",
+          "en": "Grandpa is sitting in the armchair."
+        },
+        {
+          "de": "Wir brauchen einen Sessel.",
+          "en": "We need an armchair."
+        }
+      ],
+      "emoji": "💺",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sessel",
+      "source_text": "r Sessel,-"
+    },
+    {
+      "word": "Sonne",
+      "display": "die Sonne",
+      "part_of_speech": "noun",
+      "english": "sun",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Sonne",
+      "image_search": "sun",
+      "examples": [
+        {
+          "de": "Die Sonne scheint.",
+          "en": "The sun is shining."
+        },
+        {
+          "de": "Der Balkon hat viel Sonne.",
+          "en": "The balcony gets a lot of sun."
+        },
+        {
+          "de": "Wir liegen in der Sonne.",
+          "en": "We're lying in the sun."
+        }
+      ],
+      "emoji": "🌞",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sonnen",
+      "source_text": "e Sonne,-n"
+    },
+    {
+      "word": "Spiegel",
+      "display": "der Spiegel",
+      "part_of_speech": "noun",
+      "english": "mirror",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "der Spiegel",
+      "image_search": "mirror",
+      "examples": [
+        {
+          "de": "Der Spiegel hängt im Bad.",
+          "en": "The mirror is hanging in the bathroom."
+        },
+        {
+          "de": "Sie schaut in den Spiegel.",
+          "en": "She looks in the mirror."
+        },
+        {
+          "de": "Der Spiegel ist groß.",
+          "en": "The mirror is big."
+        }
+      ],
+      "emoji": "🪞",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Spiegel",
+      "source_text": "r Spiegel,-"
+    },
+    {
+      "word": "Stock",
+      "display": "der Stock",
+      "part_of_speech": "noun",
+      "english": "floor; storey",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "der Stock",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir wohnen im dritten Stock.",
+          "en": "We live on the third floor."
+        },
+        {
+          "de": "In welchem Stock wohnst du?",
+          "en": "Which floor do you live on?"
+        },
+        {
+          "de": "Das Hochhaus hat zwanzig Stockwerke.",
+          "en": "The high-rise has twenty floors."
+        }
+      ],
+      "emoji": "🔝",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Stockwerke",
+      "source_text": "r Stock,-werke"
+    },
+    {
+      "word": "Strand",
+      "display": "der Strand",
+      "part_of_speech": "noun",
+      "english": "beach",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "der Strand",
+      "image_search": "beach",
+      "examples": [
+        {
+          "de": "Wir liegen am Strand.",
+          "en": "We're lying on the beach."
+        },
+        {
+          "de": "Das Hotel liegt direkt am Strand.",
+          "en": "The hotel is right on the beach."
+        },
+        {
+          "de": "Der Strand ist herrlich.",
+          "en": "The beach is wonderful."
+        }
+      ],
+      "emoji": "🐚",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Strände",
+      "source_text": "r Strand,¨-e"
+    },
+    {
+      "word": "Streit",
+      "display": "der Streit",
+      "part_of_speech": "noun",
+      "english": "argument; quarrel",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Streit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir haben Streit mit den Nachbarn.",
+          "en": "We're having an argument with the neighbours."
+        },
+        {
+          "de": "Der Streit ist zu Ende.",
+          "en": "The quarrel is over."
+        },
+        {
+          "de": "Ich mag keinen Streit.",
+          "en": "I don't like arguments."
+        }
+      ],
+      "emoji": "😠",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Streitigkeiten",
+      "source_text": "r Streit, Streitigkeiten"
+    },
+    {
+      "word": "Stunde",
+      "display": "die Stunde",
+      "part_of_speech": "noun",
+      "english": "hour; lesson",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        63
+      ],
+      "tts_text": "die Stunde",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Film dauert zwei Stunden.",
+          "en": "The film lasts two hours."
+        },
+        {
+          "de": "Ich warte seit einer Stunde.",
+          "en": "I've been waiting for an hour."
+        },
+        {
+          "de": "Die Deutschstunde beginnt um acht.",
+          "en": "The German lesson starts at eight."
+        }
+      ],
+      "emoji": "⏲️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Stunden",
+      "source_text": "e Stunde,-n"
+    },
+    {
+      "word": "Telefonzelle",
+      "display": "die Telefonzelle",
+      "part_of_speech": "noun",
+      "english": "phone box; phone booth",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Telefonzelle",
+      "image_search": "phone box",
+      "examples": [
+        {
+          "de": "Die Telefonzelle ist an der Ecke.",
+          "en": "The phone box is on the corner."
+        },
+        {
+          "de": "Ich rufe aus der Telefonzelle an.",
+          "en": "I'm calling from the phone box."
+        },
+        {
+          "de": "Es gibt kaum noch Telefonzellen.",
+          "en": "There are hardly any phone boxes left."
+        }
+      ],
+      "emoji": "☎️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Telefonzellen",
+      "source_text": "e Telefonzelle,-n"
+    },
+    {
+      "word": "Teppich",
+      "display": "der Teppich",
+      "part_of_speech": "noun",
+      "english": "carpet; rug",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "der Teppich",
+      "image_search": "rug",
+      "examples": [
+        {
+          "de": "Der Teppich liegt im Wohnzimmer.",
+          "en": "The carpet is in the living room."
+        },
+        {
+          "de": "Der Teppich ist sehr schön.",
+          "en": "The rug is very beautiful."
+        },
+        {
+          "de": "Wir kaufen einen neuen Teppich.",
+          "en": "We're buying a new carpet."
+        }
+      ],
+      "emoji": "🧶",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Teppiche",
+      "source_text": "r Teppich,-e"
+    },
+    {
+      "word": "Terrasse",
+      "display": "die Terrasse",
+      "part_of_speech": "noun",
+      "english": "terrace; patio",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        62,
+        64,
+        65
+      ],
+      "tts_text": "die Terrasse",
+      "image_search": "terrace",
+      "examples": [
+        {
+          "de": "Wir sitzen auf der Terrasse.",
+          "en": "We're sitting on the terrace."
+        },
+        {
+          "de": "Das Haus hat eine große Terrasse.",
+          "en": "The house has a big patio."
+        },
+        {
+          "de": "Auf der Terrasse ist viel Sonne.",
+          "en": "The terrace gets a lot of sun."
+        }
+      ],
+      "emoji": "⛱️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Terrassen",
+      "source_text": "e Terrasse,-n"
+    },
+    {
+      "word": "Toilette",
+      "display": "die Toilette",
+      "part_of_speech": "noun",
+      "english": "toilet",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "die Toilette",
+      "image_search": "toilet",
+      "examples": [
+        {
+          "de": "Wo ist die Toilette?",
+          "en": "Where is the toilet?"
+        },
+        {
+          "de": "Die Toilette ist im Flur.",
+          "en": "The toilet is in the hallway."
+        },
+        {
+          "de": "Die Toilette ist kaputt.",
+          "en": "The toilet is broken."
+        }
+      ],
+      "emoji": "🚽",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Toiletten",
+      "source_text": "e Toilette,-n"
+    },
+    {
+      "word": "Urlaub",
+      "display": "der Urlaub",
+      "part_of_speech": "noun",
+      "english": "holiday; vacation",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "der Urlaub",
+      "image_search": "beach holiday",
+      "examples": [
+        {
+          "de": "Wir machen Urlaub am Meer.",
+          "en": "We're on holiday by the sea."
+        },
+        {
+          "de": "Ich habe im Juli Urlaub.",
+          "en": "I have holiday in July."
+        },
+        {
+          "de": "Schönen Urlaub!",
+          "en": "Have a nice holiday!"
+        }
+      ],
+      "emoji": "🌴",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Urlaub"
+    },
+    {
+      "word": "Urteil",
+      "display": "das Urteil",
+      "part_of_speech": "noun",
+      "english": "verdict; judgement",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64,
+        65
+      ],
+      "tts_text": "das Urteil",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Urteil ist klar.",
+          "en": "The verdict is clear."
+        },
+        {
+          "de": "Der Richter spricht das Urteil.",
+          "en": "The judge gives the verdict."
+        },
+        {
+          "de": "Was ist Ihr Urteil?",
+          "en": "What's your judgement?"
+        }
+      ],
+      "emoji": "🧑‍⚖️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Urteile",
+      "source_text": "s Urteil,-e",
+      "review_note": "'Urteil' (pages 64-65) is next to Streit, Krach and Vermieter, so 'verdict' (in a court case between neighbours) was chosen. Check pages 64-65."
+    },
+    {
+      "word": "Vermieter",
+      "display": "der Vermieter",
+      "part_of_speech": "noun",
+      "english": "landlord",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Vermieter",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Vermieter wohnt im Erdgeschoss.",
+          "en": "The landlord lives on the ground floor."
+        },
+        {
+          "de": "Ich rufe den Vermieter an.",
+          "en": "I'm calling the landlord."
+        },
+        {
+          "de": "Der Vermieter verbietet Haustiere.",
+          "en": "The landlord doesn't allow pets."
+        }
+      ],
+      "emoji": "🧑‍💼",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vermieter",
+      "source_text": "r Vermieter,-"
+    },
+    {
+      "word": "Vogel",
+      "display": "der Vogel",
+      "part_of_speech": "noun",
+      "english": "bird",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "der Vogel",
+      "image_search": "bird",
+      "examples": [
+        {
+          "de": "Der Vogel singt.",
+          "en": "The bird is singing."
+        },
+        {
+          "de": "Im Garten sind viele Vögel.",
+          "en": "There are many birds in the garden."
+        },
+        {
+          "de": "Hast du einen Vogel?",
+          "en": "Do you have a bird?"
+        }
+      ],
+      "emoji": "🐦",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vögel",
+      "source_text": "r Vogel,¨"
+    },
+    {
+      "word": "Vorhang",
+      "display": "der Vorhang",
+      "part_of_speech": "noun",
+      "english": "curtain",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59
+      ],
+      "tts_text": "der Vorhang",
+      "image_search": "curtains",
+      "examples": [
+        {
+          "de": "Mach bitte den Vorhang zu!",
+          "en": "Please close the curtain!"
+        },
+        {
+          "de": "Die Vorhänge sind neu.",
+          "en": "The curtains are new."
+        },
+        {
+          "de": "Der Vorhang ist blau.",
+          "en": "The curtain is blue."
+        }
+      ],
+      "emoji": "🎭",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Vorhänge",
+      "source_text": "r Vorhang,¨-e"
+    },
+    {
+      "word": "Wagen",
+      "display": "der Wagen",
+      "part_of_speech": "noun",
+      "english": "car",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "der Wagen",
+      "image_search": "car",
+      "examples": [
+        {
+          "de": "Der Wagen steht in der Garage.",
+          "en": "The car is in the garage."
+        },
+        {
+          "de": "Mein Wagen ist kaputt.",
+          "en": "My car is broken."
+        },
+        {
+          "de": "Wir fahren mit dem Wagen.",
+          "en": "We're going by car."
+        }
+      ],
+      "emoji": "🚙",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wagen",
+      "source_text": "r Wagen,-"
+    },
+    {
+      "word": "Wald",
+      "display": "der Wald",
+      "part_of_speech": "noun",
+      "english": "forest; woods",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "der Wald",
+      "image_search": "forest",
+      "examples": [
+        {
+          "de": "Wir gehen im Wald spazieren.",
+          "en": "We go for a walk in the forest."
+        },
+        {
+          "de": "Das Haus liegt am Wald.",
+          "en": "The house is by the woods."
+        },
+        {
+          "de": "Im Wald ist es ruhig.",
+          "en": "It's quiet in the forest."
+        }
+      ],
+      "emoji": "🌲",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wälder",
+      "source_text": "r Wald,¨-er"
+    },
+    {
+      "word": "Ware",
+      "display": "die Ware",
+      "part_of_speech": "noun",
+      "english": "goods; product",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "die Ware",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Ware ist neu.",
+          "en": "The goods are new."
+        },
+        {
+          "de": "Der Kiosk verkauft viele Waren.",
+          "en": "The kiosk sells lots of goods."
+        },
+        {
+          "de": "Die Ware ist sehr günstig.",
+          "en": "The product is very cheap."
+        }
+      ],
+      "emoji": "🛍️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Waren",
+      "source_text": "e Ware,-n"
+    },
+    {
+      "word": "WC",
+      "display": "das WC",
+      "part_of_speech": "noun",
+      "english": "toilet; WC",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "das WC",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das WC ist links.",
+          "en": "The toilet is on the left."
+        },
+        {
+          "de": "Die Wohnung hat ein WC.",
+          "en": "The flat has a toilet."
+        },
+        {
+          "de": "Wo ist das WC, bitte?",
+          "en": "Where's the toilet, please?"
+        }
+      ],
+      "emoji": "🚻",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "WCs",
+      "source_text": "s WC,-s"
+    },
+    {
+      "word": "Wiese",
+      "display": "die Wiese",
+      "part_of_speech": "noun",
+      "english": "meadow; field",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "die Wiese",
+      "image_search": "meadow",
+      "examples": [
+        {
+          "de": "Die Kinder spielen auf der Wiese.",
+          "en": "The children play in the meadow."
+        },
+        {
+          "de": "Die Wiese ist grün.",
+          "en": "The meadow is green."
+        },
+        {
+          "de": "Wir liegen auf der Wiese.",
+          "en": "We're lying in the field."
+        }
+      ],
+      "emoji": "🌾",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wiesen",
+      "source_text": "e Wiese,-n"
+    },
+    {
+      "word": "Woche",
+      "display": "die Woche",
+      "part_of_speech": "noun",
+      "english": "week",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58,
+        62
+      ],
+      "tts_text": "die Woche",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Woche hat sieben Tage.",
+          "en": "The week has seven days."
+        },
+        {
+          "de": "Nächste Woche ziehen wir um.",
+          "en": "We're moving next week."
+        },
+        {
+          "de": "Ich arbeite fünf Tage pro Woche.",
+          "en": "I work five days a week."
+        }
+      ],
+      "emoji": "7️⃣",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wochen",
+      "source_text": "e Woche,-n"
+    },
+    {
+      "word": "Wohnzimmer",
+      "display": "das Wohnzimmer",
+      "part_of_speech": "noun",
+      "english": "living room",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        57,
+        58
+      ],
+      "tts_text": "das Wohnzimmer",
+      "image_search": "living room",
+      "examples": [
+        {
+          "de": "Das Wohnzimmer ist groß.",
+          "en": "The living room is big."
+        },
+        {
+          "de": "Wir sehen im Wohnzimmer fern.",
+          "en": "We watch TV in the living room."
+        },
+        {
+          "de": "Der Teppich liegt im Wohnzimmer.",
+          "en": "The carpet is in the living room."
+        }
+      ],
+      "emoji": "🛋️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Wohnzimmer",
+      "source_text": "s Wohnzimmer,-"
+    },
+    {
+      "word": "Zimmer",
+      "display": "das Zimmer",
+      "part_of_speech": "noun",
+      "english": "room",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "das Zimmer",
+      "image_search": "room",
+      "examples": [
+        {
+          "de": "Das Zimmer ist hell.",
+          "en": "The room is bright."
+        },
+        {
+          "de": "Die Wohnung hat drei Zimmer.",
+          "en": "The flat has three rooms."
+        },
+        {
+          "de": "Mein Zimmer ist klein.",
+          "en": "My room is small."
+        }
+      ],
+      "emoji": "🔑",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Zimmer",
+      "source_text": "s Zimmer,-"
+    },
+    {
+      "word": "direkt",
+      "display": "direkt",
+      "part_of_speech": "adjective",
+      "english": "direct; right (next to)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "direkt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Hotel liegt direkt am Strand.",
+          "en": "The hotel is right on the beach."
+        },
+        {
+          "de": "Gibt es einen direkten Zug?",
+          "en": "Is there a direct train?"
+        },
+        {
+          "de": "Der Kiosk ist direkt neben dem Haus.",
+          "en": "The kiosk is right next to the house."
+        }
+      ],
+      "emoji": "🎯"
+    },
+    {
+      "word": "fest",
+      "display": "fest",
+      "part_of_speech": "adjective",
+      "english": "firm; fixed; permanent",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "fest",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er hat eine feste Arbeit.",
+          "en": "He has a permanent job."
+        },
+        {
+          "de": "Die Miete ist fest.",
+          "en": "The rent is fixed."
+        },
+        {
+          "de": "Halt dich fest!",
+          "en": "Hold on tight!"
+        }
+      ],
+      "emoji": "🔩",
+      "review_note": "'fest' (page 62) can mean 'firm', 'fixed' or 'permanent'. Check which one page 62 uses."
+    },
+    {
+      "word": "glücklich",
+      "display": "glücklich",
+      "part_of_speech": "adjective",
+      "english": "happy",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        61,
+        66
+      ],
+      "tts_text": "glücklich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir sind sehr glücklich.",
+          "en": "We're very happy."
+        },
+        {
+          "de": "Sie ist glücklich in der neuen Wohnung.",
+          "en": "She's happy in the new flat."
+        },
+        {
+          "de": "Er sieht glücklich aus.",
+          "en": "He looks happy."
+        }
+      ],
+      "emoji": "😄"
+    },
+    {
+      "word": "günstig",
+      "display": "günstig",
+      "part_of_speech": "adjective",
+      "english": "cheap; good value",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "günstig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist günstig.",
+          "en": "The flat is good value."
+        },
+        {
+          "de": "Das Hotel ist sehr günstig.",
+          "en": "The hotel is very cheap."
+        },
+        {
+          "de": "Die Miete ist günstig.",
+          "en": "The rent is reasonable."
+        }
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "word": "hässlich",
+      "display": "hässlich",
+      "part_of_speech": "adjective",
+      "english": "ugly",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        60
+      ],
+      "tts_text": "hässlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Hochhaus ist hässlich.",
+          "en": "The tower block is ugly."
+        },
+        {
+          "de": "Der Teppich ist hässlich.",
+          "en": "The carpet is ugly."
+        },
+        {
+          "de": "Ich finde die Lampe hässlich.",
+          "en": "I think the lamp is ugly."
+        }
+      ],
+      "emoji": "👹"
+    },
+    {
+      "word": "interessant",
+      "display": "interessant",
+      "part_of_speech": "adjective",
+      "english": "interesting",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        32,
+        68
+      ],
+      "tts_text": "interessant",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Buch ist interessant.",
+          "en": "The book is interesting."
+        },
+        {
+          "de": "Die Wohnung ist interessant.",
+          "en": "The flat is interesting."
+        },
+        {
+          "de": "Das klingt interessant.",
+          "en": "That sounds interesting."
+        }
+      ],
+      "emoji": "🧐"
+    },
+    {
+      "word": "privat",
+      "display": "privat",
+      "part_of_speech": "adjective",
+      "english": "private",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        67
+      ],
+      "tts_text": "privat",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist privat.",
+          "en": "That's private."
+        },
+        {
+          "de": "Der Garten ist privat.",
+          "en": "The garden is private."
+        },
+        {
+          "de": "Das Zimmer hat ein privates Bad.",
+          "en": "The room has a private bathroom."
+        }
+      ],
+      "emoji": "🔐"
+    },
+    {
+      "word": "ruhig",
+      "display": "ruhig",
+      "part_of_speech": "adjective",
+      "english": "quiet; calm",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "ruhig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist sehr ruhig.",
+          "en": "The flat is very quiet."
+        },
+        {
+          "de": "Der Garten ist ruhig.",
+          "en": "The garden is quiet."
+        },
+        {
+          "de": "Bleib ruhig!",
+          "en": "Stay calm!"
+        }
+      ],
+      "emoji": "🧘"
+    },
+    {
+      "word": "sauber",
+      "display": "sauber",
+      "part_of_speech": "adjective",
+      "english": "clean",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "sauber",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist sauber.",
+          "en": "The flat is clean."
+        },
+        {
+          "de": "Der Strand ist sauber.",
+          "en": "The beach is clean."
+        },
+        {
+          "de": "Ist der Teppich sauber?",
+          "en": "Is the carpet clean?"
+        }
+      ],
+      "emoji": "🧼"
+    },
+    {
+      "word": "schlecht",
+      "display": "schlecht",
+      "part_of_speech": "adjective",
+      "english": "bad",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "schlecht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Wetter ist schlecht.",
+          "en": "The weather is bad."
+        },
+        {
+          "de": "Mir geht es schlecht.",
+          "en": "I'm not feeling well."
+        },
+        {
+          "de": "Die Wohnung ist nicht schlecht.",
+          "en": "The flat isn't bad."
+        }
+      ],
+      "emoji": "👎"
+    },
+    {
+      "word": "schön",
+      "display": "schön",
+      "part_of_speech": "adjective",
+      "english": "beautiful; nice",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58,
+        61
+      ],
+      "tts_text": "schön",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist schön.",
+          "en": "The flat is nice."
+        },
+        {
+          "de": "Schönes Wochenende!",
+          "en": "Have a nice weekend!"
+        },
+        {
+          "de": "Der Garten ist sehr schön.",
+          "en": "The garden is very beautiful."
+        }
+      ],
+      "emoji": "🌸"
+    },
+    {
+      "word": "teuer",
+      "display": "teuer",
+      "part_of_speech": "adjective",
+      "english": "expensive",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        60
+      ],
+      "tts_text": "teuer",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Miete ist teuer.",
+          "en": "The rent is expensive."
+        },
+        {
+          "de": "Das Hotel ist zu teuer.",
+          "en": "The hotel is too expensive."
+        },
+        {
+          "de": "Wie teuer ist das Zimmer?",
+          "en": "How expensive is the room?"
+        }
+      ],
+      "emoji": "💸"
+    },
+    {
+      "word": "willkommen",
+      "display": "willkommen",
+      "part_of_speech": "adjective",
+      "english": "welcome",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "willkommen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Herzlich willkommen!",
+          "en": "A warm welcome!"
+        },
+        {
+          "de": "Willkommen in Berlin!",
+          "en": "Welcome to Berlin!"
+        },
+        {
+          "de": "Du bist hier immer willkommen.",
+          "en": "You're always welcome here."
+        }
+      ],
+      "emoji": "🙌"
+    },
+    {
+      "word": "zufrieden",
+      "display": "zufrieden",
+      "part_of_speech": "adjective",
+      "english": "satisfied; content",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58,
+        66
+      ],
+      "tts_text": "zufrieden",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin mit der Wohnung zufrieden.",
+          "en": "I'm happy with the flat."
+        },
+        {
+          "de": "Bist du zufrieden?",
+          "en": "Are you satisfied?"
+        },
+        {
+          "de": "Der Vermieter ist zufrieden.",
+          "en": "The landlord is satisfied."
+        }
+      ],
+      "emoji": "🙂"
+    },
+    {
+      "word": "bald",
+      "display": "bald",
+      "part_of_speech": "adverb",
+      "english": "soon",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "bald",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir ziehen bald um.",
+          "en": "We're moving soon."
+        },
+        {
+          "de": "Bis bald!",
+          "en": "See you soon!"
+        },
+        {
+          "de": "Ich komme bald.",
+          "en": "I'm coming soon."
+        }
+      ],
+      "emoji": "🔜"
+    },
+    {
+      "word": "draußen",
+      "display": "draußen",
+      "part_of_speech": "adverb",
+      "english": "outside",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "draußen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Kinder spielen draußen.",
+          "en": "The children are playing outside."
+        },
+        {
+          "de": "Draußen ist es kalt.",
+          "en": "It's cold outside."
+        },
+        {
+          "de": "Wir essen heute draußen.",
+          "en": "We're eating outside today."
+        }
+      ],
+      "emoji": "🌤️"
+    },
+    {
+      "word": "eigentlich",
+      "display": "eigentlich",
+      "part_of_speech": "adverb",
+      "english": "actually; really",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "eigentlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Eigentlich wohne ich gern hier.",
+          "en": "Actually, I like living here."
+        },
+        {
+          "de": "Was machst du eigentlich?",
+          "en": "What do you actually do?"
+        },
+        {
+          "de": "Eigentlich ist die Wohnung zu teuer.",
+          "en": "Actually, the flat is too expensive."
+        }
+      ],
+      "emoji": "💭"
+    },
+    {
+      "word": "endlich",
+      "display": "endlich",
+      "part_of_speech": "adverb",
+      "english": "finally; at last",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "endlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Endlich haben wir eine Wohnung!",
+          "en": "At last we have a flat!"
+        },
+        {
+          "de": "Endlich ist Wochenende.",
+          "en": "Finally it's the weekend."
+        },
+        {
+          "de": "Komm endlich!",
+          "en": "Come on, hurry up!"
+        }
+      ],
+      "emoji": "🥳"
+    },
+    {
+      "word": "nachts",
+      "display": "nachts",
+      "part_of_speech": "adverb",
+      "english": "at night",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "nachts",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Nachts ist es hier ruhig.",
+          "en": "It's quiet here at night."
+        },
+        {
+          "de": "Die Nachbarn machen nachts Lärm.",
+          "en": "The neighbours make noise at night."
+        },
+        {
+          "de": "Er arbeitet nachts.",
+          "en": "He works at night."
+        }
+      ],
+      "emoji": "🌃"
+    },
+    {
+      "word": "sogar",
+      "display": "sogar",
+      "part_of_speech": "adverb",
+      "english": "even",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "sogar",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung hat sogar einen Garten.",
+          "en": "The flat even has a garden."
+        },
+        {
+          "de": "Sogar der Aufzug ist neu.",
+          "en": "Even the lift is new."
+        },
+        {
+          "de": "Er arbeitet sogar am Sonntag.",
+          "en": "He even works on Sunday."
+        }
+      ],
+      "emoji": "➕"
+    },
+    {
+      "word": "vorher",
+      "display": "vorher",
+      "part_of_speech": "adverb",
+      "english": "before; beforehand",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "vorher",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ruf bitte vorher an!",
+          "en": "Please call beforehand!"
+        },
+        {
+          "de": "Vorher frühstücken wir.",
+          "en": "Before that we have breakfast."
+        },
+        {
+          "de": "Ich sage es dir vorher.",
+          "en": "I'll tell you beforehand."
+        }
+      ],
+      "emoji": "⏮️"
+    },
+    {
+      "word": "ziemlich",
+      "display": "ziemlich",
+      "part_of_speech": "adverb",
+      "english": "quite; rather",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        58
+      ],
+      "tts_text": "ziemlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist ziemlich groß.",
+          "en": "The flat is quite big."
+        },
+        {
+          "de": "Die Miete ist ziemlich teuer.",
+          "en": "The rent is rather expensive."
+        },
+        {
+          "de": "Es ist ziemlich spät.",
+          "en": "It's quite late."
+        }
+      ],
+      "emoji": "📏"
+    },
+    {
+      "word": "ab",
+      "display": "ab",
+      "part_of_speech": "preposition",
+      "english": "from (a time on)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "ab",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist ab Juli frei.",
+          "en": "The flat is available from July."
+        },
+        {
+          "de": "Ab Montag arbeite ich.",
+          "en": "From Monday I'm working."
+        },
+        {
+          "de": "Ab acht Uhr ist die Rezeption geöffnet.",
+          "en": "Reception is open from eight o'clock."
+        }
+      ],
+      "emoji": "▶️"
+    },
+    {
+      "word": "alles",
+      "display": "alles",
+      "part_of_speech": "pronoun",
+      "english": "everything",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "alles",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Alles ist neu.",
+          "en": "Everything is new."
+        },
+        {
+          "de": "Ist alles in Ordnung?",
+          "en": "Is everything all right?"
+        },
+        {
+          "de": "Ich habe alles.",
+          "en": "I have everything."
+        }
+      ],
+      "emoji": "🌐"
+    },
+    {
+      "word": "an",
+      "display": "an",
+      "part_of_speech": "preposition",
+      "english": "at; on (a wall); by",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        64
+      ],
+      "tts_text": "an",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Bild hängt an der Wand.",
+          "en": "The picture is hanging on the wall."
+        },
+        {
+          "de": "Wir wohnen am Meer.",
+          "en": "We live by the sea."
+        },
+        {
+          "de": "Ich sitze am Schreibtisch.",
+          "en": "I'm sitting at the desk."
+        }
+      ],
+      "emoji": "🖼️"
+    },
+    {
+      "word": "außerhalb",
+      "display": "außerhalb",
+      "part_of_speech": "preposition",
+      "english": "outside (of)",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "außerhalb",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir wohnen außerhalb der Stadt.",
+          "en": "We live outside the town."
+        },
+        {
+          "de": "Das Hotel liegt außerhalb.",
+          "en": "The hotel is outside town."
+        },
+        {
+          "de": "Außerhalb ist die Miete günstig.",
+          "en": "Outside town the rent is cheap."
+        }
+      ],
+      "emoji": "🗺️"
+    },
+    {
+      "word": "beide",
+      "display": "beide, beides",
+      "part_of_speech": "pronoun",
+      "english": "both",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "beide, beides",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Beide Zimmer sind groß.",
+          "en": "Both rooms are big."
+        },
+        {
+          "de": "Wir kommen beide.",
+          "en": "We're both coming."
+        },
+        {
+          "de": "Ich nehme beides.",
+          "en": "I'll take both."
+        }
+      ],
+      "emoji": "👯",
+      "source_text": "beide, beides"
+    },
+    {
+      "word": "für",
+      "display": "für",
+      "part_of_speech": "preposition",
+      "english": "for",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        59,
+        61
+      ],
+      "tts_text": "für",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist für dich.",
+          "en": "That's for you."
+        },
+        {
+          "de": "Die Wohnung ist zu klein für uns.",
+          "en": "The flat is too small for us."
+        },
+        {
+          "de": "Ich suche ein Zimmer für zwei Wochen.",
+          "en": "I'm looking for a room for two weeks."
+        }
+      ],
+      "emoji": "🫴"
+    },
+    {
+      "word": "gar nicht",
+      "display": "gar nicht",
+      "part_of_speech": "adverb",
+      "english": "not at all",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "gar nicht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das finde ich gar nicht gut.",
+          "en": "I don't like that at all."
+        },
+        {
+          "de": "Die Wohnung ist gar nicht teuer.",
+          "en": "The flat isn't expensive at all."
+        },
+        {
+          "de": "Ich bin gar nicht müde.",
+          "en": "I'm not tired at all."
+        }
+      ],
+      "emoji": "🙅"
+    },
+    {
+      "word": "niemand",
+      "display": "niemand",
+      "part_of_speech": "pronoun",
+      "english": "nobody; no one",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "niemand",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Niemand ist zu Hause.",
+          "en": "Nobody is at home."
+        },
+        {
+          "de": "Ich kenne hier niemand.",
+          "en": "I don't know anyone here."
+        },
+        {
+          "de": "Niemand wohnt im Erdgeschoss.",
+          "en": "Nobody lives on the ground floor."
+        }
+      ],
+      "emoji": "👻"
+    },
+    {
+      "word": "ohne",
+      "display": "ohne",
+      "part_of_speech": "preposition",
+      "english": "without",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62,
+        64
+      ],
+      "tts_text": "ohne",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich trinke Kaffee ohne Milch.",
+          "en": "I drink coffee without milk."
+        },
+        {
+          "de": "Die Wohnung ist ohne Balkon.",
+          "en": "The flat has no balcony."
+        },
+        {
+          "de": "Ohne Aufzug ist es schwer.",
+          "en": "Without a lift it's hard."
+        }
+      ],
+      "emoji": "➖"
+    },
+    {
+      "word": "trotzdem",
+      "display": "trotzdem",
+      "part_of_speech": "adverb",
+      "english": "anyway; nevertheless",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        63
+      ],
+      "tts_text": "trotzdem",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wohnung ist teuer, trotzdem nehmen wir sie.",
+          "en": "The flat is expensive, but we're taking it anyway."
+        },
+        {
+          "de": "Es regnet, trotzdem gehen wir spazieren.",
+          "en": "It's raining, but we're going for a walk anyway."
+        },
+        {
+          "de": "Ich bin müde, aber ich komme trotzdem.",
+          "en": "I'm tired, but I'm coming anyway."
+        }
+      ],
+      "emoji": "💪"
+    },
+    {
+      "word": "unser",
+      "display": "unser",
+      "part_of_speech": "possessive",
+      "english": "our",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "unser",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Unser Haus ist alt.",
+          "en": "Our house is old."
+        },
+        {
+          "de": "Das ist unsere Wohnung.",
+          "en": "This is our flat."
+        },
+        {
+          "de": "Unser Garten ist groß.",
+          "en": "Our garden is big."
+        }
+      ],
+      "emoji": "🏡"
+    },
+    {
+      "word": "was für",
+      "display": "was für",
+      "part_of_speech": "question_word",
+      "english": "what kind of?",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        62
+      ],
+      "tts_text": "was für",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Was für eine Wohnung suchen Sie?",
+          "en": "What kind of flat are you looking for?"
+        },
+        {
+          "de": "Was für ein Auto hast du?",
+          "en": "What kind of car do you have?"
+        },
+        {
+          "de": "Was für Möbel brauchst du?",
+          "en": "What kind of furniture do you need?"
+        }
+      ],
+      "emoji": "❓",
+      "source_text": "was für"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "okay",
+      "english": "okay",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "okay",
+      "example": "Okay, ich komme mit."
+    },
+    {
+      "text": "Platz haben",
+      "english": "to have room; to have space",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        66
+      ],
+      "tts_text": "Platz haben",
+      "example": "Im Wohnzimmer haben wir viel Platz."
+    },
+    {
+      "text": "Ruhe finden",
+      "english": "to find peace and quiet",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        67
+      ],
+      "tts_text": "Ruhe finden",
+      "example": "Im Garten finde ich Ruhe."
+    },
+    {
+      "text": "zu Hause",
+      "english": "at home",
+      "cefr": "A1",
+      "lesson": 5,
+      "references": [
+        61
+      ],
+      "tts_text": "zu Hause",
+      "example": "Ich bin heute zu Hause."
+    }
+  ],
+  "abbreviations": [
+    {
+      "text": "m²",
+      "printed": "m² r Quadratmeter,-",
+      "full": "der Quadratmeter",
+      "english": "square metre",
+      "references": [
+        62
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Indefinitpronomen",
+      "english_topic": "Indefinite pronouns",
+      "section_reference": "§13",
+      "rows": [
+        {
+          "gender": "masculine",
+          "sentence": "Ich brauche einen Schrank.",
+          "nominative": [
+            "Hier ist einer.",
+            "Hier ist keiner."
+          ],
+          "accusative": [
+            "Ich habe einen.",
+            "Ich habe keinen."
+          ]
+        },
+        {
+          "gender": "feminine",
+          "sentence": "Ich brauche eine Kommode.",
+          "nominative": [
+            "Hier ist eine.",
+            "Hier ist keine."
+          ],
+          "accusative": [
+            "Ich habe eine.",
+            "Ich habe keine."
+          ]
+        },
+        {
+          "gender": "neuter",
+          "sentence": "Ich brauche ein Bett.",
+          "nominative": [
+            "Hier ist eins.",
+            "Hier ist keins."
+          ],
+          "accusative": [
+            "Ich habe eins.",
+            "Ich habe keins."
+          ]
+        },
+        {
+          "gender": "plural",
+          "sentence": "Ich brauche Bilder.",
+          "nominative": [
+            "Hier sind welche.",
+            "Hier sind keine."
+          ],
+          "accusative": [
+            "Ich habe welche.",
+            "Ich habe keine."
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Wo? (in, an, auf + Dativ)",
+      "english_topic": "Where? (in, an, auf with the dative)",
+      "section_reference": "§3, §16a, §44",
+      "forms": {
+        "der Bungalow": {
+          "in": [
+            "im Bungalow",
+            "in meinem Bungalow",
+            "in Ihrem Bungalow"
+          ],
+          "an": [
+            "am Bungalow",
+            "an meinem Bungalow",
+            "an Ihrem Bungalow"
+          ],
+          "auf": [
+            "auf dem Bungalow",
+            "auf meinem Bungalow",
+            "auf Ihrem Bungalow"
+          ]
+        },
+        "die Garage": {
+          "in": [
+            "in der Garage",
+            "in meiner Garage",
+            "in Ihrer Garage"
+          ],
+          "an": [
+            "an der Garage",
+            "an meiner Garage",
+            "an Ihrer Garage"
+          ],
+          "auf": [
+            "auf der Garage",
+            "auf meiner Garage",
+            "auf Ihrer Garage"
+          ]
+        },
+        "das Haus": {
+          "in": [
+            "im Haus",
+            "in meinem Haus",
+            "in Ihrem Haus"
+          ],
+          "an": [
+            "am Haus",
+            "an meinem Haus",
+            "an Ihrem Haus"
+          ],
+          "auf": [
+            "auf dem Haus",
+            "auf meinem Haus",
+            "auf Ihrem Haus"
+          ]
+        }
+      }
+    }
+  ]
+}

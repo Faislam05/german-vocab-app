@@ -1,0 +1,1028 @@
+{
+  "lesson": 5,
+  "title": "Lektion 5",
+  "source_pages": [
+    54,
+    55
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change",
+    "'Ausdrücke und Abkürzungen' is one section in this lesson; m² is stored under abbreviations"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "anrufen",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "aussehen",
+        "references": [
+          60
+        ]
+      },
+      {
+        "text": "baden",
+        "references": [
+          58,
+          68
+        ]
+      },
+      {
+        "text": "bauen",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "buchen",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "diskutieren",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "einziehen",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "finden",
+        "references": [
+          60
+        ]
+      },
+      {
+        "text": "gucken",
+        "references": [
+          61
+        ]
+      },
+      {
+        "text": "herstellen",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "informieren",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "leihen",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "liegen",
+        "references": [
+          18,
+          62
+        ]
+      },
+      {
+        "text": "schauen",
+        "references": [
+          60,
+          61
+        ]
+      },
+      {
+        "text": "suchen",
+        "references": [
+          63,
+          66
+        ]
+      },
+      {
+        "text": "tun",
+        "references": [
+          65
+        ]
+      },
+      {
+        "text": "umziehen",
+        "references": [
+          58
+        ]
+      },
+      {
+        "text": "verbieten",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "verdienen",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "wollen",
+        "references": [
+          63
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Appartement",
+        "printed": "s Appartement,-s",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Aufzug",
+        "printed": "r Aufzug,¨-e",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Bad",
+        "printed": "s Bad,¨-er",
+        "references": [
+          57,
+          58
+        ]
+      },
+      {
+        "text": "Balkon",
+        "printed": "r Balkon,-e/-s",
+        "references": [
+          57,
+          58,
+          62
+        ]
+      },
+      {
+        "text": "Dach",
+        "printed": "s Dach,¨-er",
+        "references": [
+          62,
+          64
+        ]
+      },
+      {
+        "text": "Ehepaar",
+        "printed": "s Ehepaar,-e",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Einkommen",
+        "printed": "s Einkommen,-",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "Ende",
+        "printed": "s Ende",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "Erdgeschoss",
+        "printed": "s Erdgeschoss,-e",
+        "references": [
+          62,
+          67
+        ]
+      },
+      {
+        "text": "Erlaubnis",
+        "printed": "e Erlaubnis",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Familie",
+        "printed": "e Familie,-n",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "Fenster",
+        "printed": "s Fenster,-",
+        "references": [
+          58,
+          64
+        ]
+      },
+      {
+        "text": "Flur",
+        "printed": "r Flur,-e",
+        "references": [
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "text": "Fußboden",
+        "printed": "r Fußboden,¨",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Garage",
+        "printed": "e Garage,-n",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Garderobe",
+        "printed": "e Garderobe,-n",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Garten",
+        "printed": "r Garten,¨",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Glück",
+        "printed": "s Glück",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "Hochhaus",
+        "printed": "s Hochhaus,¨-er",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "Hof",
+        "printed": "r Hof,¨-e",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Hotel",
+        "printed": "s Hotel,-s",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Industrie",
+        "printed": "e Industrie,-n",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Insel",
+        "printed": "e Insel,-n",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Keller",
+        "printed": "r Keller,-",
+        "references": [
+          57,
+          62,
+          67
+        ]
+      },
+      {
+        "text": "Kiosk",
+        "printed": "r Kiosk,-e",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Komfort",
+        "printed": "r Komfort",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Krach",
+        "printed": "r Krach",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Lärm",
+        "printed": "r Lärm",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "Leben",
+        "printed": "s Leben,-",
+        "references": [
+          61
+        ]
+      },
+      {
+        "text": "Miete",
+        "printed": "e Miete,-n",
+        "references": [
+          62,
+          64,
+          66,
+          67
+        ]
+      },
+      {
+        "text": "Mietvertrag",
+        "printed": "r Mietvertrag,¨-e",
+        "references": [
+          62,
+          64
+        ]
+      },
+      {
+        "text": "Mutter",
+        "printed": "e Mutter,¨",
+        "references": [
+          61
+        ]
+      },
+      {
+        "text": "Nachbar",
+        "printed": "r Nachbar,-n",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Natur",
+        "printed": "e Natur",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Nummer",
+        "printed": "e Nummer,-n",
+        "references": [
+          58
+        ]
+      },
+      {
+        "text": "Quadratmeter",
+        "printed": "r Quadratmeter,-",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Raum",
+        "printed": "r Raum,¨-e",
+        "references": [
+          58
+        ]
+      },
+      {
+        "text": "Reisebüro",
+        "printed": "s Reisebüro,-s",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Rezeption",
+        "printed": "e Rezeption",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Ruhe",
+        "printed": "e Ruhe",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Schlafzimmer",
+        "printed": "s Schlafzimmer,-",
+        "references": [
+          57,
+          58
+        ]
+      },
+      {
+        "text": "Schreibtisch",
+        "printed": "r Schreibtisch,-e",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Sessel",
+        "printed": "r Sessel,-",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Sonne",
+        "printed": "e Sonne,-n",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Spiegel",
+        "printed": "r Spiegel,-",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Stock",
+        "printed": "r Stock,-werke",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Strand",
+        "printed": "r Strand,¨-e",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Streit",
+        "printed": "r Streit, Streitigkeiten",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Stunde",
+        "printed": "e Stunde,-n",
+        "references": [
+          62,
+          63
+        ]
+      },
+      {
+        "text": "Telefonzelle",
+        "printed": "e Telefonzelle,-n",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Teppich",
+        "printed": "r Teppich,-e",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Terrasse",
+        "printed": "e Terrasse,-n",
+        "references": [
+          57,
+          62,
+          64,
+          65
+        ]
+      },
+      {
+        "text": "Toilette",
+        "printed": "e Toilette,-n",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Urlaub",
+        "printed": "r Urlaub",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Urteil",
+        "printed": "s Urteil,-e",
+        "references": [
+          64,
+          65
+        ]
+      },
+      {
+        "text": "Vermieter",
+        "printed": "r Vermieter,-",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Vogel",
+        "printed": "r Vogel,¨",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "Vorhang",
+        "printed": "r Vorhang,¨-e",
+        "references": [
+          59
+        ]
+      },
+      {
+        "text": "Wagen",
+        "printed": "r Wagen,-",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Wald",
+        "printed": "r Wald,¨-er",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Ware",
+        "printed": "e Ware,-n",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "WC",
+        "printed": "s WC,-s",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "Wiese",
+        "printed": "e Wiese,-n",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "Woche",
+        "printed": "e Woche,-n",
+        "references": [
+          58,
+          62
+        ]
+      },
+      {
+        "text": "Wohnzimmer",
+        "printed": "s Wohnzimmer,-",
+        "references": [
+          57,
+          58
+        ]
+      },
+      {
+        "text": "Zimmer",
+        "printed": "s Zimmer,-",
+        "references": [
+          58
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "direkt",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "fest",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "glücklich",
+        "references": [
+          61,
+          66
+        ]
+      },
+      {
+        "text": "günstig",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "hässlich",
+        "references": [
+          60
+        ]
+      },
+      {
+        "text": "interessant",
+        "references": [
+          32,
+          68
+        ]
+      },
+      {
+        "text": "privat",
+        "references": [
+          62,
+          67
+        ]
+      },
+      {
+        "text": "ruhig",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "sauber",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "schlecht",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "schön",
+        "references": [
+          58,
+          61
+        ]
+      },
+      {
+        "text": "teuer",
+        "references": [
+          60
+        ]
+      },
+      {
+        "text": "willkommen",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "zufrieden",
+        "references": [
+          58,
+          66
+        ]
+      },
+      {
+        "text": "frei",
+        "references": [
+          61
+        ]
+      },
+      {
+        "text": "herzlich",
+        "references": [
+          66
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "bald",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "draußen",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "eigentlich",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "endlich",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "nachts",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "sogar",
+        "references": [
+          58
+        ]
+      },
+      {
+        "text": "vorher",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "ziemlich",
+        "references": [
+          58
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "ab",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "alles",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "an",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "auf",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "außerhalb",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "beide, beides",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "für",
+        "references": [
+          59,
+          61
+        ]
+      },
+      {
+        "text": "gar nicht",
+        "references": [
+          66
+        ]
+      },
+      {
+        "text": "in",
+        "references": [
+          64
+        ]
+      },
+      {
+        "text": "niemand",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "ohne",
+        "references": [
+          62,
+          64
+        ]
+      },
+      {
+        "text": "trotzdem",
+        "references": [
+          63
+        ]
+      },
+      {
+        "text": "unser",
+        "references": [
+          67
+        ]
+      },
+      {
+        "text": "was für",
+        "references": [
+          62
+        ]
+      },
+      {
+        "text": "zu mit Adjektiv",
+        "references": [
+          60
+        ]
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "text": "okay",
+      "references": [
+        66
+      ]
+    },
+    {
+      "text": "Platz haben",
+      "references": [
+        66
+      ]
+    },
+    {
+      "text": "Ruhe finden",
+      "references": [
+        67
+      ]
+    },
+    {
+      "text": "zu Hause",
+      "references": [
+        61
+      ]
+    }
+  ],
+  "abbreviations": [
+    {
+      "text": "m²",
+      "printed": "m² r Quadratmeter,-",
+      "full": "der Quadratmeter",
+      "english": "square metre",
+      "references": [
+        62
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Indefinitpronomen",
+      "english_topic": "Indefinite pronouns",
+      "section_reference": "§13",
+      "rows": [
+        {
+          "gender": "masculine",
+          "sentence": "Ich brauche einen Schrank.",
+          "nominative": [
+            "Hier ist einer.",
+            "Hier ist keiner."
+          ],
+          "accusative": [
+            "Ich habe einen.",
+            "Ich habe keinen."
+          ]
+        },
+        {
+          "gender": "feminine",
+          "sentence": "Ich brauche eine Kommode.",
+          "nominative": [
+            "Hier ist eine.",
+            "Hier ist keine."
+          ],
+          "accusative": [
+            "Ich habe eine.",
+            "Ich habe keine."
+          ]
+        },
+        {
+          "gender": "neuter",
+          "sentence": "Ich brauche ein Bett.",
+          "nominative": [
+            "Hier ist eins.",
+            "Hier ist keins."
+          ],
+          "accusative": [
+            "Ich habe eins.",
+            "Ich habe keins."
+          ]
+        },
+        {
+          "gender": "plural",
+          "sentence": "Ich brauche Bilder.",
+          "nominative": [
+            "Hier sind welche.",
+            "Hier sind keine."
+          ],
+          "accusative": [
+            "Ich habe welche.",
+            "Ich habe keine."
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Wo? (in, an, auf + Dativ)",
+      "english_topic": "Where? (in, an, auf with the dative)",
+      "section_reference": "§3, §16a, §44",
+      "forms": {
+        "der Bungalow": {
+          "in": [
+            "im Bungalow",
+            "in meinem Bungalow",
+            "in Ihrem Bungalow"
+          ],
+          "an": [
+            "am Bungalow",
+            "an meinem Bungalow",
+            "an Ihrem Bungalow"
+          ],
+          "auf": [
+            "auf dem Bungalow",
+            "auf meinem Bungalow",
+            "auf Ihrem Bungalow"
+          ]
+        },
+        "die Garage": {
+          "in": [
+            "in der Garage",
+            "in meiner Garage",
+            "in Ihrer Garage"
+          ],
+          "an": [
+            "an der Garage",
+            "an meiner Garage",
+            "an Ihrer Garage"
+          ],
+          "auf": [
+            "auf der Garage",
+            "auf meiner Garage",
+            "auf Ihrer Garage"
+          ]
+        },
+        "das Haus": {
+          "in": [
+            "im Haus",
+            "in meinem Haus",
+            "in Ihrem Haus"
+          ],
+          "an": [
+            "am Haus",
+            "an meinem Haus",
+            "an Ihrem Haus"
+          ],
+          "auf": [
+            "auf dem Haus",
+            "auf meinem Haus",
+            "auf Ihrem Haus"
+          ]
+        }
+      }
+    }
+  ]
+}
