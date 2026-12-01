@@ -1,0 +1,3540 @@
+{
+  "schema_version": 1,
+  "lesson": 6,
+  "title": "Lektion 6",
+  "source_pages": [
+    66,
+    67
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 6 pages (66-67) and enriched for app use.",
+    "Funktionswörter from the book were given specific part-of-speech labels: 'über' preposition, 'so viel' adverb; 'ander-' is shown as 'andere' and labelled adjective.",
+    "'gehen' (Lektion 2), 'tun' (Lektion 5) and 'e Frage' (Lektion 3) are listed again but already exist, so they are left out here (kept in the source file).",
+    "Paired nouns (Ärztin/Arzt, Chefin/Chef, Kollegin/Kollege) are separate cards, as in earlier lessons.",
+    "'Recht haben' is the book's spelling; 'recht haben' is also correct today.",
+    "'Dr.' (Doktor) is listed under Nomen; it is stored as an abbreviation.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "aufwachen",
+      "display": "aufwachen",
+      "part_of_speech": "verb",
+      "english": "to wake up",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "aufwachen",
+      "image_search": "to wake up",
+      "examples": [
+        {
+          "de": "Ich wache um sechs Uhr auf.",
+          "en": "I wake up at six o'clock."
+        },
+        {
+          "de": "Wann wachst du auf?",
+          "en": "When do you wake up?"
+        },
+        {
+          "de": "Das Kind wacht nachts auf.",
+          "en": "The child wakes up at night."
+        }
+      ],
+      "emoji": "🌄"
+    },
+    {
+      "word": "bedeuten",
+      "display": "bedeuten",
+      "part_of_speech": "verb",
+      "english": "to mean",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "bedeuten",
+      "image_search": "to mean",
+      "examples": [
+        {
+          "de": "Was bedeutet das Wort?",
+          "en": "What does the word mean?"
+        },
+        {
+          "de": "Das Schild bedeutet: Rauchen verboten.",
+          "en": "The sign means: no smoking."
+        },
+        {
+          "de": "Was bedeutet „Grippe“?",
+          "en": "What does “Grippe” mean?"
+        }
+      ],
+      "emoji": "🔤"
+    },
+    {
+      "word": "bleiben",
+      "display": "bleiben",
+      "part_of_speech": "verb",
+      "english": "to stay; to remain",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71,
+        75
+      ],
+      "tts_text": "bleiben",
+      "image_search": "to stay",
+      "examples": [
+        {
+          "de": "Ich bleibe heute zu Hause.",
+          "en": "I'm staying at home today."
+        },
+        {
+          "de": "Bleib im Bett!",
+          "en": "Stay in bed!"
+        },
+        {
+          "de": "Er bleibt drei Tage im Krankenhaus.",
+          "en": "He's staying in hospital for three days."
+        }
+      ],
+      "emoji": "⚓"
+    },
+    {
+      "word": "dauern",
+      "display": "dauern",
+      "part_of_speech": "verb",
+      "english": "to last; to take (time)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        79
+      ],
+      "tts_text": "dauern",
+      "image_search": "to last",
+      "examples": [
+        {
+          "de": "Der Film dauert zwei Stunden.",
+          "en": "The film lasts two hours."
+        },
+        {
+          "de": "Wie lange dauert das?",
+          "en": "How long will that take?"
+        },
+        {
+          "de": "Das dauert nicht lange.",
+          "en": "That won't take long."
+        }
+      ],
+      "emoji": "🐢"
+    },
+    {
+      "word": "einpacken",
+      "display": "einpacken",
+      "part_of_speech": "verb",
+      "english": "to pack; to wrap up",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "einpacken",
+      "image_search": "to pack",
+      "examples": [
+        {
+          "de": "Ich packe den Pullover ein.",
+          "en": "I'm packing the jumper."
+        },
+        {
+          "de": "Pack die Handschuhe ein!",
+          "en": "Pack the gloves!"
+        },
+        {
+          "de": "Was packst du ein?",
+          "en": "What are you packing?"
+        }
+      ],
+      "emoji": "🎒"
+    },
+    {
+      "word": "einschlafen",
+      "display": "einschlafen",
+      "part_of_speech": "verb",
+      "english": "to fall asleep",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "einschlafen",
+      "image_search": "to fall asleep",
+      "examples": [
+        {
+          "de": "Ich kann nicht einschlafen.",
+          "en": "I can't fall asleep."
+        },
+        {
+          "de": "Das Kind schläft schnell ein.",
+          "en": "The child falls asleep quickly."
+        },
+        {
+          "de": "Wann schläfst du ein?",
+          "en": "When do you fall asleep?"
+        }
+      ],
+      "emoji": "💤"
+    },
+    {
+      "word": "helfen",
+      "display": "helfen",
+      "part_of_speech": "verb",
+      "english": "to help",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "helfen",
+      "image_search": "to help",
+      "examples": [
+        {
+          "de": "Kannst du mir helfen?",
+          "en": "Can you help me?"
+        },
+        {
+          "de": "Der Arzt hilft dem Kind.",
+          "en": "The doctor helps the child."
+        },
+        {
+          "de": "Die Tabletten helfen.",
+          "en": "The tablets help."
+        }
+      ],
+      "emoji": "🆘"
+    },
+    {
+      "word": "hinfallen",
+      "display": "hinfallen",
+      "part_of_speech": "verb",
+      "english": "to fall (down)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "hinfallen",
+      "image_search": "to fall",
+      "examples": [
+        {
+          "de": "Das Kind fällt hin.",
+          "en": "The child falls down."
+        },
+        {
+          "de": "Ich bin hingefallen.",
+          "en": "I fell down."
+        },
+        {
+          "de": "Pass auf, du fällst hin!",
+          "en": "Careful, you'll fall!"
+        }
+      ],
+      "emoji": "🤕"
+    },
+    {
+      "word": "klingeln",
+      "display": "klingeln",
+      "part_of_speech": "verb",
+      "english": "to ring",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "klingeln",
+      "image_search": "to ring",
+      "examples": [
+        {
+          "de": "Der Wecker klingelt.",
+          "en": "The alarm clock is ringing."
+        },
+        {
+          "de": "Es klingelt an der Tür.",
+          "en": "Someone's ringing at the door."
+        },
+        {
+          "de": "Das Telefon klingelt.",
+          "en": "The phone is ringing."
+        }
+      ],
+      "emoji": "🔔"
+    },
+    {
+      "word": "mitnehmen",
+      "display": "mitnehmen",
+      "part_of_speech": "verb",
+      "english": "to take (along)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "mitnehmen",
+      "image_search": "to take",
+      "examples": [
+        {
+          "de": "Nimm einen Pullover mit!",
+          "en": "Take a jumper with you!"
+        },
+        {
+          "de": "Ich nehme die Tabletten mit.",
+          "en": "I'm taking the tablets with me."
+        },
+        {
+          "de": "Was nimmst du mit?",
+          "en": "What are you taking?"
+        }
+      ],
+      "emoji": "👜"
+    },
+    {
+      "word": "packen",
+      "display": "packen",
+      "part_of_speech": "verb",
+      "english": "to pack",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "packen",
+      "image_search": "to pack",
+      "examples": [
+        {
+          "de": "Ich packe meinen Koffer.",
+          "en": "I'm packing my suitcase."
+        },
+        {
+          "de": "Hast du schon gepackt?",
+          "en": "Have you packed yet?"
+        },
+        {
+          "de": "Wir packen am Abend.",
+          "en": "We pack in the evening."
+        }
+      ],
+      "emoji": "🗃️"
+    },
+    {
+      "word": "passieren",
+      "display": "passieren",
+      "part_of_speech": "verb",
+      "english": "to happen",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "passieren",
+      "image_search": "to happen",
+      "examples": [
+        {
+          "de": "Was ist passiert?",
+          "en": "What happened?"
+        },
+        {
+          "de": "Das passiert oft.",
+          "en": "That happens often."
+        },
+        {
+          "de": "Hoffentlich passiert nichts.",
+          "en": "Hopefully nothing will happen."
+        }
+      ],
+      "emoji": "🌪️"
+    },
+    {
+      "word": "Recht haben",
+      "display": "Recht haben",
+      "part_of_speech": "verb",
+      "english": "to be right",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "Recht haben",
+      "image_search": "to be right",
+      "examples": [
+        {
+          "de": "Du hast Recht.",
+          "en": "You're right."
+        },
+        {
+          "de": "Der Arzt hat Recht.",
+          "en": "The doctor is right."
+        },
+        {
+          "de": "Habe ich Recht?",
+          "en": "Am I right?"
+        }
+      ],
+      "emoji": "✔️"
+    },
+    {
+      "word": "sollen",
+      "display": "sollen",
+      "part_of_speech": "verb",
+      "english": "should; to be supposed to",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "sollen",
+      "image_search": "should",
+      "examples": [
+        {
+          "de": "Ich soll viel spazieren gehen.",
+          "en": "I'm supposed to walk a lot."
+        },
+        {
+          "de": "Du sollst nicht rauchen.",
+          "en": "You shouldn't smoke."
+        },
+        {
+          "de": "Was soll ich tun?",
+          "en": "What should I do?"
+        }
+      ],
+      "emoji": "📢"
+    },
+    {
+      "word": "stehen",
+      "display": "stehen",
+      "part_of_speech": "verb",
+      "english": "to stand; to say (in writing)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "stehen",
+      "image_search": "to stand",
+      "examples": [
+        {
+          "de": "Er steht an der Tür.",
+          "en": "He's standing at the door."
+        },
+        {
+          "de": "Was steht in der Zeitung?",
+          "en": "What does the newspaper say?"
+        },
+        {
+          "de": "Der Wecker steht auf dem Tisch.",
+          "en": "The alarm clock is on the table."
+        }
+      ],
+      "emoji": "🧍"
+    },
+    {
+      "word": "verstehen",
+      "display": "verstehen",
+      "part_of_speech": "verb",
+      "english": "to understand",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        19,
+        72
+      ],
+      "tts_text": "verstehen",
+      "image_search": "to understand",
+      "examples": [
+        {
+          "de": "Ich verstehe das nicht.",
+          "en": "I don't understand that."
+        },
+        {
+          "de": "Verstehen Sie mich?",
+          "en": "Do you understand me?"
+        },
+        {
+          "de": "Er versteht ein bisschen Deutsch.",
+          "en": "He understands a little German."
+        }
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "word": "wehtun",
+      "display": "wehtun",
+      "part_of_speech": "verb",
+      "english": "to hurt",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "wehtun",
+      "image_search": "to hurt",
+      "examples": [
+        {
+          "de": "Mein Kopf tut weh.",
+          "en": "My head hurts."
+        },
+        {
+          "de": "Tut das weh?",
+          "en": "Does that hurt?"
+        },
+        {
+          "de": "Mir tut der Rücken weh.",
+          "en": "My back hurts."
+        }
+      ],
+      "emoji": "😣"
+    },
+    {
+      "word": "Angst",
+      "display": "die Angst",
+      "part_of_speech": "noun",
+      "english": "fear",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "die Angst",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Angst.",
+          "en": "I'm afraid."
+        },
+        {
+          "de": "Hast du Angst vor dem Arzt?",
+          "en": "Are you afraid of the doctor?"
+        },
+        {
+          "de": "Keine Angst!",
+          "en": "Don't be afraid!"
+        }
+      ],
+      "emoji": "😨",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ängste",
+      "source_text": "e Angst,¨-e"
+    },
+    {
+      "word": "Apotheke",
+      "display": "die Apotheke",
+      "part_of_speech": "noun",
+      "english": "pharmacy; chemist's",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "die Apotheke",
+      "image_search": "pharmacy",
+      "examples": [
+        {
+          "de": "Die Apotheke ist an der Ecke.",
+          "en": "The pharmacy is on the corner."
+        },
+        {
+          "de": "Ich hole Tabletten in der Apotheke.",
+          "en": "I get tablets at the pharmacy."
+        },
+        {
+          "de": "Ist die Apotheke heute geöffnet?",
+          "en": "Is the pharmacy open today?"
+        }
+      ],
+      "emoji": "⚕️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Apotheken",
+      "source_text": "e Apotheke,-n"
+    },
+    {
+      "word": "Ärztin",
+      "display": "die Ärztin",
+      "part_of_speech": "noun",
+      "english": "female doctor",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "die Ärztin",
+      "image_search": "female doctor",
+      "examples": [
+        {
+          "de": "Sie ist Ärztin.",
+          "en": "She's a doctor."
+        },
+        {
+          "de": "Die Ärztin ist sehr nett.",
+          "en": "The doctor is very nice."
+        },
+        {
+          "de": "Ich gehe zur Ärztin.",
+          "en": "I'm going to the doctor."
+        }
+      ],
+      "emoji": "👩‍⚕️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ärztinnen",
+      "source_text": "e Ärztin,-nen / r Arzt,¨-e"
+    },
+    {
+      "word": "Arzt",
+      "display": "der Arzt",
+      "part_of_speech": "noun",
+      "english": "male doctor",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "der Arzt",
+      "image_search": "male doctor",
+      "examples": [
+        {
+          "de": "Er ist Arzt.",
+          "en": "He's a doctor."
+        },
+        {
+          "de": "Wann kommt der Arzt?",
+          "en": "When is the doctor coming?"
+        },
+        {
+          "de": "Du musst zum Arzt gehen.",
+          "en": "You need to go to the doctor."
+        }
+      ],
+      "emoji": "👨‍⚕️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ärzte",
+      "source_text": "e Ärztin,-nen / r Arzt,¨-e"
+    },
+    {
+      "word": "Auge",
+      "display": "das Auge",
+      "part_of_speech": "noun",
+      "english": "eye",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "das Auge",
+      "image_search": "eye",
+      "examples": [
+        {
+          "de": "Sie hat blaue Augen.",
+          "en": "She has blue eyes."
+        },
+        {
+          "de": "Mein Auge tut weh.",
+          "en": "My eye hurts."
+        },
+        {
+          "de": "Mach die Augen zu!",
+          "en": "Close your eyes!"
+        }
+      ],
+      "emoji": "🧿",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Augen",
+      "source_text": "s Auge,-n"
+    },
+    {
+      "word": "Bahnhof",
+      "display": "der Bahnhof",
+      "part_of_speech": "noun",
+      "english": "train station",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "der Bahnhof",
+      "image_search": "train station",
+      "examples": [
+        {
+          "de": "Der Bahnhof ist nicht weit.",
+          "en": "The station isn't far."
+        },
+        {
+          "de": "Wir treffen uns am Bahnhof.",
+          "en": "We're meeting at the station."
+        },
+        {
+          "de": "Wo ist der Bahnhof?",
+          "en": "Where is the station?"
+        }
+      ],
+      "emoji": "🚉",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bahnhöfe",
+      "source_text": "r Bahnhof,¨-e"
+    },
+    {
+      "word": "Bauch",
+      "display": "der Bauch",
+      "part_of_speech": "noun",
+      "english": "stomach; belly",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        71
+      ],
+      "tts_text": "der Bauch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Bauch tut weh.",
+          "en": "My stomach hurts."
+        },
+        {
+          "de": "Ich habe Bauchschmerzen.",
+          "en": "I have a stomach ache."
+        },
+        {
+          "de": "Er liegt auf dem Bauch.",
+          "en": "He's lying on his stomach."
+        }
+      ],
+      "emoji": "🫃",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bäuche",
+      "source_text": "r Bauch,¨-e"
+    },
+    {
+      "word": "Bein",
+      "display": "das Bein",
+      "part_of_speech": "noun",
+      "english": "leg",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "das Bein",
+      "image_search": "leg",
+      "examples": [
+        {
+          "de": "Mein Bein tut weh.",
+          "en": "My leg hurts."
+        },
+        {
+          "de": "Das Bein ist gebrochen.",
+          "en": "The leg is broken."
+        },
+        {
+          "de": "Er hat lange Beine.",
+          "en": "He has long legs."
+        }
+      ],
+      "emoji": "🦵",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Beine",
+      "source_text": "s Bein,-e"
+    },
+    {
+      "word": "Beispiel",
+      "display": "das Beispiel",
+      "part_of_speech": "noun",
+      "english": "example",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "das Beispiel",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Hier ist ein Beispiel.",
+          "en": "Here is an example."
+        },
+        {
+          "de": "Lesen Sie das Beispiel!",
+          "en": "Read the example!"
+        },
+        {
+          "de": "Können Sie ein Beispiel geben?",
+          "en": "Can you give an example?"
+        }
+      ],
+      "emoji": "🧪",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Beispiele",
+      "source_text": "s Beispiel,-e"
+    },
+    {
+      "word": "Brust",
+      "display": "die Brust",
+      "part_of_speech": "noun",
+      "english": "chest",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        71,
+        72,
+        73
+      ],
+      "tts_text": "die Brust",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Brust tut mir weh.",
+          "en": "My chest hurts."
+        },
+        {
+          "de": "Ich habe Schmerzen in der Brust.",
+          "en": "I have pain in my chest."
+        },
+        {
+          "de": "Der Arzt hört die Brust ab.",
+          "en": "The doctor listens to the chest."
+        }
+      ],
+      "emoji": "🫁",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Brust"
+    },
+    {
+      "word": "Chefin",
+      "display": "die Chefin",
+      "part_of_speech": "noun",
+      "english": "female boss",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "die Chefin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Chefin ist im Büro.",
+          "en": "The boss is in the office."
+        },
+        {
+          "de": "Meine Chefin ist nett.",
+          "en": "My boss is nice."
+        },
+        {
+          "de": "Ich rufe die Chefin an.",
+          "en": "I'm calling the boss."
+        }
+      ],
+      "emoji": "👩‍💼",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Chefinnen",
+      "source_text": "e Chefin,-nen / r Chef,-s"
+    },
+    {
+      "word": "Chef",
+      "display": "der Chef",
+      "part_of_speech": "noun",
+      "english": "male boss",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "der Chef",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Chef ist krank.",
+          "en": "The boss is ill."
+        },
+        {
+          "de": "Mein Chef arbeitet viel.",
+          "en": "My boss works a lot."
+        },
+        {
+          "de": "Ich spreche mit dem Chef.",
+          "en": "I'm talking to the boss."
+        }
+      ],
+      "emoji": "👔",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Chefs",
+      "source_text": "e Chefin,-nen / r Chef,-s"
+    },
+    {
+      "word": "Doktor",
+      "display": "der Doktor",
+      "part_of_speech": "noun",
+      "english": "doctor",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "der Doktor",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Doktor kommt gleich.",
+          "en": "The doctor is coming in a moment."
+        },
+        {
+          "de": "Guten Tag, Herr Doktor!",
+          "en": "Hello, doctor!"
+        },
+        {
+          "de": "Dr. Braun ist mein Doktor.",
+          "en": "Dr Braun is my doctor."
+        }
+      ],
+      "emoji": "🩺",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Doktoren",
+      "source_text": "r Doktor,-en"
+    },
+    {
+      "word": "Drittel",
+      "display": "das Drittel",
+      "part_of_speech": "noun",
+      "english": "third",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "das Drittel",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ein Drittel der Kollegen ist krank.",
+          "en": "A third of the colleagues are ill."
+        },
+        {
+          "de": "Ich esse ein Drittel der Torte.",
+          "en": "I'm eating a third of the cake."
+        },
+        {
+          "de": "Zwei Drittel sind gesund.",
+          "en": "Two thirds are healthy."
+        }
+      ],
+      "emoji": "🍰",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Drittel",
+      "source_text": "s Drittel,-"
+    },
+    {
+      "word": "Drogerie",
+      "display": "die Drogerie",
+      "part_of_speech": "noun",
+      "english": "drugstore; chemist's",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "die Drogerie",
+      "image_search": "drugstore",
+      "examples": [
+        {
+          "de": "Ich kaufe Seife in der Drogerie.",
+          "en": "I buy soap at the drugstore."
+        },
+        {
+          "de": "Die Drogerie ist neben der Apotheke.",
+          "en": "The drugstore is next to the pharmacy."
+        },
+        {
+          "de": "Gibt es hier eine Drogerie?",
+          "en": "Is there a drugstore here?"
+        }
+      ],
+      "emoji": "🧴",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Drogerien",
+      "source_text": "e Drogerie,-n"
+    },
+    {
+      "word": "Erkältung",
+      "display": "die Erkältung",
+      "part_of_speech": "noun",
+      "english": "cold (illness)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "die Erkältung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe eine Erkältung.",
+          "en": "I have a cold."
+        },
+        {
+          "de": "Die Erkältung dauert eine Woche.",
+          "en": "The cold lasts a week."
+        },
+        {
+          "de": "Was hilft gegen eine Erkältung?",
+          "en": "What helps with a cold?"
+        }
+      ],
+      "emoji": "🥶",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Erkältungen",
+      "source_text": "e Erkältung,-en"
+    },
+    {
+      "word": "Fuß",
+      "display": "der Fuß",
+      "part_of_speech": "noun",
+      "english": "foot",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        70
+      ],
+      "tts_text": "der Fuß",
+      "image_search": "foot",
+      "examples": [
+        {
+          "de": "Mein Fuß tut weh.",
+          "en": "My foot hurts."
+        },
+        {
+          "de": "Ich gehe zu Fuß.",
+          "en": "I'm walking (on foot)."
+        },
+        {
+          "de": "Meine Füße sind kalt.",
+          "en": "My feet are cold."
+        }
+      ],
+      "emoji": "🦶",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Füße",
+      "source_text": "r Fuß,¨-e"
+    },
+    {
+      "word": "Fußball",
+      "display": "der Fußball",
+      "part_of_speech": "noun",
+      "english": "football; soccer",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "der Fußball",
+      "image_search": "football",
+      "examples": [
+        {
+          "de": "Wir spielen Fußball.",
+          "en": "We play football."
+        },
+        {
+          "de": "Fußball ist mein Hobby.",
+          "en": "Football is my hobby."
+        },
+        {
+          "de": "Siehst du gern Fußball?",
+          "en": "Do you like watching football?"
+        }
+      ],
+      "emoji": "🥅",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Fußball"
+    },
+    {
+      "word": "Geschichte",
+      "display": "die Geschichte",
+      "part_of_speech": "noun",
+      "english": "story; history",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "die Geschichte",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Erzähl mir eine Geschichte!",
+          "en": "Tell me a story!"
+        },
+        {
+          "de": "Die Geschichte ist lustig.",
+          "en": "The story is funny."
+        },
+        {
+          "de": "Er liest gern Geschichten.",
+          "en": "He likes reading stories."
+        }
+      ],
+      "emoji": "📜",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Geschichten",
+      "source_text": "e Geschichte,-n"
+    },
+    {
+      "word": "Gesundheit",
+      "display": "die Gesundheit",
+      "part_of_speech": "noun",
+      "english": "health",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "die Gesundheit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gesundheit ist wichtig.",
+          "en": "Health is important."
+        },
+        {
+          "de": "Rauchen ist schlecht für die Gesundheit.",
+          "en": "Smoking is bad for your health."
+        },
+        {
+          "de": "Gesundheit!",
+          "en": "Bless you!"
+        }
+      ],
+      "emoji": "💚",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Gesundheit"
+    },
+    {
+      "word": "Grad",
+      "display": "das Grad",
+      "part_of_speech": "noun",
+      "english": "degree",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "das Grad",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er hat 39 Grad Fieber.",
+          "en": "He has a temperature of 39 degrees."
+        },
+        {
+          "de": "Heute sind es 20 Grad.",
+          "en": "It's 20 degrees today."
+        },
+        {
+          "de": "Wie viel Grad sind es?",
+          "en": "How many degrees is it?"
+        }
+      ],
+      "emoji": "📈",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Grade",
+      "source_text": "s Grad,-e"
+    },
+    {
+      "word": "Grippe",
+      "display": "die Grippe",
+      "part_of_speech": "noun",
+      "english": "flu",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71
+      ],
+      "tts_text": "die Grippe",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Grippe.",
+          "en": "I have the flu."
+        },
+        {
+          "de": "Die Grippe dauert lange.",
+          "en": "The flu lasts a long time."
+        },
+        {
+          "de": "Viele Kollegen haben Grippe.",
+          "en": "Many colleagues have the flu."
+        }
+      ],
+      "emoji": "🦠",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Grippe"
+    },
+    {
+      "word": "Hals",
+      "display": "der Hals",
+      "part_of_speech": "noun",
+      "english": "neck; throat",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        72
+      ],
+      "tts_text": "der Hals",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Hals tut weh.",
+          "en": "My throat hurts."
+        },
+        {
+          "de": "Ich habe Halsschmerzen.",
+          "en": "I have a sore throat."
+        },
+        {
+          "de": "Der Schal ist für den Hals.",
+          "en": "The scarf is for the neck."
+        }
+      ],
+      "emoji": "🧣",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hälse",
+      "source_text": "r Hals,¨-e"
+    },
+    {
+      "word": "Hand",
+      "display": "die Hand",
+      "part_of_speech": "noun",
+      "english": "hand",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71
+      ],
+      "tts_text": "die Hand",
+      "image_search": "hand",
+      "examples": [
+        {
+          "de": "Gib mir die Hand!",
+          "en": "Give me your hand!"
+        },
+        {
+          "de": "Meine Hände sind kalt.",
+          "en": "My hands are cold."
+        },
+        {
+          "de": "Er hat das Buch in der Hand.",
+          "en": "He has the book in his hand."
+        }
+      ],
+      "emoji": "✋",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Hände",
+      "source_text": "e Hand,¨-e"
+    },
+    {
+      "word": "Handschuh",
+      "display": "der Handschuh",
+      "part_of_speech": "noun",
+      "english": "glove",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "der Handschuh",
+      "image_search": "gloves",
+      "examples": [
+        {
+          "de": "Nimm Handschuhe mit!",
+          "en": "Take gloves with you!"
+        },
+        {
+          "de": "Die Handschuhe sind warm.",
+          "en": "The gloves are warm."
+        },
+        {
+          "de": "Wo ist mein Handschuh?",
+          "en": "Where is my glove?"
+        }
+      ],
+      "emoji": "🧤",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Handschuhe",
+      "source_text": "r Handschuh,-e"
+    },
+    {
+      "word": "Husten",
+      "display": "der Husten",
+      "part_of_speech": "noun",
+      "english": "cough",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71
+      ],
+      "tts_text": "der Husten",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Husten.",
+          "en": "I have a cough."
+        },
+        {
+          "de": "Der Husten ist schlimm.",
+          "en": "The cough is bad."
+        },
+        {
+          "de": "Was hilft gegen Husten?",
+          "en": "What helps with a cough?"
+        }
+      ],
+      "emoji": "😷",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Husten"
+    },
+    {
+      "word": "Knie",
+      "display": "das Knie",
+      "part_of_speech": "noun",
+      "english": "knee",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "das Knie",
+      "image_search": "knee",
+      "examples": [
+        {
+          "de": "Mein Knie tut weh.",
+          "en": "My knee hurts."
+        },
+        {
+          "de": "Er fällt auf das Knie.",
+          "en": "He falls on his knee."
+        },
+        {
+          "de": "Das Kind sitzt auf meinen Knien.",
+          "en": "The child is sitting on my knees."
+        }
+      ],
+      "emoji": "🧎",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Knie",
+      "source_text": "s Knie,-"
+    },
+    {
+      "word": "Koffer",
+      "display": "der Koffer",
+      "part_of_speech": "noun",
+      "english": "suitcase",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "der Koffer",
+      "image_search": "suitcase",
+      "examples": [
+        {
+          "de": "Ich packe den Koffer.",
+          "en": "I'm packing the suitcase."
+        },
+        {
+          "de": "Der Koffer ist schwer.",
+          "en": "The suitcase is heavy."
+        },
+        {
+          "de": "Wo ist mein Koffer?",
+          "en": "Where is my suitcase?"
+        }
+      ],
+      "emoji": "🛄",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Koffer",
+      "source_text": "r Koffer,-"
+    },
+    {
+      "word": "Kollegin",
+      "display": "die Kollegin",
+      "part_of_speech": "noun",
+      "english": "female colleague",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "die Kollegin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Meine Kollegin ist krank.",
+          "en": "My colleague is ill."
+        },
+        {
+          "de": "Die Kollegin hilft mir.",
+          "en": "My colleague helps me."
+        },
+        {
+          "de": "Sie ist eine nette Kollegin.",
+          "en": "She's a nice colleague."
+        }
+      ],
+      "emoji": "👩‍💻",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kolleginnen",
+      "source_text": "e Kollegin,-nen / r Kollege,-n"
+    },
+    {
+      "word": "Kollege",
+      "display": "der Kollege",
+      "part_of_speech": "noun",
+      "english": "male colleague",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "der Kollege",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Kollege hat Grippe.",
+          "en": "My colleague has the flu."
+        },
+        {
+          "de": "Der Kollege kommt aus Berlin.",
+          "en": "The colleague comes from Berlin."
+        },
+        {
+          "de": "Ich frage meinen Kollegen.",
+          "en": "I'm asking my colleague."
+        }
+      ],
+      "emoji": "👨‍💻",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kollegen",
+      "source_text": "e Kollegin,-nen / r Kollege,-n"
+    },
+    {
+      "word": "Konflikt",
+      "display": "der Konflikt",
+      "part_of_speech": "noun",
+      "english": "conflict",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "der Konflikt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es gibt einen Konflikt im Büro.",
+          "en": "There's a conflict at the office."
+        },
+        {
+          "de": "Der Konflikt ist schlimm.",
+          "en": "The conflict is bad."
+        },
+        {
+          "de": "Wir lösen den Konflikt.",
+          "en": "We're solving the conflict."
+        }
+      ],
+      "emoji": "⚔️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Konflikte",
+      "source_text": "r Konflikt,-e"
+    },
+    {
+      "word": "Kopf",
+      "display": "der Kopf",
+      "part_of_speech": "noun",
+      "english": "head",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71
+      ],
+      "tts_text": "der Kopf",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Kopf tut weh.",
+          "en": "My head hurts."
+        },
+        {
+          "de": "Ich habe Kopfschmerzen.",
+          "en": "I have a headache."
+        },
+        {
+          "de": "Er schüttelt den Kopf.",
+          "en": "He shakes his head."
+        }
+      ],
+      "emoji": "💆",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Köpfe",
+      "source_text": "r Kopf,¨-e"
+    },
+    {
+      "word": "Krankenversicherungskarte",
+      "display": "die Krankenversicherungskarte",
+      "part_of_speech": "noun",
+      "english": "health insurance card",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "die Krankenversicherungskarte",
+      "image_search": "health insurance card",
+      "examples": [
+        {
+          "de": "Haben Sie Ihre Krankenversicherungskarte?",
+          "en": "Do you have your health insurance card?"
+        },
+        {
+          "de": "Ich zeige die Krankenversicherungskarte.",
+          "en": "I show my health insurance card."
+        },
+        {
+          "de": "Die Krankenversicherungskarte ist neu.",
+          "en": "The health insurance card is new."
+        }
+      ],
+      "emoji": "💳",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Krankenversicherungskarten",
+      "source_text": "r Krankenversiche-rungskarten,-n",
+      "review_note": "The book prints 'r Krankenversiche-rungskarten,-n' (page 66), which looks like a misprint; stored as 'die Krankenversicherungskarte', plural 'Krankenversicherungskarten'. Check the book."
+    },
+    {
+      "word": "Krankheit",
+      "display": "die Krankheit",
+      "part_of_speech": "noun",
+      "english": "illness; disease",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        72
+      ],
+      "tts_text": "die Krankheit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Krankheit ist gefährlich.",
+          "en": "The illness is dangerous."
+        },
+        {
+          "de": "Grippe ist eine Krankheit.",
+          "en": "Flu is an illness."
+        },
+        {
+          "de": "Er hat eine schwere Krankheit.",
+          "en": "He has a serious illness."
+        }
+      ],
+      "emoji": "🤢",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Krankheiten",
+      "source_text": "e Krankheit,-en"
+    },
+    {
+      "word": "Licht",
+      "display": "das Licht",
+      "part_of_speech": "noun",
+      "english": "light",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "das Licht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mach bitte das Licht an!",
+          "en": "Please turn on the light!"
+        },
+        {
+          "de": "Das Licht ist zu hell.",
+          "en": "The light is too bright."
+        },
+        {
+          "de": "Mach das Licht aus!",
+          "en": "Turn off the light!"
+        }
+      ],
+      "emoji": "🔦",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Licht"
+    },
+    {
+      "word": "Luft",
+      "display": "die Luft",
+      "part_of_speech": "noun",
+      "english": "air",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "die Luft",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich brauche frische Luft.",
+          "en": "I need fresh air."
+        },
+        {
+          "de": "Die Luft ist hier gut.",
+          "en": "The air is good here."
+        },
+        {
+          "de": "Mach das Fenster auf, wir brauchen Luft!",
+          "en": "Open the window, we need air!"
+        }
+      ],
+      "emoji": "🌬️",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Luft"
+    },
+    {
+      "word": "Magen",
+      "display": "der Magen",
+      "part_of_speech": "noun",
+      "english": "stomach",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        73
+      ],
+      "tts_text": "der Magen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Magen tut weh.",
+          "en": "My stomach hurts."
+        },
+        {
+          "de": "Ich habe Magenschmerzen.",
+          "en": "I have stomach ache."
+        },
+        {
+          "de": "Mit vollem Magen schlafe ich schlecht.",
+          "en": "I sleep badly on a full stomach."
+        }
+      ],
+      "emoji": "🥴",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mägen",
+      "source_text": "r Magen,¨"
+    },
+    {
+      "word": "Medikament",
+      "display": "das Medikament",
+      "part_of_speech": "noun",
+      "english": "medicine; medication",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        74,
+        78
+      ],
+      "tts_text": "das Medikament",
+      "image_search": "medicine",
+      "examples": [
+        {
+          "de": "Nehmen Sie das Medikament dreimal täglich.",
+          "en": "Take the medicine three times a day."
+        },
+        {
+          "de": "Das Medikament hilft.",
+          "en": "The medicine helps."
+        },
+        {
+          "de": "Ich brauche ein Medikament.",
+          "en": "I need some medicine."
+        }
+      ],
+      "emoji": "💊",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Medikamente",
+      "source_text": "s Medikament,-e"
+    },
+    {
+      "word": "Mund",
+      "display": "der Mund",
+      "part_of_speech": "noun",
+      "english": "mouth",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "der Mund",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mach den Mund auf!",
+          "en": "Open your mouth!"
+        },
+        {
+          "de": "Der Arzt schaut in den Mund.",
+          "en": "The doctor looks into the mouth."
+        },
+        {
+          "de": "Sprich nicht mit vollem Mund!",
+          "en": "Don't talk with your mouth full!"
+        }
+      ],
+      "emoji": "👄",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Münder",
+      "source_text": "r Mund,¨-er"
+    },
+    {
+      "word": "Mütze",
+      "display": "die Mütze",
+      "part_of_speech": "noun",
+      "english": "woolly hat; cap",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "die Mütze",
+      "image_search": "woolly hat",
+      "examples": [
+        {
+          "de": "Nimm eine Mütze mit!",
+          "en": "Take a hat with you!"
+        },
+        {
+          "de": "Die Mütze ist warm.",
+          "en": "The hat is warm."
+        },
+        {
+          "de": "Wo ist meine Mütze?",
+          "en": "Where's my hat?"
+        }
+      ],
+      "emoji": "🧢",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mützen",
+      "source_text": "e Mütze,-n"
+    },
+    {
+      "word": "Nacht",
+      "display": "die Nacht",
+      "part_of_speech": "noun",
+      "english": "night",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "die Nacht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gute Nacht!",
+          "en": "Good night!"
+        },
+        {
+          "de": "In der Nacht schlafe ich schlecht.",
+          "en": "I sleep badly at night."
+        },
+        {
+          "de": "Die Nacht ist kalt.",
+          "en": "The night is cold."
+        }
+      ],
+      "emoji": "🌌",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nächte",
+      "source_text": "e Nacht,¨-e"
+    },
+    {
+      "word": "Nase",
+      "display": "die Nase",
+      "part_of_speech": "noun",
+      "english": "nose",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        71
+      ],
+      "tts_text": "die Nase",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Meine Nase läuft.",
+          "en": "My nose is running."
+        },
+        {
+          "de": "Die Nase ist rot.",
+          "en": "The nose is red."
+        },
+        {
+          "de": "Er hat eine große Nase.",
+          "en": "He has a big nose."
+        }
+      ],
+      "emoji": "👃",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nasen",
+      "source_text": "e Nase,-n"
+    },
+    {
+      "word": "Obst",
+      "display": "das Obst",
+      "part_of_speech": "noun",
+      "english": "fruit",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        73
+      ],
+      "tts_text": "das Obst",
+      "image_search": "fruit",
+      "examples": [
+        {
+          "de": "Obst ist gesund.",
+          "en": "Fruit is healthy."
+        },
+        {
+          "de": "Ich esse täglich Obst.",
+          "en": "I eat fruit every day."
+        },
+        {
+          "de": "Kaufst du Obst?",
+          "en": "Are you buying fruit?"
+        }
+      ],
+      "emoji": "🍇",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Obst"
+    },
+    {
+      "word": "Papier",
+      "display": "das Papier",
+      "part_of_speech": "noun",
+      "english": "paper",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74,
+        78
+      ],
+      "tts_text": "das Papier",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich brauche ein Blatt Papier.",
+          "en": "I need a sheet of paper."
+        },
+        {
+          "de": "Das Papier ist weiß.",
+          "en": "The paper is white."
+        },
+        {
+          "de": "Schreib es auf Papier!",
+          "en": "Write it on paper!"
+        }
+      ],
+      "emoji": "🧻",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Papier"
+    },
+    {
+      "word": "Pflanze",
+      "display": "die Pflanze",
+      "part_of_speech": "noun",
+      "english": "plant",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "die Pflanze",
+      "image_search": "house plant",
+      "examples": [
+        {
+          "de": "Die Pflanze braucht Wasser.",
+          "en": "The plant needs water."
+        },
+        {
+          "de": "Wir haben viele Pflanzen.",
+          "en": "We have lots of plants."
+        },
+        {
+          "de": "Die Pflanze steht am Fenster.",
+          "en": "The plant is by the window."
+        }
+      ],
+      "emoji": "🌵",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pflanzen",
+      "source_text": "e Pflanze,-n"
+    },
+    {
+      "word": "Pflaster",
+      "display": "das Pflaster",
+      "part_of_speech": "noun",
+      "english": "plaster; band-aid",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "das Pflaster",
+      "image_search": "plaster",
+      "examples": [
+        {
+          "de": "Ich brauche ein Pflaster.",
+          "en": "I need a plaster."
+        },
+        {
+          "de": "Das Pflaster hilft.",
+          "en": "The plaster helps."
+        },
+        {
+          "de": "Hast du ein Pflaster?",
+          "en": "Do you have a plaster?"
+        }
+      ],
+      "emoji": "🩹",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Pflaster",
+      "source_text": "s Pflaster,-"
+    },
+    {
+      "word": "Pullover",
+      "display": "der Pullover",
+      "part_of_speech": "noun",
+      "english": "jumper; sweater",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "der Pullover",
+      "image_search": "sweater",
+      "examples": [
+        {
+          "de": "Der Pullover ist warm.",
+          "en": "The jumper is warm."
+        },
+        {
+          "de": "Zieh einen Pullover an!",
+          "en": "Put on a jumper!"
+        },
+        {
+          "de": "Ich packe einen Pullover ein.",
+          "en": "I'm packing a jumper."
+        }
+      ],
+      "emoji": "🧶",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pullover",
+      "source_text": "r Pullover,-"
+    },
+    {
+      "word": "Rat",
+      "display": "der Rat",
+      "part_of_speech": "noun",
+      "english": "advice",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "tts_text": "der Rat",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Kannst du mir einen Rat geben?",
+          "en": "Can you give me some advice?"
+        },
+        {
+          "de": "Der Arzt gibt mir einen Rat.",
+          "en": "The doctor gives me advice."
+        },
+        {
+          "de": "Danke für den Rat!",
+          "en": "Thanks for the advice!"
+        }
+      ],
+      "emoji": "🗨️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ratschläge",
+      "source_text": "r Rat, Ratschläge"
+    },
+    {
+      "word": "Rücken",
+      "display": "der Rücken",
+      "part_of_speech": "noun",
+      "english": "back",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70
+      ],
+      "tts_text": "der Rücken",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Rücken tut weh.",
+          "en": "My back hurts."
+        },
+        {
+          "de": "Ich habe Rückenschmerzen.",
+          "en": "I have back pain."
+        },
+        {
+          "de": "Er liegt auf dem Rücken.",
+          "en": "He's lying on his back."
+        }
+      ],
+      "emoji": "🔙",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Rücken",
+      "source_text": "r Rücken,-"
+    },
+    {
+      "word": "Schmerz",
+      "display": "der Schmerz",
+      "part_of_speech": "noun",
+      "english": "pain",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "tts_text": "der Schmerz",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Schmerzen.",
+          "en": "I'm in pain."
+        },
+        {
+          "de": "Der Schmerz ist schlimm.",
+          "en": "The pain is bad."
+        },
+        {
+          "de": "Wo haben Sie Schmerzen?",
+          "en": "Where does it hurt?"
+        }
+      ],
+      "emoji": "😖",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schmerzen",
+      "source_text": "r Schmerz,-en"
+    },
+    {
+      "word": "Schnupfen",
+      "display": "der Schnupfen",
+      "part_of_speech": "noun",
+      "english": "runny nose; head cold",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71,
+        74
+      ],
+      "tts_text": "der Schnupfen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Schnupfen.",
+          "en": "I have a runny nose."
+        },
+        {
+          "de": "Der Schnupfen ist weg.",
+          "en": "The cold is gone."
+        },
+        {
+          "de": "Gegen Schnupfen hilft Tee.",
+          "en": "Tea helps with a cold."
+        }
+      ],
+      "emoji": "🤧",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Schnupfen"
+    },
+    {
+      "word": "Spiel",
+      "display": "das Spiel",
+      "part_of_speech": "noun",
+      "english": "game; match",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "das Spiel",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Spiel fängt um acht an.",
+          "en": "The match starts at eight."
+        },
+        {
+          "de": "Wir spielen ein Spiel.",
+          "en": "We're playing a game."
+        },
+        {
+          "de": "Wer gewinnt das Spiel?",
+          "en": "Who's winning the game?"
+        }
+      ],
+      "emoji": "🎲",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Spiele",
+      "source_text": "s Spiel,-e"
+    },
+    {
+      "word": "Sport",
+      "display": "der Sport",
+      "part_of_speech": "noun",
+      "english": "sport; exercise",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        74
+      ],
+      "tts_text": "der Sport",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sport ist gesund.",
+          "en": "Exercise is healthy."
+        },
+        {
+          "de": "Ich mache jeden Tag Sport.",
+          "en": "I do sport every day."
+        },
+        {
+          "de": "Welchen Sport machst du?",
+          "en": "What sport do you do?"
+        }
+      ],
+      "emoji": "🤸",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Sport"
+    },
+    {
+      "word": "Sprechstunde",
+      "display": "die Sprechstunde",
+      "part_of_speech": "noun",
+      "english": "consulting hours; surgery hours",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "die Sprechstunde",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Sprechstunde ist von acht bis zwölf.",
+          "en": "Consulting hours are from eight to twelve."
+        },
+        {
+          "de": "Wann ist Sprechstunde?",
+          "en": "When are the consulting hours?"
+        },
+        {
+          "de": "Heute ist keine Sprechstunde.",
+          "en": "There are no consulting hours today."
+        }
+      ],
+      "emoji": "🕘",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sprechstunden",
+      "source_text": "e Sprechstunde,-n"
+    },
+    {
+      "word": "Tablette",
+      "display": "die Tablette",
+      "part_of_speech": "noun",
+      "english": "tablet; pill",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71,
+        73
+      ],
+      "tts_text": "die Tablette",
+      "image_search": "pills",
+      "examples": [
+        {
+          "de": "Nehmen Sie eine Tablette!",
+          "en": "Take a tablet!"
+        },
+        {
+          "de": "Die Tabletten helfen.",
+          "en": "The tablets help."
+        },
+        {
+          "de": "Ich nehme zwei Tabletten täglich.",
+          "en": "I take two tablets a day."
+        }
+      ],
+      "emoji": "⚪",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tabletten",
+      "source_text": "e Tablette,-n"
+    },
+    {
+      "word": "Thema",
+      "display": "das Thema",
+      "part_of_speech": "noun",
+      "english": "topic; subject",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "das Thema",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Thema ist Gesundheit.",
+          "en": "The topic is health."
+        },
+        {
+          "de": "Wir sprechen über ein neues Thema.",
+          "en": "We're talking about a new topic."
+        },
+        {
+          "de": "Das ist ein schweres Thema.",
+          "en": "That's a difficult topic."
+        }
+      ],
+      "emoji": "🗂️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Themen",
+      "source_text": "s Thema, Themen"
+    },
+    {
+      "word": "Tipp",
+      "display": "der Tipp",
+      "part_of_speech": "noun",
+      "english": "tip; hint",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "der Tipp",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Hast du einen Tipp für mich?",
+          "en": "Do you have a tip for me?"
+        },
+        {
+          "de": "Danke für den Tipp!",
+          "en": "Thanks for the tip!"
+        },
+        {
+          "de": "Das ist ein guter Tipp.",
+          "en": "That's a good tip."
+        }
+      ],
+      "emoji": "👍",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tipps",
+      "source_text": "r Tipp,-s"
+    },
+    {
+      "word": "Tropfen",
+      "display": "der Tropfen",
+      "part_of_speech": "noun",
+      "english": "drop",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "der Tropfen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Nehmen Sie zehn Tropfen.",
+          "en": "Take ten drops."
+        },
+        {
+          "de": "Die Tropfen sind für die Augen.",
+          "en": "The drops are for the eyes."
+        },
+        {
+          "de": "Die Tropfen helfen gegen Husten.",
+          "en": "The drops help with the cough."
+        }
+      ],
+      "emoji": "💧",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Tropfen",
+      "source_text": "r Tropfen,-"
+    },
+    {
+      "word": "Verbandszeug",
+      "display": "das Verbandszeug",
+      "part_of_speech": "noun",
+      "english": "first-aid kit; bandages",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        78
+      ],
+      "tts_text": "das Verbandszeug",
+      "image_search": "first aid kit",
+      "examples": [
+        {
+          "de": "Das Verbandszeug ist im Auto.",
+          "en": "The first-aid kit is in the car."
+        },
+        {
+          "de": "Wir brauchen Verbandszeug.",
+          "en": "We need bandages."
+        },
+        {
+          "de": "Wo ist das Verbandszeug?",
+          "en": "Where is the first-aid kit?"
+        }
+      ],
+      "emoji": "⛑️",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Verbandszeug"
+    },
+    {
+      "word": "Verstopfung",
+      "display": "die Verstopfung",
+      "part_of_speech": "noun",
+      "english": "constipation",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        73
+      ],
+      "tts_text": "die Verstopfung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe Verstopfung.",
+          "en": "I'm constipated."
+        },
+        {
+          "de": "Obst hilft gegen Verstopfung.",
+          "en": "Fruit helps with constipation."
+        },
+        {
+          "de": "Die Tabletten sind gegen Verstopfung.",
+          "en": "The tablets are for constipation."
+        }
+      ],
+      "emoji": "🌀",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Verstopfung"
+    },
+    {
+      "word": "Wecker",
+      "display": "der Wecker",
+      "part_of_speech": "noun",
+      "english": "alarm clock",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "der Wecker",
+      "image_search": "alarm clock",
+      "examples": [
+        {
+          "de": "Der Wecker klingelt um sechs.",
+          "en": "The alarm clock rings at six."
+        },
+        {
+          "de": "Ich höre den Wecker nicht.",
+          "en": "I don't hear the alarm clock."
+        },
+        {
+          "de": "Stell den Wecker!",
+          "en": "Set the alarm clock!"
+        }
+      ],
+      "emoji": "⏰",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wecker",
+      "source_text": "r Wecker,-"
+    },
+    {
+      "word": "Wochenende",
+      "display": "das Wochenende",
+      "part_of_speech": "noun",
+      "english": "weekend",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "das Wochenende",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Schönes Wochenende!",
+          "en": "Have a nice weekend!"
+        },
+        {
+          "de": "Am Wochenende schlafe ich lange.",
+          "en": "At the weekend I sleep in."
+        },
+        {
+          "de": "Was machst du am Wochenende?",
+          "en": "What are you doing at the weekend?"
+        }
+      ],
+      "emoji": "🎈",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Wochenenden",
+      "source_text": "s Wochenende,-n"
+    },
+    {
+      "word": "Zahn",
+      "display": "der Zahn",
+      "part_of_speech": "noun",
+      "english": "tooth",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        70,
+        71
+      ],
+      "tts_text": "der Zahn",
+      "image_search": "tooth",
+      "examples": [
+        {
+          "de": "Mein Zahn tut weh.",
+          "en": "My tooth hurts."
+        },
+        {
+          "de": "Ich putze mir die Zähne.",
+          "en": "I'm brushing my teeth."
+        },
+        {
+          "de": "Ich habe Zahnschmerzen.",
+          "en": "I have toothache."
+        }
+      ],
+      "emoji": "🦷",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Zähne",
+      "source_text": "r Zahn,¨-e"
+    },
+    {
+      "word": "arm",
+      "display": "arm",
+      "part_of_speech": "adjective",
+      "english": "poor",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69
+      ],
+      "tts_text": "arm",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Familie ist arm.",
+          "en": "The family is poor."
+        },
+        {
+          "de": "Er ist nicht arm.",
+          "en": "He isn't poor."
+        },
+        {
+          "de": "Du Armer!",
+          "en": "You poor thing!"
+        }
+      ],
+      "emoji": "🥺"
+    },
+    {
+      "word": "dick",
+      "display": "dick",
+      "part_of_speech": "adjective",
+      "english": "fat; thick",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        73
+      ],
+      "tts_text": "dick",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin zu dick.",
+          "en": "I'm too fat."
+        },
+        {
+          "de": "Das Buch ist sehr dick.",
+          "en": "The book is very thick."
+        },
+        {
+          "de": "Er ist nicht dick.",
+          "en": "He isn't fat."
+        }
+      ],
+      "emoji": "🍔"
+    },
+    {
+      "word": "erkältet",
+      "display": "erkältet",
+      "part_of_speech": "adjective",
+      "english": "having a cold",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        71
+      ],
+      "tts_text": "erkältet",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin erkältet.",
+          "en": "I have a cold."
+        },
+        {
+          "de": "Bist du erkältet?",
+          "en": "Do you have a cold?"
+        },
+        {
+          "de": "Die Kinder sind erkältet.",
+          "en": "The children have colds."
+        }
+      ],
+      "emoji": "🤒"
+    },
+    {
+      "word": "gebrochen",
+      "display": "gebrochen",
+      "part_of_speech": "adjective",
+      "english": "broken",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        77
+      ],
+      "tts_text": "gebrochen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Bein ist gebrochen.",
+          "en": "The leg is broken."
+        },
+        {
+          "de": "Ist der Arm gebrochen?",
+          "en": "Is the arm broken?"
+        },
+        {
+          "de": "Mein Finger ist gebrochen.",
+          "en": "My finger is broken."
+        }
+      ],
+      "emoji": "🦴"
+    },
+    {
+      "word": "gefährlich",
+      "display": "gefährlich",
+      "part_of_speech": "adjective",
+      "english": "dangerous",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "gefährlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Rauchen ist gefährlich.",
+          "en": "Smoking is dangerous."
+        },
+        {
+          "de": "Die Krankheit ist gefährlich.",
+          "en": "The illness is dangerous."
+        },
+        {
+          "de": "Das ist zu gefährlich.",
+          "en": "That's too dangerous."
+        }
+      ],
+      "emoji": "⚠️"
+    },
+    {
+      "word": "gesund",
+      "display": "gesund",
+      "part_of_speech": "adjective",
+      "english": "healthy",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        72
+      ],
+      "tts_text": "gesund",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Obst ist gesund.",
+          "en": "Fruit is healthy."
+        },
+        {
+          "de": "Ich bin wieder gesund.",
+          "en": "I'm healthy again."
+        },
+        {
+          "de": "Sport ist gesund.",
+          "en": "Exercise is healthy."
+        }
+      ],
+      "emoji": "🥦"
+    },
+    {
+      "word": "gleich",
+      "display": "gleich",
+      "part_of_speech": "adjective",
+      "english": "same; right away",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "gleich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich komme gleich.",
+          "en": "I'm coming right away."
+        },
+        {
+          "de": "Wir haben das gleiche Auto.",
+          "en": "We have the same car."
+        },
+        {
+          "de": "Der Arzt kommt gleich.",
+          "en": "The doctor is coming in a moment."
+        }
+      ],
+      "emoji": "🟰",
+      "review_note": "'gleich' can mean 'same' or 'right away / in a moment'. Check page 74 for the meaning used."
+    },
+    {
+      "word": "heiß",
+      "display": "heiß",
+      "part_of_speech": "adjective",
+      "english": "hot",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "heiß",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Tee ist heiß.",
+          "en": "The tea is hot."
+        },
+        {
+          "de": "Heute ist es sehr heiß.",
+          "en": "It's very hot today."
+        },
+        {
+          "de": "Die Stirn ist heiß.",
+          "en": "The forehead is hot."
+        }
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "word": "krank",
+      "display": "krank",
+      "part_of_speech": "adjective",
+      "english": "ill; sick",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69,
+        70,
+        74
+      ],
+      "tts_text": "krank",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin krank.",
+          "en": "I'm ill."
+        },
+        {
+          "de": "Das Kind ist krank.",
+          "en": "The child is sick."
+        },
+        {
+          "de": "Bist du immer noch krank?",
+          "en": "Are you still ill?"
+        }
+      ],
+      "emoji": "🛌"
+    },
+    {
+      "word": "kühl",
+      "display": "kühl",
+      "part_of_speech": "adjective",
+      "english": "cool",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69
+      ],
+      "tts_text": "kühl",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Wetter ist kühl.",
+          "en": "The weather is cool."
+        },
+        {
+          "de": "Trink etwas Kühles!",
+          "en": "Drink something cool!"
+        },
+        {
+          "de": "Am Abend ist es kühl.",
+          "en": "It's cool in the evening."
+        }
+      ],
+      "emoji": "🧊"
+    },
+    {
+      "word": "müde",
+      "display": "müde",
+      "part_of_speech": "adjective",
+      "english": "tired",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "müde",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin müde.",
+          "en": "I'm tired."
+        },
+        {
+          "de": "Bist du müde?",
+          "en": "Are you tired?"
+        },
+        {
+          "de": "Nach der Arbeit bin ich sehr müde.",
+          "en": "After work I'm very tired."
+        }
+      ],
+      "emoji": "🥱"
+    },
+    {
+      "word": "nervös",
+      "display": "nervös",
+      "part_of_speech": "adjective",
+      "english": "nervous",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "nervös",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin nervös.",
+          "en": "I'm nervous."
+        },
+        {
+          "de": "Beim Arzt bin ich immer nervös.",
+          "en": "I'm always nervous at the doctor's."
+        },
+        {
+          "de": "Sei nicht so nervös!",
+          "en": "Don't be so nervous!"
+        }
+      ],
+      "emoji": "😬"
+    },
+    {
+      "word": "reich",
+      "display": "reich",
+      "part_of_speech": "adjective",
+      "english": "rich",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69
+      ],
+      "tts_text": "reich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist sehr reich.",
+          "en": "He's very rich."
+        },
+        {
+          "de": "Die Familie ist reich.",
+          "en": "The family is rich."
+        },
+        {
+          "de": "Ich bin nicht reich.",
+          "en": "I'm not rich."
+        }
+      ],
+      "emoji": "🤑"
+    },
+    {
+      "word": "schlimm",
+      "display": "schlimm",
+      "part_of_speech": "adjective",
+      "english": "bad; serious",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        75
+      ],
+      "tts_text": "schlimm",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist nicht schlimm.",
+          "en": "That's not bad."
+        },
+        {
+          "de": "Der Husten ist schlimm.",
+          "en": "The cough is bad."
+        },
+        {
+          "de": "Ist es schlimm?",
+          "en": "Is it serious?"
+        }
+      ],
+      "emoji": "😟"
+    },
+    {
+      "word": "schwer",
+      "display": "schwer",
+      "part_of_speech": "adjective",
+      "english": "heavy; difficult",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "schwer",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Koffer ist schwer.",
+          "en": "The suitcase is heavy."
+        },
+        {
+          "de": "Deutsch ist nicht schwer.",
+          "en": "German isn't difficult."
+        },
+        {
+          "de": "Die Arbeit ist schwer.",
+          "en": "The work is hard."
+        }
+      ],
+      "emoji": "🏋️"
+    },
+    {
+      "word": "vorsichtig",
+      "display": "vorsichtig",
+      "part_of_speech": "adjective",
+      "english": "careful",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        73
+      ],
+      "tts_text": "vorsichtig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sei vorsichtig!",
+          "en": "Be careful!"
+        },
+        {
+          "de": "Er fährt vorsichtig.",
+          "en": "He drives carefully."
+        },
+        {
+          "de": "Bitte vorsichtig!",
+          "en": "Careful, please!"
+        }
+      ],
+      "emoji": "🚸"
+    },
+    {
+      "word": "bestimmt",
+      "display": "bestimmt",
+      "part_of_speech": "adverb",
+      "english": "definitely; certainly",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "bestimmt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das hilft bestimmt.",
+          "en": "That will definitely help."
+        },
+        {
+          "de": "Er kommt bestimmt.",
+          "en": "He's definitely coming."
+        },
+        {
+          "de": "Bestimmt ist es nur eine Erkältung.",
+          "en": "It's surely just a cold."
+        }
+      ],
+      "emoji": "💯"
+    },
+    {
+      "word": "bloß",
+      "display": "bloß",
+      "part_of_speech": "adverb",
+      "english": "only; just",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        76
+      ],
+      "tts_text": "bloß",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist bloß eine Erkältung.",
+          "en": "It's only a cold."
+        },
+        {
+          "de": "Ich habe bloß zehn Euro.",
+          "en": "I only have ten euros."
+        },
+        {
+          "de": "Was ist bloß los?",
+          "en": "What on earth is going on?"
+        }
+      ],
+      "emoji": "🤏"
+    },
+    {
+      "word": "einmal",
+      "display": "einmal",
+      "part_of_speech": "adverb",
+      "english": "once",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "einmal",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Nehmen Sie die Tablette einmal täglich.",
+          "en": "Take the tablet once a day."
+        },
+        {
+          "de": "Ich war einmal in Berlin.",
+          "en": "I've been to Berlin once."
+        },
+        {
+          "de": "Noch einmal, bitte!",
+          "en": "Once more, please!"
+        }
+      ],
+      "emoji": "1️⃣"
+    },
+    {
+      "word": "genau",
+      "display": "genau",
+      "part_of_speech": "adverb",
+      "english": "exactly",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "genau",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Genau!",
+          "en": "Exactly!"
+        },
+        {
+          "de": "Es ist genau acht Uhr.",
+          "en": "It's exactly eight o'clock."
+        },
+        {
+          "de": "Hör genau zu!",
+          "en": "Listen carefully!"
+        }
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "word": "häufig",
+      "display": "häufig",
+      "part_of_speech": "adverb",
+      "english": "often; frequently",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "häufig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe häufig Kopfschmerzen.",
+          "en": "I often have headaches."
+        },
+        {
+          "de": "Das passiert häufig.",
+          "en": "That happens frequently."
+        },
+        {
+          "de": "Er ist häufig krank.",
+          "en": "He's often ill."
+        }
+      ],
+      "emoji": "🔄"
+    },
+    {
+      "word": "höchstens",
+      "display": "höchstens",
+      "part_of_speech": "adverb",
+      "english": "at most",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        74
+      ],
+      "tts_text": "höchstens",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Nehmen Sie höchstens drei Tabletten.",
+          "en": "Take three tablets at most."
+        },
+        {
+          "de": "Das dauert höchstens eine Stunde.",
+          "en": "That takes an hour at most."
+        },
+        {
+          "de": "Ich schlafe höchstens sechs Stunden.",
+          "en": "I sleep six hours at most."
+        }
+      ],
+      "emoji": "📉"
+    },
+    {
+      "word": "lange",
+      "display": "lange",
+      "part_of_speech": "adverb",
+      "english": "(for) a long time",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "lange",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich schlafe lange.",
+          "en": "I sleep for a long time."
+        },
+        {
+          "de": "Das dauert nicht lange.",
+          "en": "That won't take long."
+        },
+        {
+          "de": "Warte nicht so lange!",
+          "en": "Don't wait so long!"
+        }
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "word": "plötzlich",
+      "display": "plötzlich",
+      "part_of_speech": "adverb",
+      "english": "suddenly",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        77
+      ],
+      "tts_text": "plötzlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Plötzlich klingelt das Telefon.",
+          "en": "Suddenly the phone rings."
+        },
+        {
+          "de": "Er fällt plötzlich hin.",
+          "en": "He suddenly falls down."
+        },
+        {
+          "de": "Plötzlich habe ich Fieber.",
+          "en": "Suddenly I have a temperature."
+        }
+      ],
+      "emoji": "⚡"
+    },
+    {
+      "word": "täglich",
+      "display": "täglich",
+      "part_of_speech": "adverb",
+      "english": "daily; every day",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        69
+      ],
+      "tts_text": "täglich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich mache täglich Sport.",
+          "en": "I exercise every day."
+        },
+        {
+          "de": "Nehmen Sie die Tropfen täglich.",
+          "en": "Take the drops daily."
+        },
+        {
+          "de": "Er liest täglich die Zeitung.",
+          "en": "He reads the newspaper every day."
+        }
+      ],
+      "emoji": "📆"
+    },
+    {
+      "word": "unbedingt",
+      "display": "unbedingt",
+      "part_of_speech": "adverb",
+      "english": "absolutely; really (must)",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        74
+      ],
+      "tts_text": "unbedingt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sie müssen unbedingt zum Arzt gehen.",
+          "en": "You really must go to the doctor."
+        },
+        {
+          "de": "Das musst du unbedingt sehen!",
+          "en": "You absolutely have to see that!"
+        },
+        {
+          "de": "Ich will unbedingt mitkommen.",
+          "en": "I really want to come along."
+        }
+      ],
+      "emoji": "‼️"
+    },
+    {
+      "word": "wirklich",
+      "display": "wirklich",
+      "part_of_speech": "adverb",
+      "english": "really",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75,
+        76
+      ],
+      "tts_text": "wirklich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ist das wirklich wahr?",
+          "en": "Is that really true?"
+        },
+        {
+          "de": "Das ist wirklich schön.",
+          "en": "That's really nice."
+        },
+        {
+          "de": "Bist du wirklich krank?",
+          "en": "Are you really ill?"
+        }
+      ],
+      "emoji": "😮"
+    },
+    {
+      "word": "andere",
+      "display": "andere",
+      "part_of_speech": "adjective",
+      "english": "other",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "andere",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich nehme die andere Tablette.",
+          "en": "I'll take the other tablet."
+        },
+        {
+          "de": "Die anderen Kollegen sind krank.",
+          "en": "The other colleagues are ill."
+        },
+        {
+          "de": "Haben Sie eine andere Farbe?",
+          "en": "Do you have another colour?"
+        }
+      ],
+      "emoji": "↪️",
+      "source_text": "ander-"
+    },
+    {
+      "word": "so viel",
+      "display": "so viel",
+      "part_of_speech": "adverb",
+      "english": "so much; as much",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "so viel",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Iss nicht so viel!",
+          "en": "Don't eat so much!"
+        },
+        {
+          "de": "Ich arbeite so viel.",
+          "en": "I work so much."
+        },
+        {
+          "de": "Nimm so viel, wie du willst.",
+          "en": "Take as much as you want."
+        }
+      ],
+      "emoji": "🧮"
+    },
+    {
+      "word": "über",
+      "display": "über",
+      "part_of_speech": "preposition",
+      "english": "about; over; above",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72
+      ],
+      "tts_text": "über",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir sprechen über die Gesundheit.",
+          "en": "We're talking about health."
+        },
+        {
+          "de": "Das Bild hängt über dem Sofa.",
+          "en": "The picture hangs above the sofa."
+        },
+        {
+          "de": "Er hat über 39 Grad Fieber.",
+          "en": "He has a temperature of over 39 degrees."
+        }
+      ],
+      "emoji": "🔼"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "ein bisschen",
+      "english": "a little; a bit",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        75
+      ],
+      "tts_text": "ein bisschen",
+      "example": "Ich spreche ein bisschen Deutsch."
+    },
+    {
+      "text": "Sport treiben",
+      "english": "to do sport; to exercise",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        74
+      ],
+      "tts_text": "Sport treiben",
+      "example": "Ich treibe jeden Tag Sport."
+    },
+    {
+      "text": "zum Beispiel",
+      "english": "for example",
+      "cefr": "A1",
+      "lesson": 6,
+      "references": [
+        72,
+        74
+      ],
+      "tts_text": "zum Beispiel",
+      "example": "Obst ist gesund, zum Beispiel Äpfel."
+    }
+  ],
+  "abbreviations": [
+    {
+      "text": "Dr.",
+      "printed": "Dr. = Doktor",
+      "full": "der Doktor",
+      "english": "Dr (doctor)",
+      "references": [
+        72
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Possessivartikel",
+      "english_topic": "Possessive articles",
+      "section_reference": "§6",
+      "forms": {
+        "er": {
+          "masculine": "sein Stuhl",
+          "feminine": "seine Lampe",
+          "neuter": "sein Regal",
+          "plural": "seine Stühle/Lampen/Regale"
+        },
+        "sie": {
+          "masculine": "ihr Stuhl",
+          "feminine": "ihre Lampe",
+          "neuter": "ihr Regal",
+          "plural": "ihre Stühle/Lampen/Regale"
+        },
+        "es": {
+          "masculine": "sein Stuhl",
+          "feminine": "seine Lampe",
+          "neuter": "sein Regal",
+          "plural": "seine Stühle/Lampen/Regale"
+        },
+        "wir": {
+          "masculine": "unser Stuhl",
+          "feminine": "unsere Lampe",
+          "neuter": "unser Regal",
+          "plural": "unsere Stühle/Lampen/Regale"
+        },
+        "ihr": {
+          "masculine": "euer Stuhl",
+          "feminine": "eure Lampe",
+          "neuter": "euer Regal",
+          "plural": "eure Stühle/Lampen/Regale"
+        },
+        "sie (plural)": {
+          "masculine": "ihr Stuhl",
+          "feminine": "ihre Lampe",
+          "neuter": "ihr Regal",
+          "plural": "ihre Stühle/Lampen/Regale"
+        }
+      }
+    },
+    {
+      "topic": "Perfekt",
+      "english_topic": "Present perfect",
+      "section_reference": "§29, §30, §37",
+      "examples": [
+        {
+          "de": "Bring die Bierflaschen nach unten. – Die habe ich gestern nach unten gebracht."
+        },
+        {
+          "de": "Wann kommt der Arzt? – Der ist schon gekommen."
+        }
+      ],
+      "with_sein": {
+        "aufstehen": "ist aufgestanden",
+        "aufwachen": "ist aufgewacht",
+        "bleiben": "ist geblieben",
+        "einschlafen": "ist eingeschlafen",
+        "eintreten": "ist eingetreten",
+        "einziehen": "ist eingezogen",
+        "fahren": "ist gefahren",
+        "gehen": "ist gegangen",
+        "hinfallen": "ist hingefallen",
+        "kommen": "ist gekommen",
+        "mitkommen": "ist mitgekommen",
+        "passieren": "ist passiert",
+        "Rad fahren": "ist Rad gefahren",
+        "reisen": "ist gereist",
+        "schwimmen": "ist geschwommen",
+        "sein": "ist gewesen",
+        "spazieren gehen": "ist spazieren gegangen",
+        "stehen": "ist/hat gestanden",
+        "umziehen": "ist umgezogen",
+        "werden": "ist geworden"
+      }
+    },
+    {
+      "topic": "Imperativ",
+      "english_topic": "Imperative",
+      "section_reference": "§26, §34",
+      "examples": [
+        {
+          "de": "Nimm doch noch etwas Fleisch, Lea!"
+        },
+        {
+          "de": "Nehmt doch noch etwas Fleisch, Lea und Christian!"
+        },
+        {
+          "de": "Nehmen Sie doch noch etwas Fleisch, Frau Wieland!"
+        }
+      ]
+    },
+    {
+      "topic": "Modalverb „sollen“",
+      "english_topic": "The modal verb 'sollen'",
+      "section_reference": "§25, §35",
+      "examples": [
+        {
+          "de": "Dr. Braun schreibt, ich soll viel spazieren gehen."
+        },
+        {
+          "de": "Ich soll keinen Kaffee und keinen Wein trinken, und ich soll auch nicht fett essen."
+        }
+      ]
+    }
+  ]
+}

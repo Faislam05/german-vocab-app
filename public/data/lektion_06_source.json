@@ -1,0 +1,928 @@
+{
+  "lesson": 6,
+  "title": "Lektion 6",
+  "source_pages": [
+    66,
+    67
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change",
+    "'Dr. = Doktor' is printed under Nomen; stored under abbreviations",
+    "'r Krankenversiche-rungskarten,-n' is printed as shown (likely a misprint for 'e Krankenversicherungskarte,-n')"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "aufwachen",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "bedeuten",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "bleiben",
+        "references": [
+          71,
+          75
+        ]
+      },
+      {
+        "text": "dauern",
+        "references": [
+          79
+        ]
+      },
+      {
+        "text": "einpacken",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "einschlafen",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "gehen",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "helfen",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "hinfallen",
+        "references": [
+          76
+        ]
+      },
+      {
+        "text": "klingeln",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "mitnehmen",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "packen",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "passieren",
+        "references": [
+          76
+        ]
+      },
+      {
+        "text": "Recht haben",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "sollen",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "stehen",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "tun",
+        "references": [
+          65,
+          69,
+          73
+        ]
+      },
+      {
+        "text": "verstehen",
+        "references": [
+          19,
+          72
+        ]
+      },
+      {
+        "text": "wehtun",
+        "references": [
+          70
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Angst",
+        "printed": "e Angst,¨-e",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Apotheke",
+        "printed": "e Apotheke,-n",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Ärztin/Arzt",
+        "printed": "e Ärztin,-nen / r Arzt,¨-e",
+        "references": [
+          69,
+          72
+        ]
+      },
+      {
+        "text": "Auge",
+        "printed": "s Auge,-n",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Bahnhof",
+        "printed": "r Bahnhof,¨-e",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Bauch",
+        "printed": "r Bauch,¨-e",
+        "references": [
+          70,
+          71
+        ]
+      },
+      {
+        "text": "Bein",
+        "printed": "s Bein,-e",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Beispiel",
+        "printed": "s Beispiel,-e",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Brust",
+        "printed": "e Brust",
+        "references": [
+          70,
+          71,
+          72,
+          73
+        ]
+      },
+      {
+        "text": "Chefin/Chef",
+        "printed": "e Chefin,-nen / r Chef,-s",
+        "references": [
+          75
+        ]
+      },
+      {
+        "text": "Doktor",
+        "printed": "r Doktor,-en",
+        "references": [
+          69,
+          72
+        ]
+      },
+      {
+        "text": "Drittel",
+        "printed": "s Drittel,-",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Drogerie",
+        "printed": "e Drogerie,-n",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Erkältung",
+        "printed": "e Erkältung,-en",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Frage",
+        "printed": "e Frage,-n",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Fuß",
+        "printed": "r Fuß,¨-e",
+        "references": [
+          69,
+          70
+        ]
+      },
+      {
+        "text": "Fußball",
+        "printed": "r Fußball",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Geschichte",
+        "printed": "e Geschichte,-n",
+        "references": [
+          76
+        ]
+      },
+      {
+        "text": "Gesundheit",
+        "printed": "e Gesundheit",
+        "references": [
+          69,
+          72
+        ]
+      },
+      {
+        "text": "Grad",
+        "printed": "s Grad,-e",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Grippe",
+        "printed": "e Grippe",
+        "references": [
+          71
+        ]
+      },
+      {
+        "text": "Hals",
+        "printed": "r Hals,¨-e",
+        "references": [
+          70,
+          72
+        ]
+      },
+      {
+        "text": "Hand",
+        "printed": "e Hand,¨-e",
+        "references": [
+          71
+        ]
+      },
+      {
+        "text": "Handschuh",
+        "printed": "r Handschuh,-e",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Husten",
+        "printed": "r Husten",
+        "references": [
+          71
+        ]
+      },
+      {
+        "text": "Knie",
+        "printed": "s Knie,-",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Koffer",
+        "printed": "r Koffer,-",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Kollegin/Kollege",
+        "printed": "e Kollegin,-nen / r Kollege,-n",
+        "references": [
+          76
+        ]
+      },
+      {
+        "text": "Konflikt",
+        "printed": "r Konflikt,-e",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Kopf",
+        "printed": "r Kopf,¨-e",
+        "references": [
+          71
+        ]
+      },
+      {
+        "text": "Krankenversicherungskarte",
+        "printed": "r Krankenversiche-rungskarten,-n",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Krankheit",
+        "printed": "e Krankheit,-en",
+        "references": [
+          70,
+          72
+        ]
+      },
+      {
+        "text": "Licht",
+        "printed": "s Licht",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Luft",
+        "printed": "e Luft",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Magen",
+        "printed": "r Magen,¨",
+        "references": [
+          72,
+          73
+        ]
+      },
+      {
+        "text": "Medikament",
+        "printed": "s Medikament,-e",
+        "references": [
+          72,
+          74,
+          78
+        ]
+      },
+      {
+        "text": "Mund",
+        "printed": "r Mund,¨-er",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Mütze",
+        "printed": "e Mütze,-n",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Nacht",
+        "printed": "e Nacht,¨-e",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Nase",
+        "printed": "e Nase,-n",
+        "references": [
+          70,
+          71
+        ]
+      },
+      {
+        "text": "Obst",
+        "printed": "s Obst",
+        "references": [
+          73
+        ]
+      },
+      {
+        "text": "Papier",
+        "printed": "s Papier",
+        "references": [
+          74,
+          78
+        ]
+      },
+      {
+        "text": "Pflanze",
+        "printed": "e Pflanze,-n",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Pflaster",
+        "printed": "s Pflaster,-",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Pullover",
+        "printed": "r Pullover,-",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Rat",
+        "printed": "r Rat, Ratschläge",
+        "references": [
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "text": "Rücken",
+        "printed": "r Rücken,-",
+        "references": [
+          70
+        ]
+      },
+      {
+        "text": "Schmerz",
+        "printed": "r Schmerz,-en",
+        "references": [
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "text": "Schnupfen",
+        "printed": "r Schnupfen",
+        "references": [
+          71,
+          74
+        ]
+      },
+      {
+        "text": "Spiel",
+        "printed": "s Spiel,-e",
+        "references": [
+          75
+        ]
+      },
+      {
+        "text": "Sport",
+        "printed": "r Sport",
+        "references": [
+          72,
+          74
+        ]
+      },
+      {
+        "text": "Sprechstunde",
+        "printed": "e Sprechstunde,-n",
+        "references": [
+          69,
+          72
+        ]
+      },
+      {
+        "text": "Tablette",
+        "printed": "e Tablette,-n",
+        "references": [
+          71,
+          73
+        ]
+      },
+      {
+        "text": "Thema",
+        "printed": "s Thema, Themen",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Tipp",
+        "printed": "r Tipp,-s",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Tropfen",
+        "printed": "r Tropfen,-",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "Verbandszeug",
+        "printed": "s Verbandszeug",
+        "references": [
+          78
+        ]
+      },
+      {
+        "text": "Verstopfung",
+        "printed": "e Verstopfung",
+        "references": [
+          73
+        ]
+      },
+      {
+        "text": "Wecker",
+        "printed": "r Wecker,-",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "Wochenende",
+        "printed": "s Wochenende,-n",
+        "references": [
+          75
+        ]
+      },
+      {
+        "text": "Zahn",
+        "printed": "r Zahn,¨-e",
+        "references": [
+          70,
+          71
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "arm",
+        "references": [
+          69
+        ]
+      },
+      {
+        "text": "dick",
+        "references": [
+          73
+        ]
+      },
+      {
+        "text": "erkältet",
+        "references": [
+          71
+        ]
+      },
+      {
+        "text": "gebrochen",
+        "references": [
+          77
+        ]
+      },
+      {
+        "text": "gefährlich",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "gesund",
+        "references": [
+          69,
+          72
+        ]
+      },
+      {
+        "text": "gleich",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "heiß",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "krank",
+        "references": [
+          69,
+          70,
+          74
+        ]
+      },
+      {
+        "text": "kühl",
+        "references": [
+          69
+        ]
+      },
+      {
+        "text": "müde",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "nervös",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "reich",
+        "references": [
+          69
+        ]
+      },
+      {
+        "text": "schlimm",
+        "references": [
+          72,
+          75
+        ]
+      },
+      {
+        "text": "schwer",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "vorsichtig",
+        "references": [
+          72,
+          73
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "bestimmt",
+        "references": [
+          75
+        ]
+      },
+      {
+        "text": "bloß",
+        "references": [
+          76
+        ]
+      },
+      {
+        "text": "einmal",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "genau",
+        "references": [
+          75
+        ]
+      },
+      {
+        "text": "häufig",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "höchstens",
+        "references": [
+          74
+        ]
+      },
+      {
+        "text": "lange",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "plötzlich",
+        "references": [
+          77
+        ]
+      },
+      {
+        "text": "täglich",
+        "references": [
+          69
+        ]
+      },
+      {
+        "text": "unbedingt",
+        "references": [
+          72,
+          74
+        ]
+      },
+      {
+        "text": "wirklich",
+        "references": [
+          75,
+          76
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "ander-",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "so viel",
+        "references": [
+          72
+        ]
+      },
+      {
+        "text": "über",
+        "references": [
+          72
+        ]
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "text": "ein bisschen",
+      "references": [
+        75
+      ]
+    },
+    {
+      "text": "Sport treiben",
+      "references": [
+        72,
+        74
+      ]
+    },
+    {
+      "text": "zum Beispiel",
+      "references": [
+        72,
+        74
+      ]
+    }
+  ],
+  "abbreviations": [
+    {
+      "text": "Dr.",
+      "printed": "Dr. = Doktor",
+      "full": "der Doktor",
+      "english": "Dr (doctor)",
+      "references": [
+        72
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Possessivartikel",
+      "english_topic": "Possessive articles",
+      "section_reference": "§6",
+      "forms": {
+        "er": {
+          "masculine": "sein Stuhl",
+          "feminine": "seine Lampe",
+          "neuter": "sein Regal",
+          "plural": "seine Stühle/Lampen/Regale"
+        },
+        "sie": {
+          "masculine": "ihr Stuhl",
+          "feminine": "ihre Lampe",
+          "neuter": "ihr Regal",
+          "plural": "ihre Stühle/Lampen/Regale"
+        },
+        "es": {
+          "masculine": "sein Stuhl",
+          "feminine": "seine Lampe",
+          "neuter": "sein Regal",
+          "plural": "seine Stühle/Lampen/Regale"
+        },
+        "wir": {
+          "masculine": "unser Stuhl",
+          "feminine": "unsere Lampe",
+          "neuter": "unser Regal",
+          "plural": "unsere Stühle/Lampen/Regale"
+        },
+        "ihr": {
+          "masculine": "euer Stuhl",
+          "feminine": "eure Lampe",
+          "neuter": "euer Regal",
+          "plural": "eure Stühle/Lampen/Regale"
+        },
+        "sie (plural)": {
+          "masculine": "ihr Stuhl",
+          "feminine": "ihre Lampe",
+          "neuter": "ihr Regal",
+          "plural": "ihre Stühle/Lampen/Regale"
+        }
+      }
+    },
+    {
+      "topic": "Perfekt",
+      "english_topic": "Present perfect",
+      "section_reference": "§29, §30, §37",
+      "examples": [
+        {
+          "de": "Bring die Bierflaschen nach unten. – Die habe ich gestern nach unten gebracht."
+        },
+        {
+          "de": "Wann kommt der Arzt? – Der ist schon gekommen."
+        }
+      ],
+      "with_sein": {
+        "aufstehen": "ist aufgestanden",
+        "aufwachen": "ist aufgewacht",
+        "bleiben": "ist geblieben",
+        "einschlafen": "ist eingeschlafen",
+        "eintreten": "ist eingetreten",
+        "einziehen": "ist eingezogen",
+        "fahren": "ist gefahren",
+        "gehen": "ist gegangen",
+        "hinfallen": "ist hingefallen",
+        "kommen": "ist gekommen",
+        "mitkommen": "ist mitgekommen",
+        "passieren": "ist passiert",
+        "Rad fahren": "ist Rad gefahren",
+        "reisen": "ist gereist",
+        "schwimmen": "ist geschwommen",
+        "sein": "ist gewesen",
+        "spazieren gehen": "ist spazieren gegangen",
+        "stehen": "ist/hat gestanden",
+        "umziehen": "ist umgezogen",
+        "werden": "ist geworden"
+      }
+    },
+    {
+      "topic": "Imperativ",
+      "english_topic": "Imperative",
+      "section_reference": "§26, §34",
+      "examples": [
+        {
+          "de": "Nimm doch noch etwas Fleisch, Lea!"
+        },
+        {
+          "de": "Nehmt doch noch etwas Fleisch, Lea und Christian!"
+        },
+        {
+          "de": "Nehmen Sie doch noch etwas Fleisch, Frau Wieland!"
+        }
+      ]
+    },
+    {
+      "topic": "Modalverb „sollen“",
+      "english_topic": "The modal verb 'sollen'",
+      "section_reference": "§25, §35",
+      "examples": [
+        {
+          "de": "Dr. Braun schreibt, ich soll viel spazieren gehen."
+        },
+        {
+          "de": "Ich soll keinen Kaffee und keinen Wein trinken, und ich soll auch nicht fett essen."
+        }
+      ]
+    }
+  ]
+}
