@@ -1,0 +1,2056 @@
+{
+  "schema_version": 1,
+  "lesson": 10,
+  "title": "Lektion 10",
+  "source_pages": [
+    112,
+    113
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 10 pages (112-113) and enriched for app use.",
+    "No word in this lesson was already in Lektion 1-9.",
+    "'Lebensmittel (Plural)' is a plural-only noun like 'die Eltern' (gender 'plural').",
+    "'r Beamte' is an adjectival noun ('ein Beamter'); paired nouns (Beamtin/Beamte, Ministerin/Minister, Schauspielerin/Schauspieler, Schriftstellerin/Schriftsteller, Touristin/Tourist) are separate cards.",
+    "'bestehen (aus)' is shown as printed; its id is 'bestehen'.",
+    "The Funktionswort 'darin' is labelled adverb.",
+    "This lesson has no Ausdrücke section.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "aufpassen",
+      "display": "aufpassen",
+      "part_of_speech": "verb",
+      "english": "to pay attention; to look after",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        123
+      ],
+      "tts_text": "aufpassen",
+      "image_search": "to pay attention",
+      "examples": [
+        {
+          "de": "Pass auf!",
+          "en": "Watch out!"
+        },
+        {
+          "de": "Bitte passen Sie gut auf!",
+          "en": "Please pay close attention!"
+        },
+        {
+          "de": "Ich passe auf die Kinder auf.",
+          "en": "I'm looking after the children."
+        }
+      ],
+      "emoji": "🦉"
+    },
+    {
+      "word": "berichten",
+      "display": "berichten",
+      "part_of_speech": "verb",
+      "english": "to report",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118,
+        121
+      ],
+      "tts_text": "berichten",
+      "image_search": "to report",
+      "examples": [
+        {
+          "de": "Die Zeitung berichtet über den Unfall.",
+          "en": "The newspaper reports on the accident."
+        },
+        {
+          "de": "Er berichtet von seiner Reise.",
+          "en": "He tells us about his trip."
+        },
+        {
+          "de": "Berichten Sie bitte!",
+          "en": "Please report!"
+        }
+      ],
+      "emoji": "📡"
+    },
+    {
+      "word": "besichtigen",
+      "display": "besichtigen",
+      "part_of_speech": "verb",
+      "english": "to visit; to see (sights)",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        12
+      ],
+      "tts_text": "besichtigen",
+      "image_search": "to visit",
+      "examples": [
+        {
+          "de": "Wir besichtigen das Schloss.",
+          "en": "We're visiting the castle."
+        },
+        {
+          "de": "Heute besichtigen wir die Stadt.",
+          "en": "Today we're seeing the sights of the town."
+        },
+        {
+          "de": "Kann man die Kirche besichtigen?",
+          "en": "Can you visit the church?"
+        }
+      ],
+      "emoji": "🧐",
+      "review_note": "The page number is printed as '12' (page 112), probably cut off (125 or 126). Check the book."
+    },
+    {
+      "word": "bestehen",
+      "display": "bestehen (aus)",
+      "part_of_speech": "verb",
+      "english": "to consist (of)",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120
+      ],
+      "tts_text": "bestehen aus",
+      "image_search": "to consist",
+      "examples": [
+        {
+          "de": "Deutschland besteht aus 16 Bundesländern.",
+          "en": "Germany consists of 16 federal states."
+        },
+        {
+          "de": "Das Haus besteht aus Holz.",
+          "en": "The house is made of wood."
+        },
+        {
+          "de": "Woraus besteht das?",
+          "en": "What is that made of?"
+        }
+      ],
+      "emoji": "🧬"
+    },
+    {
+      "word": "erfinden",
+      "display": "erfinden",
+      "part_of_speech": "verb",
+      "english": "to invent; to make up",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "erfinden",
+      "image_search": "to invent",
+      "examples": [
+        {
+          "de": "Wer hat das Telefon erfunden?",
+          "en": "Who invented the telephone?"
+        },
+        {
+          "de": "Er erfindet eine Maschine.",
+          "en": "He's inventing a machine."
+        },
+        {
+          "de": "Das hast du erfunden!",
+          "en": "You made that up!"
+        }
+      ],
+      "emoji": "💡"
+    },
+    {
+      "word": "fließen",
+      "display": "fließen",
+      "part_of_speech": "verb",
+      "english": "to flow",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        121,
+        125
+      ],
+      "tts_text": "fließen",
+      "image_search": "to flow",
+      "examples": [
+        {
+          "de": "Der Rhein fließt durch Köln.",
+          "en": "The Rhine flows through Cologne."
+        },
+        {
+          "de": "Das Wasser fließt schnell.",
+          "en": "The water flows quickly."
+        },
+        {
+          "de": "Wohin fließt der Fluss?",
+          "en": "Where does the river flow?"
+        }
+      ],
+      "emoji": "💦"
+    },
+    {
+      "word": "gehören",
+      "display": "gehören",
+      "part_of_speech": "verb",
+      "english": "to belong (to)",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119,
+        124
+      ],
+      "tts_text": "gehören",
+      "image_search": "to belong",
+      "examples": [
+        {
+          "de": "Das Buch gehört mir.",
+          "en": "The book belongs to me."
+        },
+        {
+          "de": "Wem gehört der Hund?",
+          "en": "Who does the dog belong to?"
+        },
+        {
+          "de": "Gehört das dir?",
+          "en": "Is that yours?"
+        }
+      ],
+      "emoji": "🔖"
+    },
+    {
+      "word": "wachsen",
+      "display": "wachsen",
+      "part_of_speech": "verb",
+      "english": "to grow",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        126
+      ],
+      "tts_text": "wachsen",
+      "image_search": "to grow",
+      "examples": [
+        {
+          "de": "Die Stadt wächst schnell.",
+          "en": "The town is growing fast."
+        },
+        {
+          "de": "Das Kind wächst.",
+          "en": "The child is growing."
+        },
+        {
+          "de": "Im Garten wachsen Blumen.",
+          "en": "Flowers grow in the garden."
+        }
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "word": "wählen",
+      "display": "wählen",
+      "part_of_speech": "verb",
+      "english": "to choose; to vote; to dial",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "wählen",
+      "image_search": "to choose",
+      "examples": [
+        {
+          "de": "Welche Farbe wählst du?",
+          "en": "Which colour are you choosing?"
+        },
+        {
+          "de": "Wir wählen einen neuen Präsidenten.",
+          "en": "We're electing a new president."
+        },
+        {
+          "de": "Wählen Sie die Nummer 110!",
+          "en": "Dial 110!"
+        }
+      ],
+      "emoji": "🗳️"
+    },
+    {
+      "word": "wandern",
+      "display": "wandern",
+      "part_of_speech": "verb",
+      "english": "to hike; to go walking",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        126
+      ],
+      "tts_text": "wandern",
+      "image_search": "to hike",
+      "examples": [
+        {
+          "de": "Wir wandern in den Bergen.",
+          "en": "We hike in the mountains."
+        },
+        {
+          "de": "Am Wochenende wandern wir.",
+          "en": "We go hiking at the weekend."
+        },
+        {
+          "de": "Wanderst du gern?",
+          "en": "Do you like hiking?"
+        }
+      ],
+      "emoji": "🥾"
+    },
+    {
+      "word": "Anfang",
+      "display": "der Anfang",
+      "part_of_speech": "noun",
+      "english": "beginning; start",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Anfang",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Am Anfang ist alles schwer.",
+          "en": "In the beginning everything is hard."
+        },
+        {
+          "de": "Der Anfang des Films ist gut.",
+          "en": "The beginning of the film is good."
+        },
+        {
+          "de": "Anfang Mai fahren wir weg.",
+          "en": "We're going away at the beginning of May."
+        }
+      ],
+      "emoji": "🌄",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Anfänge",
+      "source_text": "r Anfang,¨-e"
+    },
+    {
+      "word": "Ausland",
+      "display": "das Ausland",
+      "part_of_speech": "noun",
+      "english": "abroad; foreign countries",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        121
+      ],
+      "tts_text": "das Ausland",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er arbeitet im Ausland.",
+          "en": "He works abroad."
+        },
+        {
+          "de": "Wir fahren ins Ausland.",
+          "en": "We're going abroad."
+        },
+        {
+          "de": "Sie kommt aus dem Ausland.",
+          "en": "She comes from abroad."
+        }
+      ],
+      "emoji": "🌏",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Ausland"
+    },
+    {
+      "word": "Bach",
+      "display": "der Bach",
+      "part_of_speech": "noun",
+      "english": "stream; brook",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        125
+      ],
+      "tts_text": "der Bach",
+      "image_search": "stream",
+      "examples": [
+        {
+          "de": "Der Bach fließt durch den Wald.",
+          "en": "The stream flows through the forest."
+        },
+        {
+          "de": "Die Kinder spielen am Bach.",
+          "en": "The children are playing by the stream."
+        },
+        {
+          "de": "Das Wasser im Bach ist kalt.",
+          "en": "The water in the stream is cold."
+        }
+      ],
+      "emoji": "🐟",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bäche",
+      "source_text": "r Bach,¨-e"
+    },
+    {
+      "word": "Bau",
+      "display": "der Bau",
+      "part_of_speech": "noun",
+      "english": "construction; building work",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Bau",
+      "image_search": "construction site",
+      "examples": [
+        {
+          "de": "Der Bau der Brücke dauert lange.",
+          "en": "The construction of the bridge takes a long time."
+        },
+        {
+          "de": "Der Bau ist fertig.",
+          "en": "The building work is finished."
+        },
+        {
+          "de": "Er arbeitet auf dem Bau.",
+          "en": "He works on a building site."
+        }
+      ],
+      "emoji": "🏗️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Bau"
+    },
+    {
+      "word": "Beamtin",
+      "display": "die Beamtin",
+      "part_of_speech": "noun",
+      "english": "female civil servant; official",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "die Beamtin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sie ist Beamtin.",
+          "en": "She's a civil servant."
+        },
+        {
+          "de": "Die Beamtin arbeitet im Rathaus.",
+          "en": "The official works at the town hall."
+        },
+        {
+          "de": "Fragen Sie die Beamtin!",
+          "en": "Ask the official!"
+        }
+      ],
+      "emoji": "👩‍💼",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Beamtinnen",
+      "source_text": "e Beamtin,-nen / r Beamte,-n; ein Beamter"
+    },
+    {
+      "word": "Beamte",
+      "display": "der Beamte",
+      "part_of_speech": "noun",
+      "english": "male civil servant; official",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "der Beamte",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist Beamter.",
+          "en": "He's a civil servant."
+        },
+        {
+          "de": "Der Beamte kontrolliert den Pass.",
+          "en": "The official checks the passport."
+        },
+        {
+          "de": "Mein Vater war Beamter.",
+          "en": "My father was a civil servant."
+        }
+      ],
+      "emoji": "👨‍💼",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Beamten",
+      "source_text": "e Beamtin,-nen / r Beamte,-n; ein Beamter"
+    },
+    {
+      "word": "Berg",
+      "display": "der Berg",
+      "part_of_speech": "noun",
+      "english": "mountain",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        125
+      ],
+      "tts_text": "der Berg",
+      "image_search": "mountain",
+      "examples": [
+        {
+          "de": "Der Berg ist sehr hoch.",
+          "en": "The mountain is very high."
+        },
+        {
+          "de": "Wir wandern auf den Berg.",
+          "en": "We're hiking up the mountain."
+        },
+        {
+          "de": "In den Bergen ist es kalt.",
+          "en": "It's cold in the mountains."
+        }
+      ],
+      "emoji": "⛰️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Berge",
+      "source_text": "r Berg,-e"
+    },
+    {
+      "word": "Brücke",
+      "display": "die Brücke",
+      "part_of_speech": "noun",
+      "english": "bridge",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        126
+      ],
+      "tts_text": "die Brücke",
+      "image_search": "bridge",
+      "examples": [
+        {
+          "de": "Die Brücke ist sehr alt.",
+          "en": "The bridge is very old."
+        },
+        {
+          "de": "Wir gehen über die Brücke.",
+          "en": "We're walking across the bridge."
+        },
+        {
+          "de": "Unter der Brücke fließt der Fluss.",
+          "en": "The river flows under the bridge."
+        }
+      ],
+      "emoji": "🌉",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Brücken",
+      "source_text": "e Brücke,-n"
+    },
+    {
+      "word": "Datum",
+      "display": "das Datum",
+      "part_of_speech": "noun",
+      "english": "date",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "das Datum",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Welches Datum ist heute?",
+          "en": "What's the date today?"
+        },
+        {
+          "de": "Schreiben Sie das Datum!",
+          "en": "Write the date!"
+        },
+        {
+          "de": "Das Datum ist falsch.",
+          "en": "The date is wrong."
+        }
+      ],
+      "emoji": "📅",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Daten",
+      "source_text": "s Datum, Daten"
+    },
+    {
+      "word": "Denkmal",
+      "display": "das Denkmal",
+      "part_of_speech": "noun",
+      "english": "monument; memorial",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "das Denkmal",
+      "image_search": "monument",
+      "examples": [
+        {
+          "de": "Das Denkmal ist berühmt.",
+          "en": "The monument is famous."
+        },
+        {
+          "de": "Vor dem Rathaus steht ein Denkmal.",
+          "en": "There's a monument in front of the town hall."
+        },
+        {
+          "de": "Wir besichtigen das Denkmal.",
+          "en": "We're visiting the monument."
+        }
+      ],
+      "emoji": "🗿",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Denkmäler",
+      "source_text": "s Denkmal,¨-er"
+    },
+    {
+      "word": "Dialekt",
+      "display": "der Dialekt",
+      "part_of_speech": "noun",
+      "english": "dialect",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120
+      ],
+      "tts_text": "der Dialekt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "In Bayern spricht man Dialekt.",
+          "en": "In Bavaria people speak dialect."
+        },
+        {
+          "de": "Ich verstehe den Dialekt nicht.",
+          "en": "I don't understand the dialect."
+        },
+        {
+          "de": "Jede Region hat ihren Dialekt.",
+          "en": "Every region has its dialect."
+        }
+      ],
+      "emoji": "🎙️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Dialekte",
+      "source_text": "r Dialekt,-e"
+    },
+    {
+      "word": "Elektrogerät",
+      "display": "das Elektrogerät",
+      "part_of_speech": "noun",
+      "english": "electrical appliance",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "das Elektrogerät",
+      "image_search": "electrical appliances",
+      "examples": [
+        {
+          "de": "Das Elektrogerät ist kaputt.",
+          "en": "The electrical appliance is broken."
+        },
+        {
+          "de": "Die Firma stellt Elektrogeräte her.",
+          "en": "The company makes electrical appliances."
+        },
+        {
+          "de": "Elektrogeräte brauchen Strom.",
+          "en": "Electrical appliances need electricity."
+        }
+      ],
+      "emoji": "🔌",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Elektrogeräte",
+      "source_text": "s Elektrogerät,-e"
+    },
+    {
+      "word": "Firma",
+      "display": "die Firma",
+      "part_of_speech": "noun",
+      "english": "company; firm",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        15,
+        90,
+        118
+      ],
+      "tts_text": "die Firma",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er arbeitet bei einer großen Firma.",
+          "en": "He works for a big company."
+        },
+        {
+          "de": "Die Firma stellt Autos her.",
+          "en": "The company makes cars."
+        },
+        {
+          "de": "Die Firma ist in Berlin.",
+          "en": "The company is in Berlin."
+        }
+      ],
+      "emoji": "🏢",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Firmen",
+      "source_text": "e Firma, Firmen"
+    },
+    {
+      "word": "Fluss",
+      "display": "der Fluss",
+      "part_of_speech": "noun",
+      "english": "river",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        125
+      ],
+      "tts_text": "der Fluss",
+      "image_search": "river",
+      "examples": [
+        {
+          "de": "Der Rhein ist ein großer Fluss.",
+          "en": "The Rhine is a big river."
+        },
+        {
+          "de": "Wir schwimmen im Fluss.",
+          "en": "We swim in the river."
+        },
+        {
+          "de": "Die Stadt liegt am Fluss.",
+          "en": "The town is on the river."
+        }
+      ],
+      "emoji": "🏞️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Flüsse",
+      "source_text": "r Fluss,¨-e"
+    },
+    {
+      "word": "Gasthaus",
+      "display": "das Gasthaus",
+      "part_of_speech": "noun",
+      "english": "inn; traditional restaurant",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        123
+      ],
+      "tts_text": "das Gasthaus",
+      "image_search": "German inn",
+      "examples": [
+        {
+          "de": "Wir essen im Gasthaus.",
+          "en": "We're eating at the inn."
+        },
+        {
+          "de": "Das Gasthaus ist sehr alt.",
+          "en": "The inn is very old."
+        },
+        {
+          "de": "Im Gasthaus gibt es gutes Essen.",
+          "en": "There's good food at the inn."
+        }
+      ],
+      "emoji": "🍺",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gasthäuser",
+      "source_text": "s Gasthaus,¨-er"
+    },
+    {
+      "word": "Gebiet",
+      "display": "das Gebiet",
+      "part_of_speech": "noun",
+      "english": "area; region",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120
+      ],
+      "tts_text": "das Gebiet",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Gebiet ist sehr groß.",
+          "en": "The area is very big."
+        },
+        {
+          "de": "In diesem Gebiet gibt es viele Berge.",
+          "en": "There are lots of mountains in this region."
+        },
+        {
+          "de": "Das Gebiet gehört zu Österreich.",
+          "en": "The area belongs to Austria."
+        }
+      ],
+      "emoji": "🗺️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gebiete",
+      "source_text": "s Gebiet,-e"
+    },
+    {
+      "word": "Grenze",
+      "display": "die Grenze",
+      "part_of_speech": "noun",
+      "english": "border",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        121
+      ],
+      "tts_text": "die Grenze",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir fahren über die Grenze.",
+          "en": "We're driving across the border."
+        },
+        {
+          "de": "Die Grenze ist offen.",
+          "en": "The border is open."
+        },
+        {
+          "de": "Das Dorf liegt an der Grenze.",
+          "en": "The village is on the border."
+        }
+      ],
+      "emoji": "🚧",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Grenzen",
+      "source_text": "e Grenze,-n"
+    },
+    {
+      "word": "Hafen",
+      "display": "der Hafen",
+      "part_of_speech": "noun",
+      "english": "harbour; port",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Hafen",
+      "image_search": "harbour",
+      "examples": [
+        {
+          "de": "Das Schiff ist im Hafen.",
+          "en": "The ship is in the harbour."
+        },
+        {
+          "de": "Hamburg hat einen großen Hafen.",
+          "en": "Hamburg has a big port."
+        },
+        {
+          "de": "Wir gehen zum Hafen.",
+          "en": "We're going to the harbour."
+        }
+      ],
+      "emoji": "🚢",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Häfen",
+      "source_text": "r Hafen,¨"
+    },
+    {
+      "word": "Jahrhundert",
+      "display": "das Jahrhundert",
+      "part_of_speech": "noun",
+      "english": "century",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "das Jahrhundert",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Kirche ist aus dem 12. Jahrhundert.",
+          "en": "The church dates from the 12th century."
+        },
+        {
+          "de": "Wir leben im 21. Jahrhundert.",
+          "en": "We live in the 21st century."
+        },
+        {
+          "de": "Das Haus ist zwei Jahrhunderte alt.",
+          "en": "The house is two centuries old."
+        }
+      ],
+      "emoji": "🏺",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Jahrhunderte",
+      "source_text": "s Jahrhundert,-e"
+    },
+    {
+      "word": "Kilometer",
+      "display": "der Kilometer",
+      "part_of_speech": "noun",
+      "english": "kilometre",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        124
+      ],
+      "tts_text": "der Kilometer",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Bahnhof ist zwei Kilometer weit weg.",
+          "en": "The station is two kilometres away."
+        },
+        {
+          "de": "Wir wandern zehn Kilometer.",
+          "en": "We hike ten kilometres."
+        },
+        {
+          "de": "Wie viele Kilometer sind es bis Berlin?",
+          "en": "How many kilometres is it to Berlin?"
+        }
+      ],
+      "emoji": "🛣️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kilometer",
+      "source_text": "r Kilometer,-"
+    },
+    {
+      "word": "Kneipe",
+      "display": "die Kneipe",
+      "part_of_speech": "noun",
+      "english": "pub; bar",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        123
+      ],
+      "tts_text": "die Kneipe",
+      "image_search": "pub",
+      "examples": [
+        {
+          "de": "Wir gehen in die Kneipe.",
+          "en": "We're going to the pub."
+        },
+        {
+          "de": "Die Kneipe ist an der Ecke.",
+          "en": "The pub is on the corner."
+        },
+        {
+          "de": "In der Kneipe ist es laut.",
+          "en": "It's loud in the pub."
+        }
+      ],
+      "emoji": "🍻",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kneipen",
+      "source_text": "e Kneipe,-n"
+    },
+    {
+      "word": "Küste",
+      "display": "die Küste",
+      "part_of_speech": "noun",
+      "english": "coast",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120,
+        121
+      ],
+      "tts_text": "die Küste",
+      "image_search": "coast",
+      "examples": [
+        {
+          "de": "Wir machen Urlaub an der Küste.",
+          "en": "We're on holiday on the coast."
+        },
+        {
+          "de": "Die Küste ist sehr schön.",
+          "en": "The coast is very beautiful."
+        },
+        {
+          "de": "Hamburg liegt nicht an der Küste.",
+          "en": "Hamburg isn't on the coast."
+        }
+      ],
+      "emoji": "🦀",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Küsten",
+      "source_text": "e Küste,-n"
+    },
+    {
+      "word": "Lebensmittel",
+      "display": "die Lebensmittel",
+      "part_of_speech": "noun",
+      "english": "food; groceries",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        41,
+        118
+      ],
+      "tts_text": "die Lebensmittel",
+      "image_search": "groceries",
+      "examples": [
+        {
+          "de": "Ich kaufe Lebensmittel im Supermarkt.",
+          "en": "I buy groceries at the supermarket."
+        },
+        {
+          "de": "Lebensmittel sind teuer.",
+          "en": "Food is expensive."
+        },
+        {
+          "de": "Die Lebensmittel sind frisch.",
+          "en": "The food is fresh."
+        }
+      ],
+      "emoji": "🥫",
+      "article": "die",
+      "gender": "plural",
+      "source_text": "Lebensmittel (Plural)"
+    },
+    {
+      "word": "Mal",
+      "display": "das Mal",
+      "part_of_speech": "noun",
+      "english": "time (occasion)",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        53,
+        122
+      ],
+      "tts_text": "das Mal",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das erste Mal war schwer.",
+          "en": "The first time was hard."
+        },
+        {
+          "de": "Ich war schon drei Mal hier.",
+          "en": "I've been here three times already."
+        },
+        {
+          "de": "Bis zum nächsten Mal!",
+          "en": "Until next time!"
+        }
+      ],
+      "emoji": "✖️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Male",
+      "source_text": "s Mal,-e"
+    },
+    {
+      "word": "Meter",
+      "display": "der Meter",
+      "part_of_speech": "noun",
+      "english": "metre",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        62,
+        122
+      ],
+      "tts_text": "der Meter",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Brücke ist 100 Meter lang.",
+          "en": "The bridge is 100 metres long."
+        },
+        {
+          "de": "Der Berg ist 2000 Meter hoch.",
+          "en": "The mountain is 2,000 metres high."
+        },
+        {
+          "de": "Das Zimmer ist vier Meter breit.",
+          "en": "The room is four metres wide."
+        }
+      ],
+      "emoji": "📏",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Meter",
+      "source_text": "r Meter,-"
+    },
+    {
+      "word": "Ministerin",
+      "display": "die Ministerin",
+      "part_of_speech": "noun",
+      "english": "female minister",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "die Ministerin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sie ist Ministerin.",
+          "en": "She's a minister."
+        },
+        {
+          "de": "Die Ministerin besucht die Stadt.",
+          "en": "The minister visits the town."
+        },
+        {
+          "de": "Die Ministerin spricht im Fernsehen.",
+          "en": "The minister is speaking on TV."
+        }
+      ],
+      "emoji": "👩‍⚖️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ministerinnen",
+      "source_text": "e Ministerin,-nen / r Minister,-"
+    },
+    {
+      "word": "Minister",
+      "display": "der Minister",
+      "part_of_speech": "noun",
+      "english": "male minister",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "der Minister",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist Minister.",
+          "en": "He's a minister."
+        },
+        {
+          "de": "Der Minister besucht die Schule.",
+          "en": "The minister visits the school."
+        },
+        {
+          "de": "Der Minister spricht mit den Journalisten.",
+          "en": "The minister talks to the journalists."
+        }
+      ],
+      "emoji": "👨‍⚖️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Minister",
+      "source_text": "e Ministerin,-nen / r Minister,-"
+    },
+    {
+      "word": "Nation",
+      "display": "die Nation",
+      "part_of_speech": "noun",
+      "english": "nation",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        124
+      ],
+      "tts_text": "die Nation",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Vereinten Nationen sind in New York.",
+          "en": "The United Nations are in New York."
+        },
+        {
+          "de": "Deutschland ist eine Nation in Europa.",
+          "en": "Germany is a nation in Europe."
+        },
+        {
+          "de": "Viele Nationen sind hier.",
+          "en": "Many nations are here."
+        }
+      ],
+      "emoji": "🇺🇳",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Nationen",
+      "source_text": "e Nation,-en"
+    },
+    {
+      "word": "Pension",
+      "display": "die Pension",
+      "part_of_speech": "noun",
+      "english": "guest house; B&B",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        126
+      ],
+      "tts_text": "die Pension",
+      "image_search": "guest house",
+      "examples": [
+        {
+          "de": "Wir übernachten in einer Pension.",
+          "en": "We're staying at a guest house."
+        },
+        {
+          "de": "Die Pension ist billig.",
+          "en": "The guest house is cheap."
+        },
+        {
+          "de": "Die Pension liegt am See.",
+          "en": "The guest house is by the lake."
+        }
+      ],
+      "emoji": "🏡",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pensionen",
+      "source_text": "e Pension,-en",
+      "review_note": "'Pension' can also mean 'pension' (money after retiring). Page 126 is about holidays, so 'guest house' was chosen."
+    },
+    {
+      "word": "Politiker",
+      "display": "der Politiker",
+      "part_of_speech": "noun",
+      "english": "politician",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "der Politiker",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Politiker spricht im Fernsehen.",
+          "en": "The politician is speaking on TV."
+        },
+        {
+          "de": "Er ist ein berühmter Politiker.",
+          "en": "He's a famous politician."
+        },
+        {
+          "de": "Die Politiker diskutieren.",
+          "en": "The politicians are discussing."
+        }
+      ],
+      "emoji": "🤵",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Politiker",
+      "source_text": "r Politiker,-"
+    },
+    {
+      "word": "Ruine",
+      "display": "die Ruine",
+      "part_of_speech": "noun",
+      "english": "ruin",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "die Ruine",
+      "image_search": "castle ruin",
+      "examples": [
+        {
+          "de": "Die Ruine ist sehr alt.",
+          "en": "The ruin is very old."
+        },
+        {
+          "de": "Wir besichtigen die Ruine.",
+          "en": "We're visiting the ruin."
+        },
+        {
+          "de": "Auf dem Berg steht eine Ruine.",
+          "en": "There's a ruin on the mountain."
+        }
+      ],
+      "emoji": "🏚️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ruinen",
+      "source_text": "e Ruine,-n"
+    },
+    {
+      "word": "Schauspielerin",
+      "display": "die Schauspielerin",
+      "part_of_speech": "noun",
+      "english": "actress",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "die Schauspielerin",
+      "image_search": "actress",
+      "examples": [
+        {
+          "de": "Sie ist Schauspielerin.",
+          "en": "She's an actress."
+        },
+        {
+          "de": "Die Schauspielerin ist berühmt.",
+          "en": "The actress is famous."
+        },
+        {
+          "de": "Die Schauspielerin spielt im Theater.",
+          "en": "The actress acts in the theatre."
+        }
+      ],
+      "emoji": "👸",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schauspielerinnen",
+      "source_text": "e Schauspielerin,-nen / r Schauspieler,-"
+    },
+    {
+      "word": "Schauspieler",
+      "display": "der Schauspieler",
+      "part_of_speech": "noun",
+      "english": "actor",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "der Schauspieler",
+      "image_search": "actor",
+      "examples": [
+        {
+          "de": "Er ist Schauspieler.",
+          "en": "He's an actor."
+        },
+        {
+          "de": "Der Schauspieler spielt im Film.",
+          "en": "The actor is in the film."
+        },
+        {
+          "de": "Viele Schauspieler wohnen in Berlin.",
+          "en": "Lots of actors live in Berlin."
+        }
+      ],
+      "emoji": "🎬",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schauspieler",
+      "source_text": "e Schauspielerin,-nen / r Schauspieler,-"
+    },
+    {
+      "word": "Schriftstellerin",
+      "display": "die Schriftstellerin",
+      "part_of_speech": "noun",
+      "english": "female writer; author",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "die Schriftstellerin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sie ist Schriftstellerin.",
+          "en": "She's a writer."
+        },
+        {
+          "de": "Die Schriftstellerin schreibt ein neues Buch.",
+          "en": "The writer is writing a new book."
+        },
+        {
+          "de": "Ich lese ein Buch von einer Schriftstellerin aus Wien.",
+          "en": "I'm reading a book by a writer from Vienna."
+        }
+      ],
+      "emoji": "🖋️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schriftstellerinnen",
+      "source_text": "e Schriftstellerin,-nen / r Schriftsteller,-"
+    },
+    {
+      "word": "Schriftsteller",
+      "display": "der Schriftsteller",
+      "part_of_speech": "noun",
+      "english": "male writer; author",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        118
+      ],
+      "tts_text": "der Schriftsteller",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Goethe war ein berühmter Schriftsteller.",
+          "en": "Goethe was a famous writer."
+        },
+        {
+          "de": "Er ist Schriftsteller.",
+          "en": "He's a writer."
+        },
+        {
+          "de": "Der Schriftsteller liest aus seinem Buch.",
+          "en": "The author reads from his book."
+        }
+      ],
+      "emoji": "✒️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schriftsteller",
+      "source_text": "e Schriftstellerin,-nen / r Schriftsteller,-"
+    },
+    {
+      "word": "Sehenswürdigkeit",
+      "display": "die Sehenswürdigkeit",
+      "part_of_speech": "noun",
+      "english": "sight; tourist attraction",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        126
+      ],
+      "tts_text": "die Sehenswürdigkeit",
+      "image_search": "tourist attraction",
+      "examples": [
+        {
+          "de": "Das Tor ist eine Sehenswürdigkeit.",
+          "en": "The gate is a famous sight."
+        },
+        {
+          "de": "Berlin hat viele Sehenswürdigkeiten.",
+          "en": "Berlin has lots of sights."
+        },
+        {
+          "de": "Wir besichtigen die Sehenswürdigkeiten.",
+          "en": "We're seeing the sights."
+        }
+      ],
+      "emoji": "🏰",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sehenswürdigkeiten",
+      "source_text": "e Sehenswürdigkeit,-en"
+    },
+    {
+      "word": "Sitz",
+      "display": "der Sitz",
+      "part_of_speech": "noun",
+      "english": "seat; headquarters",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Sitz",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Firma hat ihren Sitz in Berlin.",
+          "en": "The company has its headquarters in Berlin."
+        },
+        {
+          "de": "Der Sitz ist bequem.",
+          "en": "The seat is comfortable."
+        },
+        {
+          "de": "Bonn war der Sitz der Regierung.",
+          "en": "Bonn was the seat of government."
+        }
+      ],
+      "emoji": "💺",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Sitze",
+      "source_text": "r Sitz,-e"
+    },
+    {
+      "word": "Sprache",
+      "display": "die Sprache",
+      "part_of_speech": "noun",
+      "english": "language",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120,
+        121
+      ],
+      "tts_text": "die Sprache",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Deutsch ist eine schöne Sprache.",
+          "en": "German is a beautiful language."
+        },
+        {
+          "de": "Welche Sprachen sprichst du?",
+          "en": "Which languages do you speak?"
+        },
+        {
+          "de": "In der Schweiz gibt es vier Sprachen.",
+          "en": "There are four languages in Switzerland."
+        }
+      ],
+      "emoji": "🗣️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sprachen",
+      "source_text": "e Sprache,-n"
+    },
+    {
+      "word": "Staat",
+      "display": "der Staat",
+      "part_of_speech": "noun",
+      "english": "state; country",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120,
+        124,
+        125
+      ],
+      "tts_text": "der Staat",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Deutschland ist ein Staat in Europa.",
+          "en": "Germany is a state in Europe."
+        },
+        {
+          "de": "Der Staat bezahlt die Schulen.",
+          "en": "The state pays for the schools."
+        },
+        {
+          "de": "Die USA haben 50 Staaten.",
+          "en": "The USA has 50 states."
+        }
+      ],
+      "emoji": "🏳️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Staaten",
+      "source_text": "r Staat,-en"
+    },
+    {
+      "word": "Studium",
+      "display": "das Studium",
+      "part_of_speech": "noun",
+      "english": "studies; degree course",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "das Studium",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Studium dauert vier Jahre.",
+          "en": "My degree takes four years."
+        },
+        {
+          "de": "Nach dem Studium arbeite ich.",
+          "en": "After my studies I'll work."
+        },
+        {
+          "de": "Wie ist dein Studium?",
+          "en": "How are your studies going?"
+        }
+      ],
+      "emoji": "🎓",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Studium"
+    },
+    {
+      "word": "Tod",
+      "display": "der Tod",
+      "part_of_speech": "noun",
+      "english": "death",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Tod",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Nach seinem Tod war sie allein.",
+          "en": "After his death she was alone."
+        },
+        {
+          "de": "Bis zu seinem Tod lebte er in Berlin.",
+          "en": "He lived in Berlin until his death."
+        },
+        {
+          "de": "Der Tod des Königs war plötzlich.",
+          "en": "The king's death was sudden."
+        }
+      ],
+      "emoji": "🪦",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Tod"
+    },
+    {
+      "word": "Touristin",
+      "display": "die Touristin",
+      "part_of_speech": "noun",
+      "english": "female tourist",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "die Touristin",
+      "image_search": "tourist",
+      "examples": [
+        {
+          "de": "Die Touristin fotografiert das Tor.",
+          "en": "The tourist photographs the gate."
+        },
+        {
+          "de": "Sie ist Touristin aus Japan.",
+          "en": "She's a tourist from Japan."
+        },
+        {
+          "de": "Die Touristin fragt nach dem Weg.",
+          "en": "The tourist asks the way."
+        }
+      ],
+      "emoji": "📷",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Touristinnen",
+      "source_text": "e Touristin,-nen / r Tourist,-en"
+    },
+    {
+      "word": "Tourist",
+      "display": "der Tourist",
+      "part_of_speech": "noun",
+      "english": "male tourist",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "der Tourist",
+      "image_search": "tourists",
+      "examples": [
+        {
+          "de": "Viele Touristen besuchen Berlin.",
+          "en": "Lots of tourists visit Berlin."
+        },
+        {
+          "de": "Der Tourist hat einen Stadtplan.",
+          "en": "The tourist has a city map."
+        },
+        {
+          "de": "Im Sommer kommen viele Touristen.",
+          "en": "Lots of tourists come in summer."
+        }
+      ],
+      "emoji": "📸",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Touristen",
+      "source_text": "e Touristin,-nen / r Tourist,-en"
+    },
+    {
+      "word": "Werk",
+      "display": "das Werk",
+      "part_of_speech": "noun",
+      "english": "work (of art, music, writing)",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "das Werk",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist ein Werk von Mozart.",
+          "en": "That's a work by Mozart."
+        },
+        {
+          "de": "Er kennt alle Werke von Goethe.",
+          "en": "He knows all of Goethe's works."
+        },
+        {
+          "de": "Das Werk ist berühmt.",
+          "en": "The work is famous."
+        }
+      ],
+      "emoji": "🖼️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Werke",
+      "source_text": "s Werk,-e"
+    },
+    {
+      "word": "blau",
+      "display": "blau",
+      "part_of_speech": "adjective",
+      "english": "blue",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        124
+      ],
+      "tts_text": "blau",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Himmel ist blau.",
+          "en": "The sky is blue."
+        },
+        {
+          "de": "Sie hat blaue Augen.",
+          "en": "She has blue eyes."
+        },
+        {
+          "de": "Mein Auto ist blau.",
+          "en": "My car is blue."
+        }
+      ],
+      "emoji": "💙"
+    },
+    {
+      "word": "endgültig",
+      "display": "endgültig",
+      "part_of_speech": "adjective",
+      "english": "final; for good",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        119
+      ],
+      "tts_text": "endgültig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist meine endgültige Antwort.",
+          "en": "That's my final answer."
+        },
+        {
+          "de": "Die Entscheidung ist endgültig.",
+          "en": "The decision is final."
+        },
+        {
+          "de": "Er zieht endgültig nach Berlin.",
+          "en": "He's moving to Berlin for good."
+        }
+      ],
+      "emoji": "🔏"
+    },
+    {
+      "word": "fertig",
+      "display": "fertig",
+      "part_of_speech": "adjective",
+      "english": "finished; ready",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "fertig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Essen ist fertig.",
+          "en": "The food is ready."
+        },
+        {
+          "de": "Bist du fertig?",
+          "en": "Are you finished?"
+        },
+        {
+          "de": "Die Brücke ist fertig.",
+          "en": "The bridge is finished."
+        }
+      ],
+      "emoji": "✅"
+    },
+    {
+      "word": "international",
+      "display": "international",
+      "part_of_speech": "adjective",
+      "english": "international",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        13,
+        124
+      ],
+      "tts_text": "international",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Firma ist international.",
+          "en": "The company is international."
+        },
+        {
+          "de": "Berlin ist eine internationale Stadt.",
+          "en": "Berlin is an international city."
+        },
+        {
+          "de": "Das ist ein internationaler Flughafen.",
+          "en": "That's an international airport."
+        }
+      ],
+      "emoji": "🌐"
+    },
+    {
+      "word": "offiziell",
+      "display": "offiziell",
+      "part_of_speech": "adjective",
+      "english": "official",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120,
+        121
+      ],
+      "tts_text": "offiziell",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die offizielle Sprache ist Deutsch.",
+          "en": "The official language is German."
+        },
+        {
+          "de": "Das ist offiziell.",
+          "en": "That's official."
+        },
+        {
+          "de": "Es gibt vier offizielle Sprachen.",
+          "en": "There are four official languages."
+        }
+      ],
+      "emoji": "🎖️"
+    },
+    {
+      "word": "tief",
+      "display": "tief",
+      "part_of_speech": "adjective",
+      "english": "deep",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        125
+      ],
+      "tts_text": "tief",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der See ist sehr tief.",
+          "en": "The lake is very deep."
+        },
+        {
+          "de": "Der Fluss ist nicht tief.",
+          "en": "The river isn't deep."
+        },
+        {
+          "de": "Wie tief ist das Wasser?",
+          "en": "How deep is the water?"
+        }
+      ],
+      "emoji": "🤿"
+    },
+    {
+      "word": "damals",
+      "display": "damals",
+      "part_of_speech": "adverb",
+      "english": "back then; at that time",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        124
+      ],
+      "tts_text": "damals",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Damals wohnte ich in Köln.",
+          "en": "Back then I lived in Cologne."
+        },
+        {
+          "de": "Damals gab es kein Internet.",
+          "en": "At that time there was no internet."
+        },
+        {
+          "de": "Damals war alles anders.",
+          "en": "Back then everything was different."
+        }
+      ],
+      "emoji": "📼"
+    },
+    {
+      "word": "daher",
+      "display": "daher",
+      "part_of_speech": "adverb",
+      "english": "that's why; from there",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        120
+      ],
+      "tts_text": "daher",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin krank, daher komme ich nicht.",
+          "en": "I'm ill, that's why I'm not coming."
+        },
+        {
+          "de": "Daher kommt das Problem.",
+          "en": "That's where the problem comes from."
+        },
+        {
+          "de": "Er kommt aus Bayern, daher spricht er Dialekt.",
+          "en": "He's from Bavaria, so he speaks dialect."
+        }
+      ],
+      "emoji": "🪃"
+    },
+    {
+      "word": "darin",
+      "display": "darin",
+      "part_of_speech": "adverb",
+      "english": "in it; in there",
+      "cefr": "A1",
+      "lesson": 10,
+      "references": [
+        122
+      ],
+      "tts_text": "darin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist meine Tasche, darin ist mein Geld.",
+          "en": "That's my bag, my money is in it."
+        },
+        {
+          "de": "Das Haus ist alt, aber darin ist es schön.",
+          "en": "The house is old, but it's nice inside."
+        },
+        {
+          "de": "Was steht darin?",
+          "en": "What does it say in it?"
+        }
+      ],
+      "emoji": "📥"
+    }
+  ],
+  "expressions": [],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Definiter Artikel und Nomen im Genitiv",
+      "english_topic": "Definite article and nouns in the genitive",
+      "section_reference": "§4, §5",
+      "forms": {
+        "singular": {
+          "masculine": "des Stuhls",
+          "feminine": "der Lampe",
+          "neuter": "des Regals"
+        },
+        "plural": "der Stühle/Lampen/Regale"
+      }
+    },
+    {
+      "topic": "Indefiniter Artikel, Possessivartikel, Negation im Genitiv",
+      "english_topic": "Indefinite article, possessive articles and negation in the genitive",
+      "section_reference": "§4, §6",
+      "forms": {
+        "masculine": {
+          "indefinite": "eines Stuhls",
+          "possessive": "meines/seines/deines/Ihres Stuhls",
+          "negation": "keines Stuhls"
+        },
+        "feminine": {
+          "indefinite": "einer Lampe",
+          "possessive": "meiner/seiner/deiner/Ihrer Lampe",
+          "negation": "keiner Lampe"
+        },
+        "neuter": {
+          "indefinite": "eines Regals",
+          "possessive": "meines/seines/deines/Ihres Regals",
+          "negation": "keines Regals"
+        },
+        "plural": {
+          "indefinite": "(von Stühlen/Lampen/Regalen)",
+          "possessive": "meiner/seiner/deiner/Ihrer Stühle/Lampen/Regale",
+          "negation": "keiner Stühle/Lampen/Regale"
+        }
+      }
+    },
+    {
+      "topic": "Ländernamen im Genitiv",
+      "english_topic": "Country names in the genitive",
+      "section_reference": "§4, §10",
+      "examples": [
+        "im größten Teil Deutschlands",
+        "im Norden/im Süden/im Osten/im Westen Österreichs",
+        "die Grenzen Frankreichs",
+        "die Sprache der Bundesrepublik",
+        "die Städte der Schweiz",
+        "die Flüsse und Seen der Türkei",
+        "die Hauptstadt der GUS",
+        "ein Wahrzeichen des Großherzogtums Luxemburg",
+        "… des Fürstentums Liechtenstein",
+        "… der USA (Plural!)",
+        "… der Niederlande (Plural!)"
+      ]
+    },
+    {
+      "topic": "Präpositionen mit Akkusativ",
+      "english_topic": "Prepositions with the accusative",
+      "section_reference": "§18",
+      "forms": {
+        "durch (Wie?)": {
+          "masculine": "durch den See",
+          "feminine": "durch die Stadt",
+          "neuter": "durch das Haus"
+        },
+        "um (Wo?)": {
+          "masculine": "(rund) um den See",
+          "feminine": "um die Stadt",
+          "neuter": "um das Haus"
+        }
+      }
+    }
+  ]
+}

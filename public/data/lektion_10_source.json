@@ -1,0 +1,507 @@
+{
+  "lesson": 10,
+  "title": "Lektion 10",
+  "source_pages": [
+    112,
+    113
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change",
+    "this lesson has no Ausdrücke section"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "aufpassen",
+        "references": [
+          123
+        ]
+      },
+      {
+        "text": "berichten",
+        "references": [
+          118,
+          121
+        ]
+      },
+      {
+        "text": "besichtigen",
+        "references": [
+          12
+        ]
+      },
+      {
+        "text": "bestehen (aus)",
+        "references": [
+          120
+        ]
+      },
+      {
+        "text": "erfinden",
+        "references": [
+          118
+        ]
+      },
+      {
+        "text": "fließen",
+        "references": [
+          121,
+          125
+        ]
+      },
+      {
+        "text": "gehören",
+        "references": [
+          119,
+          124
+        ]
+      },
+      {
+        "text": "wachsen",
+        "references": [
+          126
+        ]
+      },
+      {
+        "text": "wählen",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "wandern",
+        "references": [
+          126
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Anfang",
+        "printed": "r Anfang,¨-e",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Ausland",
+        "printed": "s Ausland",
+        "references": [
+          121
+        ]
+      },
+      {
+        "text": "Bach",
+        "printed": "r Bach,¨-e",
+        "references": [
+          125
+        ]
+      },
+      {
+        "text": "Bau",
+        "printed": "r Bau",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Beamtin/Beamte",
+        "printed": "e Beamtin,-nen / r Beamte,-n; ein Beamter",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "Berg",
+        "printed": "r Berg,-e",
+        "references": [
+          125
+        ]
+      },
+      {
+        "text": "Brücke",
+        "printed": "e Brücke,-n",
+        "references": [
+          126
+        ]
+      },
+      {
+        "text": "Datum",
+        "printed": "s Datum, Daten",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "Denkmal",
+        "printed": "s Denkmal,¨-er",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Dialekt",
+        "printed": "r Dialekt,-e",
+        "references": [
+          120
+        ]
+      },
+      {
+        "text": "Elektrogerät",
+        "printed": "s Elektrogerät,-e",
+        "references": [
+          118
+        ]
+      },
+      {
+        "text": "Firma",
+        "printed": "e Firma, Firmen",
+        "references": [
+          15,
+          90,
+          118
+        ]
+      },
+      {
+        "text": "Fluss",
+        "printed": "r Fluss,¨-e",
+        "references": [
+          125
+        ]
+      },
+      {
+        "text": "Gasthaus",
+        "printed": "s Gasthaus,¨-er",
+        "references": [
+          123
+        ]
+      },
+      {
+        "text": "Gebiet",
+        "printed": "s Gebiet,-e",
+        "references": [
+          120
+        ]
+      },
+      {
+        "text": "Grenze",
+        "printed": "e Grenze,-n",
+        "references": [
+          121
+        ]
+      },
+      {
+        "text": "Hafen",
+        "printed": "r Hafen,¨",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Jahrhundert",
+        "printed": "s Jahrhundert,-e",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Kilometer",
+        "printed": "r Kilometer,-",
+        "references": [
+          124
+        ]
+      },
+      {
+        "text": "Kneipe",
+        "printed": "e Kneipe,-n",
+        "references": [
+          123
+        ]
+      },
+      {
+        "text": "Küste",
+        "printed": "e Küste,-n",
+        "references": [
+          120,
+          121
+        ]
+      },
+      {
+        "text": "Lebensmittel",
+        "printed": "Lebensmittel (Plural)",
+        "references": [
+          41,
+          118
+        ]
+      },
+      {
+        "text": "Mal",
+        "printed": "s Mal,-e",
+        "references": [
+          53,
+          122
+        ]
+      },
+      {
+        "text": "Meter",
+        "printed": "r Meter,-",
+        "references": [
+          62,
+          122
+        ]
+      },
+      {
+        "text": "Ministerin/Minister",
+        "printed": "e Ministerin,-nen / r Minister,-",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "Nation",
+        "printed": "e Nation,-en",
+        "references": [
+          124
+        ]
+      },
+      {
+        "text": "Pension",
+        "printed": "e Pension,-en",
+        "references": [
+          126
+        ]
+      },
+      {
+        "text": "Politiker",
+        "printed": "r Politiker,-",
+        "references": [
+          118
+        ]
+      },
+      {
+        "text": "Ruine",
+        "printed": "e Ruine,-n",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Schauspielerin/Schauspieler",
+        "printed": "e Schauspielerin,-nen / r Schauspieler,-",
+        "references": [
+          118
+        ]
+      },
+      {
+        "text": "Schriftstellerin/Schriftsteller",
+        "printed": "e Schriftstellerin,-nen / r Schriftsteller,-",
+        "references": [
+          118
+        ]
+      },
+      {
+        "text": "Sehenswürdigkeit",
+        "printed": "e Sehenswürdigkeit,-en",
+        "references": [
+          126
+        ]
+      },
+      {
+        "text": "Sitz",
+        "printed": "r Sitz,-e",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Sprache",
+        "printed": "e Sprache,-n",
+        "references": [
+          120,
+          121
+        ]
+      },
+      {
+        "text": "Staat",
+        "printed": "r Staat,-en",
+        "references": [
+          120,
+          124,
+          125
+        ]
+      },
+      {
+        "text": "Studium",
+        "printed": "s Studium",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "Tod",
+        "printed": "r Tod",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Touristin/Tourist",
+        "printed": "e Touristin,-nen / r Tourist,-en",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "Werk",
+        "printed": "s Werk,-e",
+        "references": [
+          119
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "blau",
+        "references": [
+          124
+        ]
+      },
+      {
+        "text": "endgültig",
+        "references": [
+          119
+        ]
+      },
+      {
+        "text": "fertig",
+        "references": [
+          122
+        ]
+      },
+      {
+        "text": "international",
+        "references": [
+          13,
+          124
+        ]
+      },
+      {
+        "text": "offiziell",
+        "references": [
+          120,
+          121
+        ]
+      },
+      {
+        "text": "tief",
+        "references": [
+          125
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "damals",
+        "references": [
+          124
+        ]
+      },
+      {
+        "text": "daher",
+        "references": [
+          120
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "darin",
+        "references": [
+          122
+        ]
+      }
+    ]
+  },
+  "expressions": [],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Definiter Artikel und Nomen im Genitiv",
+      "english_topic": "Definite article and nouns in the genitive",
+      "section_reference": "§4, §5",
+      "forms": {
+        "singular": {
+          "masculine": "des Stuhls",
+          "feminine": "der Lampe",
+          "neuter": "des Regals"
+        },
+        "plural": "der Stühle/Lampen/Regale"
+      }
+    },
+    {
+      "topic": "Indefiniter Artikel, Possessivartikel, Negation im Genitiv",
+      "english_topic": "Indefinite article, possessive articles and negation in the genitive",
+      "section_reference": "§4, §6",
+      "forms": {
+        "masculine": {
+          "indefinite": "eines Stuhls",
+          "possessive": "meines/seines/deines/Ihres Stuhls",
+          "negation": "keines Stuhls"
+        },
+        "feminine": {
+          "indefinite": "einer Lampe",
+          "possessive": "meiner/seiner/deiner/Ihrer Lampe",
+          "negation": "keiner Lampe"
+        },
+        "neuter": {
+          "indefinite": "eines Regals",
+          "possessive": "meines/seines/deines/Ihres Regals",
+          "negation": "keines Regals"
+        },
+        "plural": {
+          "indefinite": "(von Stühlen/Lampen/Regalen)",
+          "possessive": "meiner/seiner/deiner/Ihrer Stühle/Lampen/Regale",
+          "negation": "keiner Stühle/Lampen/Regale"
+        }
+      }
+    },
+    {
+      "topic": "Ländernamen im Genitiv",
+      "english_topic": "Country names in the genitive",
+      "section_reference": "§4, §10",
+      "examples": [
+        "im größten Teil Deutschlands",
+        "im Norden/im Süden/im Osten/im Westen Österreichs",
+        "die Grenzen Frankreichs",
+        "die Sprache der Bundesrepublik",
+        "die Städte der Schweiz",
+        "die Flüsse und Seen der Türkei",
+        "die Hauptstadt der GUS",
+        "ein Wahrzeichen des Großherzogtums Luxemburg",
+        "… des Fürstentums Liechtenstein",
+        "… der USA (Plural!)",
+        "… der Niederlande (Plural!)"
+      ]
+    },
+    {
+      "topic": "Präpositionen mit Akkusativ",
+      "english_topic": "Prepositions with the accusative",
+      "section_reference": "§18",
+      "forms": {
+        "durch (Wie?)": {
+          "masculine": "durch den See",
+          "feminine": "durch die Stadt",
+          "neuter": "durch das Haus"
+        },
+        "um (Wo?)": {
+          "masculine": "(rund) um den See",
+          "feminine": "um die Stadt",
+          "neuter": "um das Haus"
+        }
+      }
+    }
+  ]
+}

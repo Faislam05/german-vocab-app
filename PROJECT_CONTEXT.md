@@ -80,6 +80,9 @@ Current lessons:
 | Lektion 7 | `lektion_07_enriched_with_emojis.json` | 97 | 77–78 |
 | Lektion 8 | `lektion_08_enriched_with_emojis.json` | 90 | 87–88 |
 | Lektion 9 | `lektion_09_enriched_with_emojis.json` | 83 | 101–102 |
+| Lektion 10 | `lektion_10_enriched_with_emojis.json` | 63 | 112–113 |
+
+All 10 chapters of the book are in: 1,019 words.
 
 **Same spelling, different word:** `word` is only an internal id (progress is saved under it; the card shows `display`). If a new lesson has a word with the same spelling but a different meaning, give it its own id, e.g. `"word": "Bank (bench)"` with `"display": "die Bank"` (Lektion 7), so it doesn't share progress with *die Bank* (bank) from Lektion 4. A word that really is the same (same meaning) is left out of the new lesson instead.
 
@@ -574,7 +577,7 @@ The cards (Study and Daily review) follow a "dark word card" mockup made by the 
 - **Dark word card** (graphite), **always the same height** (210px on phones, all 321 words, both directions, before and after revealing). Every line has a fixed place, and hidden parts keep their space:
   - a thin bar in the accent colour on the left
   - line 1: the article in a filled pill + round speaker (empty when there is no article, or while the German is hidden)
-  - line 2: the word without its article, in Fraunces, **the same size for every word** (21px on phones, 30px on computers): the size at which the longest word (*Krankenschwester*, Lektion 4) still fits on one line on a small phone. It was 24px until Lektion 4. The word type and plural rows are 13px on phones so long plurals (*Krankenschwestern*) fit. **Plan:** while adding the remaining lessons, collect the words that don't fit (so far: *Krankenversicherungskarte*, Lektion 6, 25 letters, sticks out on every screen; its plural is cut off on phones); once all lessons are in, decide whether to shrink all words again or let only the rare long words shrink by themselves.
+  - line 2: the word without its article, in Fraunces, **the same size for every word** (21px on phones, 30px on computers): the size at which the longest word (*Krankenschwester*, Lektion 4) still fits on one line on a small phone. It was 24px until Lektion 4. The word type and plural rows are 13px on phones so long plurals (*Krankenschwestern*) fit. **All lessons are in (fit-tested 2026-12-01, 1,019 words):** only one word doesn't fit, *Krankenversicherungskarte* (Lektion 6, 25 letters). It sticks out by 89px on a small phone, 74px on a normal phone and 120px on a computer, and its plural is cut off on phones. Still to decide: shrink all words again, or let only this rare long word shrink by itself.
   - line 3: the meaning in italics, room for two lines. Only the **first meaning** is shown (`shortMeaning()`: "to hear; to listen" → "to hear"); a note in brackets or after a dash is smaller and grey ("your (informal singular)"). All meanings stay in the JSON.
   - rows: WORD TYPE and PLURAL (shown once revealed)
   - right: the level badge (`cefr`) and the emoji, big, in a picture area that fills the rest of the right side. (Later idea: own pictures from a ChatGPT sheet, since emojis fill their box differently.)
