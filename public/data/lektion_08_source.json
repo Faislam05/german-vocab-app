@@ -1,0 +1,845 @@
+{
+  "lesson": 8,
+  "title": "Lektion 8",
+  "source_pages": [
+    87,
+    88
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "besorgen",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "einzahlen",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "erledigen",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "existieren",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "fehlen",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "fliegen",
+        "references": [
+          100
+        ]
+      },
+      {
+        "text": "kaufen",
+        "references": [
+          15,
+          96
+        ]
+      },
+      {
+        "text": "legen",
+        "references": [
+          100
+        ]
+      },
+      {
+        "text": "reinigen",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "reparieren",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "schicken",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "stehen",
+        "references": [
+          99
+        ]
+      },
+      {
+        "text": "stellen",
+        "references": [
+          100
+        ]
+      },
+      {
+        "text": "übernachten",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "verwenden",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "wechseln",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "ziehen",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "zurückgeben",
+        "references": [
+          96
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Abfahrt",
+        "printed": "e Abfahrt",
+        "references": [
+          98
+        ]
+      },
+      {
+        "text": "Auskunft",
+        "printed": "s Auskunft,¨-e",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Bäckerei",
+        "printed": "e Bäckerei,-en",
+        "references": [
+          93
+        ]
+      },
+      {
+        "text": "Bahn",
+        "printed": "e Bahn,-en",
+        "references": [
+          96,
+          101
+        ]
+      },
+      {
+        "text": "Briefmarke",
+        "printed": "e Briefmarke,-n",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "Buchhandlung",
+        "printed": "e Buchhandlung,-en",
+        "references": [
+          93,
+          94
+        ]
+      },
+      {
+        "text": "Bürger",
+        "printed": "r Bürger,-",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Bus",
+        "printed": "r Bus,-se",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Ding",
+        "printed": "s Ding,-e",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "Ecke",
+        "printed": "e Ecke,-n",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "Erwachsene",
+        "printed": "e/r Erwachsene,-n (ein Erwachsener)",
+        "references": [
+          98
+        ]
+      },
+      {
+        "text": "(s) Europa",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Fahrkarte",
+        "printed": "e Fahrkarte,-n",
+        "references": [
+          95,
+          96,
+          101
+        ]
+      },
+      {
+        "text": "Fahrplan",
+        "printed": "r Fahrplan,¨-e",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Fahrt",
+        "printed": "e Fahrt,-en",
+        "references": [
+          99
+        ]
+      },
+      {
+        "text": "Fantasie",
+        "printed": "e Fantasie",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "Flughafen",
+        "printed": "r Flughafen,¨",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Flugzeug",
+        "printed": "s Flugzeug,-e",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Freiheit",
+        "printed": "e Freiheit,-en",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "Gebäude",
+        "printed": "s Gebäude,-",
+        "references": [
+          98,
+          102
+        ]
+      },
+      {
+        "text": "Interesse",
+        "printed": "s Interesse,-n",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "Journalist",
+        "printed": "r Journalist,-en",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Jugendliche",
+        "printed": "e/r Jugendliche,-n (ein Jugendlicher)",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Kirche",
+        "printed": "e Kirche,-n",
+        "references": [
+          94
+        ]
+      },
+      {
+        "text": "Kleidung",
+        "printed": "e Kleidung",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "Krieg",
+        "printed": "r Krieg,-e",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Künstler",
+        "printed": "r Künstler,-",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Mantel",
+        "printed": "r Mantel,¨",
+        "references": [
+          96,
+          100
+        ]
+      },
+      {
+        "text": "Mauer",
+        "printed": "e Mauer,-n",
+        "references": [
+          98,
+          102
+        ]
+      },
+      {
+        "text": "Metzgerei",
+        "printed": "e Metzgerei,-en",
+        "references": [
+          93
+        ]
+      },
+      {
+        "text": "Mitte",
+        "printed": "e Mitte",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Museum",
+        "printed": "s Museum, Museen",
+        "references": [
+          94,
+          102
+        ]
+      },
+      {
+        "text": "Norden",
+        "printed": "r Norden",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Oper",
+        "printed": "e Oper,-n",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Osten",
+        "printed": "r Osten",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Paket",
+        "printed": "s Paket,-e",
+        "references": [
+          96
+        ]
+      },
+      {
+        "text": "Park",
+        "printed": "r Park,-s",
+        "references": [
+          94
+        ]
+      },
+      {
+        "text": "Pass",
+        "printed": "r Pass,¨-e",
+        "references": [
+          95
+        ]
+      },
+      {
+        "text": "Platz",
+        "printed": "r Platz,¨-e",
+        "references": [
+          94,
+          98
+        ]
+      },
+      {
+        "text": "Post",
+        "printed": "e Post",
+        "references": [
+          93,
+          94
+        ]
+      },
+      {
+        "text": "Rathaus",
+        "printed": "s Rathaus,¨-er",
+        "references": [
+          94
+        ]
+      },
+      {
+        "text": "Reinigung",
+        "printed": "e Reinigung,-en",
+        "references": [
+          93,
+          94
+        ]
+      },
+      {
+        "text": "Rest",
+        "printed": "r Rest,-e",
+        "references": [
+          98
+        ]
+      },
+      {
+        "text": "Schalter",
+        "printed": "r Schalter,-",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "See",
+        "printed": "r See,-n",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "Soldat",
+        "printed": "r Soldat,-en",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "Stadtplan",
+        "printed": "r Stadtplan,¨-e",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "Süden",
+        "printed": "r Süden",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Tasche",
+        "printed": "e Tasche,-n",
+        "references": [
+          100
+        ]
+      },
+      {
+        "text": "Teil",
+        "printed": "r Teil,-e",
+        "references": [
+          98,
+          102
+        ]
+      },
+      {
+        "text": "Tor",
+        "printed": "s Tor,-e",
+        "references": [
+          98,
+          99,
+          102
+        ]
+      },
+      {
+        "text": "Universität",
+        "printed": "e Universität,-en",
+        "references": [
+          102,
+          103
+        ]
+      },
+      {
+        "text": "Wahl",
+        "printed": "e Wahl,-en",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Weg",
+        "printed": "r Weg,-e",
+        "references": [
+          97,
+          101
+        ]
+      },
+      {
+        "text": "Westen",
+        "printed": "r Westen",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "Zentrum",
+        "printed": "s Zentrum, Zentren",
+        "references": [
+          101,
+          102
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "arbeitslos",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "berühmt",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "bunt",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "deutsch",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "früher",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "grau",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "sozial",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "voll",
+        "references": [
+          103
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "anders",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "geradeaus",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "links",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "rechts",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "völlig",
+        "references": [
+          102
+        ]
+      },
+      {
+        "text": "weiter",
+        "references": [
+          97
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "bis zu",
+        "references": [
+          97
+        ]
+      },
+      {
+        "text": "so...wie...",
+        "references": [
+          103
+        ]
+      },
+      {
+        "text": "über...nach...",
+        "references": [
+          101
+        ]
+      },
+      {
+        "text": "von...nach...",
+        "references": [
+          101
+        ]
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "text": "zum Schluss",
+      "references": [
+        99
+      ]
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Präpositionen",
+      "english_topic": "Prepositions",
+      "section_reference": "§15–18",
+      "forms": {
+        "an": {
+          "Wo?": {
+            "masculine": "am Turm",
+            "feminine": "an der Tür",
+            "neuter": "am Fenster"
+          },
+          "Wohin?": {
+            "masculine": "an den Turm",
+            "feminine": "an die Tür",
+            "neuter": "ans Fenster"
+          }
+        },
+        "auf": {
+          "Wo?": {
+            "masculine": "auf dem Bahnhof",
+            "feminine": "auf der Straße",
+            "neuter": "auf dem Rathaus"
+          },
+          "Wohin?": {
+            "masculine": "auf den Bahnhof",
+            "feminine": "auf die Straße",
+            "neuter": "auf das Rathaus"
+          }
+        },
+        "aus": {
+          "Woher?": {
+            "masculine": "aus dem Garten",
+            "feminine": "aus der Schweiz",
+            "neuter": "aus dem Haus"
+          }
+        },
+        "bei": {
+          "Wo?": {
+            "masculine": "beim Arzt",
+            "feminine": "bei der Arbeit",
+            "neuter": "beim Essen"
+          }
+        },
+        "für": {
+          "Wofür?": {
+            "masculine": "für den Flur",
+            "feminine": "für die Küche",
+            "neuter": "für das Zimmer"
+          }
+        },
+        "gegen": {
+          "Wogegen?": {
+            "masculine": "gegen den Durchfall",
+            "feminine": "gegen die Erkältung",
+            "neuter": "gegen das Fieber"
+          }
+        },
+        "hinter": {
+          "Wo?": {
+            "masculine": "hinter dem Park",
+            "feminine": "hinter der Kirche",
+            "neuter": "hinter dem Tor"
+          },
+          "Wohin?": {
+            "masculine": "hinter den Park",
+            "feminine": "hinter die Kirche",
+            "neuter": "hinter das Tor"
+          }
+        },
+        "in": {
+          "Wo?": {
+            "masculine": "im Stadtpark",
+            "feminine": "in der Apotheke",
+            "neuter": "im Kino"
+          },
+          "Wohin?": {
+            "masculine": "in den Stadtpark",
+            "feminine": "in die Apotheke",
+            "neuter": "ins Kino"
+          }
+        },
+        "mit": {
+          "Mit wem?": {
+            "masculine": "mit dem Freund",
+            "feminine": "mit der Freundin",
+            "neuter": "mit dem Kind"
+          }
+        },
+        "nach": {
+          "Wann?": {
+            "masculine": "nach dem Krieg",
+            "feminine": "nach der Arbeit",
+            "neuter": "nach dem Essen"
+          }
+        },
+        "neben": {
+          "Wo?": {
+            "masculine": "neben dem Supermarkt",
+            "feminine": "neben der Post",
+            "neuter": "neben dem Kino"
+          },
+          "Wohin?": {
+            "masculine": "neben den Supermarkt",
+            "feminine": "neben die Post",
+            "neuter": "neben das Kino"
+          }
+        },
+        "ohne": {
+          "Ohne wen?": {
+            "masculine": "ohne den Freund",
+            "feminine": "ohne die Freundin",
+            "neuter": "ohne das Kind"
+          }
+        },
+        "seit": {
+          "Seit wann?": {
+            "masculine": "seit dem Besuch",
+            "feminine": "seit der Reise",
+            "neuter": "seit dem Gespräch"
+          }
+        },
+        "über": {
+          "Wo?": {
+            "masculine": "über dem Platz",
+            "feminine": "über der Stadt",
+            "neuter": "über dem Haus"
+          },
+          "Wohin?": {
+            "masculine": "über den Platz",
+            "feminine": "über die Stadt",
+            "neuter": "über das Haus"
+          }
+        },
+        "unter": {
+          "Wo?": {
+            "masculine": "unter dem Turm",
+            "feminine": "unter der Bank",
+            "neuter": "unter dem Dach"
+          },
+          "Wohin?": {
+            "masculine": "unter den Turm",
+            "feminine": "unter die Bank",
+            "neuter": "unter das Dach"
+          }
+        },
+        "von": {
+          "Von wem?": {
+            "masculine": "vom Arzt",
+            "feminine": "von der Ärztin",
+            "neuter": "vom Kind"
+          }
+        },
+        "vor": {
+          "Wo?": {
+            "masculine": "vor dem Tisch",
+            "feminine": "vor der Kirche",
+            "neuter": "vor dem Tor"
+          },
+          "Wohin?": {
+            "masculine": "vor den Tisch",
+            "feminine": "vor die Kirche",
+            "neuter": "vor das Tor"
+          }
+        },
+        "zu": {
+          "Wohin?": {
+            "masculine": "zum Arzt",
+            "feminine": "zur Schule",
+            "neuter": "zum Fenster"
+          }
+        },
+        "zwischen": {
+          "Wo?": [
+            "zwischen dem Schrank und der Kommode",
+            "zwischen der Kommode und dem Regal"
+          ],
+          "Wohin?": [
+            "zwischen den Schrank und die Kommode",
+            "zwischen die Lampe und das Regal"
+          ]
+        }
+      }
+    }
+  ]
+}

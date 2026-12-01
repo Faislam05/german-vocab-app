@@ -1,0 +1,2977 @@
+{
+  "schema_version": 1,
+  "lesson": 8,
+  "title": "Lektion 8",
+  "source_pages": [
+    87,
+    88
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 8 pages (87-88) and enriched for app use.",
+    "'stehen' (Lektion 6) and 'wechseln' (Lektion 2) are listed again but already exist, so they are left out here (kept in the source file).",
+    "'(s) Europa' is stored like 'Deutschland' in Lektion 1: a noun without an article.",
+    "'e/r Erwachsene' and 'e/r Jugendliche' are stored with 'der'; the meaning mentions the 'die' form.",
+    "Funktionswörter: 'bis zu', 'über...nach...' and 'von...nach...' are labelled preposition, 'so...wie...' conjunction.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "besorgen",
+      "display": "besorgen",
+      "part_of_speech": "verb",
+      "english": "to get; to buy",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "besorgen",
+      "image_search": "to get",
+      "examples": [
+        {
+          "de": "Ich besorge noch Brot.",
+          "en": "I'll get some bread."
+        },
+        {
+          "de": "Kannst du Briefmarken besorgen?",
+          "en": "Can you get some stamps?"
+        },
+        {
+          "de": "Er besorgt die Fahrkarten.",
+          "en": "He's getting the tickets."
+        }
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "word": "einzahlen",
+      "display": "einzahlen",
+      "part_of_speech": "verb",
+      "english": "to pay in; to deposit",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "einzahlen",
+      "image_search": "to pay in",
+      "examples": [
+        {
+          "de": "Ich zahle Geld auf der Bank ein.",
+          "en": "I'm paying money into the bank."
+        },
+        {
+          "de": "Wo kann ich das Geld einzahlen?",
+          "en": "Where can I deposit the money?"
+        },
+        {
+          "de": "Sie zahlt 100 Euro ein.",
+          "en": "She deposits 100 euros."
+        }
+      ],
+      "emoji": "🏦"
+    },
+    {
+      "word": "erledigen",
+      "display": "erledigen",
+      "part_of_speech": "verb",
+      "english": "to take care of; to get done",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "erledigen",
+      "image_search": "to take care of",
+      "examples": [
+        {
+          "de": "Ich muss noch viel erledigen.",
+          "en": "I still have a lot to do."
+        },
+        {
+          "de": "Hast du alles erledigt?",
+          "en": "Have you done everything?"
+        },
+        {
+          "de": "Das erledige ich morgen.",
+          "en": "I'll take care of that tomorrow."
+        }
+      ],
+      "emoji": "✅"
+    },
+    {
+      "word": "existieren",
+      "display": "existieren",
+      "part_of_speech": "verb",
+      "english": "to exist",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "existieren",
+      "image_search": "to exist",
+      "examples": [
+        {
+          "de": "Die Mauer existiert nicht mehr.",
+          "en": "The wall doesn't exist any more."
+        },
+        {
+          "de": "Existiert das Café noch?",
+          "en": "Does the café still exist?"
+        },
+        {
+          "de": "So etwas existiert nicht.",
+          "en": "Something like that doesn't exist."
+        }
+      ],
+      "emoji": "🦄"
+    },
+    {
+      "word": "fehlen",
+      "display": "fehlen",
+      "part_of_speech": "verb",
+      "english": "to be missing; to be absent",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "fehlen",
+      "image_search": "to be missing",
+      "examples": [
+        {
+          "de": "Es fehlt ein Knopf.",
+          "en": "A button is missing."
+        },
+        {
+          "de": "Wer fehlt heute?",
+          "en": "Who's missing today?"
+        },
+        {
+          "de": "Du fehlst mir.",
+          "en": "I miss you."
+        }
+      ],
+      "emoji": "🫥"
+    },
+    {
+      "word": "fliegen",
+      "display": "fliegen",
+      "part_of_speech": "verb",
+      "english": "to fly",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        100
+      ],
+      "tts_text": "fliegen",
+      "image_search": "to fly",
+      "examples": [
+        {
+          "de": "Wir fliegen nach Berlin.",
+          "en": "We're flying to Berlin."
+        },
+        {
+          "de": "Das Flugzeug fliegt um zehn Uhr.",
+          "en": "The plane leaves at ten o'clock."
+        },
+        {
+          "de": "Fliegst du gern?",
+          "en": "Do you like flying?"
+        }
+      ],
+      "emoji": "🛫"
+    },
+    {
+      "word": "kaufen",
+      "display": "kaufen",
+      "part_of_speech": "verb",
+      "english": "to buy",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        15,
+        96
+      ],
+      "tts_text": "kaufen",
+      "image_search": "to buy",
+      "examples": [
+        {
+          "de": "Ich kaufe eine Fahrkarte.",
+          "en": "I'm buying a ticket."
+        },
+        {
+          "de": "Was kaufst du?",
+          "en": "What are you buying?"
+        },
+        {
+          "de": "Wir kaufen einen Stadtplan.",
+          "en": "We're buying a city map."
+        }
+      ],
+      "emoji": "💵"
+    },
+    {
+      "word": "legen",
+      "display": "legen",
+      "part_of_speech": "verb",
+      "english": "to lay; to put (down flat)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        100
+      ],
+      "tts_text": "legen",
+      "image_search": "to lay",
+      "examples": [
+        {
+          "de": "Ich lege das Buch auf den Tisch.",
+          "en": "I'm putting the book on the table."
+        },
+        {
+          "de": "Leg den Mantel auf das Bett!",
+          "en": "Put the coat on the bed!"
+        },
+        {
+          "de": "Wohin legst du die Tasche?",
+          "en": "Where are you putting the bag?"
+        }
+      ],
+      "emoji": "🫳"
+    },
+    {
+      "word": "reinigen",
+      "display": "reinigen",
+      "part_of_speech": "verb",
+      "english": "to clean; to dry-clean",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "reinigen",
+      "image_search": "to clean",
+      "examples": [
+        {
+          "de": "Ich lasse den Mantel reinigen.",
+          "en": "I'm having the coat cleaned."
+        },
+        {
+          "de": "Die Reinigung reinigt die Kleidung.",
+          "en": "The dry cleaner's cleans the clothes."
+        },
+        {
+          "de": "Man muss den Teppich reinigen.",
+          "en": "The carpet needs cleaning."
+        }
+      ],
+      "emoji": "🫧"
+    },
+    {
+      "word": "reparieren",
+      "display": "reparieren",
+      "part_of_speech": "verb",
+      "english": "to repair; to fix",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "reparieren",
+      "image_search": "to repair",
+      "examples": [
+        {
+          "de": "Er repariert das Fahrrad.",
+          "en": "He's repairing the bike."
+        },
+        {
+          "de": "Kannst du die Uhr reparieren?",
+          "en": "Can you fix the clock?"
+        },
+        {
+          "de": "Das Auto muss man reparieren.",
+          "en": "The car needs repairing."
+        }
+      ],
+      "emoji": "🔧"
+    },
+    {
+      "word": "schicken",
+      "display": "schicken",
+      "part_of_speech": "verb",
+      "english": "to send",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "schicken",
+      "image_search": "to send",
+      "examples": [
+        {
+          "de": "Ich schicke dir ein Paket.",
+          "en": "I'm sending you a parcel."
+        },
+        {
+          "de": "Schick mir eine Karte!",
+          "en": "Send me a card!"
+        },
+        {
+          "de": "Er schickt einen Brief nach Berlin.",
+          "en": "He sends a letter to Berlin."
+        }
+      ],
+      "emoji": "📨"
+    },
+    {
+      "word": "stellen",
+      "display": "stellen",
+      "part_of_speech": "verb",
+      "english": "to put; to place (upright)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        100
+      ],
+      "tts_text": "stellen",
+      "image_search": "to put",
+      "examples": [
+        {
+          "de": "Ich stelle die Flasche auf den Tisch.",
+          "en": "I'm putting the bottle on the table."
+        },
+        {
+          "de": "Stell das Fahrrad in den Keller!",
+          "en": "Put the bike in the cellar!"
+        },
+        {
+          "de": "Wohin stellst du die Lampe?",
+          "en": "Where are you putting the lamp?"
+        }
+      ],
+      "emoji": "⤴️"
+    },
+    {
+      "word": "übernachten",
+      "display": "übernachten",
+      "part_of_speech": "verb",
+      "english": "to stay the night",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "übernachten",
+      "image_search": "to stay the night",
+      "examples": [
+        {
+          "de": "Wir übernachten im Hotel.",
+          "en": "We're staying the night at a hotel."
+        },
+        {
+          "de": "Wo übernachtest du?",
+          "en": "Where are you staying overnight?"
+        },
+        {
+          "de": "Ich übernachte bei Freunden.",
+          "en": "I'm staying with friends."
+        }
+      ],
+      "emoji": "🏕️"
+    },
+    {
+      "word": "verwenden",
+      "display": "verwenden",
+      "part_of_speech": "verb",
+      "english": "to use",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "verwenden",
+      "image_search": "to use",
+      "examples": [
+        {
+          "de": "Ich verwende das Wörterbuch.",
+          "en": "I'm using the dictionary."
+        },
+        {
+          "de": "Verwenden Sie einen Kugelschreiber!",
+          "en": "Use a pen!"
+        },
+        {
+          "de": "Wofür verwendest du das?",
+          "en": "What do you use that for?"
+        }
+      ],
+      "emoji": "🪛"
+    },
+    {
+      "word": "ziehen",
+      "display": "ziehen",
+      "part_of_speech": "verb",
+      "english": "to pull; to move",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "ziehen",
+      "image_search": "to pull",
+      "examples": [
+        {
+          "de": "Zieh an der Tür!",
+          "en": "Pull the door!"
+        },
+        {
+          "de": "Wir ziehen nach Berlin.",
+          "en": "We're moving to Berlin."
+        },
+        {
+          "de": "Die Kinder ziehen den Schlitten.",
+          "en": "The children pull the sledge."
+        }
+      ],
+      "emoji": "🧲"
+    },
+    {
+      "word": "zurückgeben",
+      "display": "zurückgeben",
+      "part_of_speech": "verb",
+      "english": "to give back; to return",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "zurückgeben",
+      "image_search": "to give back",
+      "examples": [
+        {
+          "de": "Gib mir das Buch zurück!",
+          "en": "Give me the book back!"
+        },
+        {
+          "de": "Ich gebe die Bücher in der Bibliothek zurück.",
+          "en": "I'm returning the books to the library."
+        },
+        {
+          "de": "Wann gibst du mir das Geld zurück?",
+          "en": "When are you giving me the money back?"
+        }
+      ],
+      "emoji": "↩️"
+    },
+    {
+      "word": "Abfahrt",
+      "display": "die Abfahrt",
+      "part_of_speech": "noun",
+      "english": "departure",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98
+      ],
+      "tts_text": "die Abfahrt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Abfahrt ist um acht Uhr.",
+          "en": "Departure is at eight o'clock."
+        },
+        {
+          "de": "Wann ist die Abfahrt?",
+          "en": "When is the departure?"
+        },
+        {
+          "de": "Die Abfahrt ist pünktlich.",
+          "en": "The departure is on time."
+        }
+      ],
+      "emoji": "🚂",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Abfahrt"
+    },
+    {
+      "word": "Auskunft",
+      "display": "die Auskunft",
+      "part_of_speech": "noun",
+      "english": "information",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "die Auskunft",
+      "image_search": "information desk",
+      "examples": [
+        {
+          "de": "Ich brauche eine Auskunft.",
+          "en": "I need some information."
+        },
+        {
+          "de": "Fragen Sie an der Auskunft!",
+          "en": "Ask at the information desk!"
+        },
+        {
+          "de": "Danke für die Auskunft!",
+          "en": "Thanks for the information!"
+        }
+      ],
+      "emoji": "💁",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Auskünfte",
+      "source_text": "s Auskunft,¨-e",
+      "review_note": "The photo seems to show 's Auskunft,¨-e' (page 87), but the word is feminine: 'die Auskunft'. Stored as 'die Auskunft'. Check the book."
+    },
+    {
+      "word": "Bäckerei",
+      "display": "die Bäckerei",
+      "part_of_speech": "noun",
+      "english": "bakery",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        93
+      ],
+      "tts_text": "die Bäckerei",
+      "image_search": "bakery",
+      "examples": [
+        {
+          "de": "Ich kaufe Brötchen in der Bäckerei.",
+          "en": "I buy rolls at the bakery."
+        },
+        {
+          "de": "Die Bäckerei ist an der Ecke.",
+          "en": "The bakery is on the corner."
+        },
+        {
+          "de": "Die Bäckerei öffnet um sechs.",
+          "en": "The bakery opens at six."
+        }
+      ],
+      "emoji": "🥨",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bäckereien",
+      "source_text": "e Bäckerei,-en"
+    },
+    {
+      "word": "Bahn",
+      "display": "die Bahn",
+      "part_of_speech": "noun",
+      "english": "railway; train",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96,
+        101
+      ],
+      "tts_text": "die Bahn",
+      "image_search": "train",
+      "examples": [
+        {
+          "de": "Ich fahre mit der Bahn.",
+          "en": "I go by train."
+        },
+        {
+          "de": "Die Bahn ist pünktlich.",
+          "en": "The train is on time."
+        },
+        {
+          "de": "Die Bahn fährt alle zehn Minuten.",
+          "en": "The train runs every ten minutes."
+        }
+      ],
+      "emoji": "🚄",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bahnen",
+      "source_text": "e Bahn,-en"
+    },
+    {
+      "word": "Briefmarke",
+      "display": "die Briefmarke",
+      "part_of_speech": "noun",
+      "english": "stamp",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "die Briefmarke",
+      "image_search": "postage stamp",
+      "examples": [
+        {
+          "de": "Ich brauche eine Briefmarke.",
+          "en": "I need a stamp."
+        },
+        {
+          "de": "Was kostet die Briefmarke?",
+          "en": "How much is the stamp?"
+        },
+        {
+          "de": "Er sammelt Briefmarken.",
+          "en": "He collects stamps."
+        }
+      ],
+      "emoji": "📬",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Briefmarken",
+      "source_text": "e Briefmarke,-n"
+    },
+    {
+      "word": "Buchhandlung",
+      "display": "die Buchhandlung",
+      "part_of_speech": "noun",
+      "english": "bookshop",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        93,
+        94
+      ],
+      "tts_text": "die Buchhandlung",
+      "image_search": "bookshop",
+      "examples": [
+        {
+          "de": "Ich kaufe das Buch in der Buchhandlung.",
+          "en": "I'm buying the book at the bookshop."
+        },
+        {
+          "de": "Die Buchhandlung ist neben der Post.",
+          "en": "The bookshop is next to the post office."
+        },
+        {
+          "de": "Gibt es hier eine Buchhandlung?",
+          "en": "Is there a bookshop here?"
+        }
+      ],
+      "emoji": "📕",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Buchhandlungen",
+      "source_text": "e Buchhandlung,-en"
+    },
+    {
+      "word": "Bürger",
+      "display": "der Bürger",
+      "part_of_speech": "noun",
+      "english": "citizen",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Bürger",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist Bürger von Berlin.",
+          "en": "He's a citizen of Berlin."
+        },
+        {
+          "de": "Die Bürger der Stadt sind zufrieden.",
+          "en": "The citizens of the town are happy."
+        },
+        {
+          "de": "Die Bürger gehen zum Rathaus.",
+          "en": "The citizens go to the town hall."
+        }
+      ],
+      "emoji": "🪪",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bürger",
+      "source_text": "r Bürger,-"
+    },
+    {
+      "word": "Bus",
+      "display": "der Bus",
+      "part_of_speech": "noun",
+      "english": "bus",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Bus",
+      "image_search": "bus",
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Bus.",
+          "en": "I go by bus."
+        },
+        {
+          "de": "Der Bus kommt gleich.",
+          "en": "The bus is coming in a moment."
+        },
+        {
+          "de": "Wann fährt der nächste Bus?",
+          "en": "When does the next bus leave?"
+        }
+      ],
+      "emoji": "🚌",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Busse",
+      "source_text": "r Bus,-se"
+    },
+    {
+      "word": "Ding",
+      "display": "das Ding",
+      "part_of_speech": "noun",
+      "english": "thing",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "das Ding",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Was ist das für ein Ding?",
+          "en": "What's that thing?"
+        },
+        {
+          "de": "Ich muss noch ein paar Dinge erledigen.",
+          "en": "I still have a few things to do."
+        },
+        {
+          "de": "Das Ding ist kaputt.",
+          "en": "The thing is broken."
+        }
+      ],
+      "emoji": "🔮",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Dinge",
+      "source_text": "s Ding,-e"
+    },
+    {
+      "word": "Ecke",
+      "display": "die Ecke",
+      "part_of_speech": "noun",
+      "english": "corner",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "die Ecke",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Bäckerei ist an der Ecke.",
+          "en": "The bakery is on the corner."
+        },
+        {
+          "de": "Gehen Sie um die Ecke!",
+          "en": "Go round the corner!"
+        },
+        {
+          "de": "In der Ecke steht ein Sessel.",
+          "en": "There's an armchair in the corner."
+        }
+      ],
+      "emoji": "🔲",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ecken",
+      "source_text": "e Ecke,-n"
+    },
+    {
+      "word": "Erwachsene",
+      "display": "der Erwachsene",
+      "part_of_speech": "noun",
+      "english": "adult (also: die Erwachsene)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98
+      ],
+      "tts_text": "der Erwachsene",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ein Erwachsener zahlt zehn Euro.",
+          "en": "One adult pays ten euros."
+        },
+        {
+          "de": "Für Erwachsene ist der Eintritt teurer.",
+          "en": "Admission is more expensive for adults."
+        },
+        {
+          "de": "Die Erwachsenen trinken Kaffee.",
+          "en": "The adults are drinking coffee."
+        }
+      ],
+      "emoji": "🧑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Erwachsenen",
+      "source_text": "e/r Erwachsene,-n (ein Erwachsener)",
+      "review_note": "The book lists 'e/r Erwachsene' (both der and die). The card uses 'der Erwachsene'; the meaning mentions 'die Erwachsene'."
+    },
+    {
+      "word": "Fahrkarte",
+      "display": "die Fahrkarte",
+      "part_of_speech": "noun",
+      "english": "ticket",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95,
+        96,
+        101
+      ],
+      "tts_text": "die Fahrkarte",
+      "image_search": "train ticket",
+      "examples": [
+        {
+          "de": "Ich kaufe eine Fahrkarte.",
+          "en": "I'm buying a ticket."
+        },
+        {
+          "de": "Die Fahrkarte kostet fünf Euro.",
+          "en": "The ticket costs five euros."
+        },
+        {
+          "de": "Wo bekomme ich eine Fahrkarte?",
+          "en": "Where can I get a ticket?"
+        }
+      ],
+      "emoji": "🎫",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Fahrkarten",
+      "source_text": "e Fahrkarte,-n"
+    },
+    {
+      "word": "Fahrplan",
+      "display": "der Fahrplan",
+      "part_of_speech": "noun",
+      "english": "timetable",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Fahrplan",
+      "image_search": "timetable",
+      "examples": [
+        {
+          "de": "Ich schaue auf den Fahrplan.",
+          "en": "I look at the timetable."
+        },
+        {
+          "de": "Der Fahrplan hängt an der Haltestelle.",
+          "en": "The timetable is at the stop."
+        },
+        {
+          "de": "Gibt es einen neuen Fahrplan?",
+          "en": "Is there a new timetable?"
+        }
+      ],
+      "emoji": "🗓️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fahrpläne",
+      "source_text": "r Fahrplan,¨-e"
+    },
+    {
+      "word": "Fahrt",
+      "display": "die Fahrt",
+      "part_of_speech": "noun",
+      "english": "journey; ride",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        99
+      ],
+      "tts_text": "die Fahrt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Fahrt dauert zwei Stunden.",
+          "en": "The journey takes two hours."
+        },
+        {
+          "de": "Gute Fahrt!",
+          "en": "Have a good journey!"
+        },
+        {
+          "de": "Die Fahrt nach Berlin ist schön.",
+          "en": "The trip to Berlin is nice."
+        }
+      ],
+      "emoji": "🛤️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Fahrten",
+      "source_text": "e Fahrt,-en"
+    },
+    {
+      "word": "Fantasie",
+      "display": "die Fantasie",
+      "part_of_speech": "noun",
+      "english": "imagination",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "die Fantasie",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Kinder haben viel Fantasie.",
+          "en": "Children have a lot of imagination."
+        },
+        {
+          "de": "Das ist nur Fantasie.",
+          "en": "That's just imagination."
+        },
+        {
+          "de": "Er hat keine Fantasie.",
+          "en": "He has no imagination."
+        }
+      ],
+      "emoji": "🦋",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Fantasie"
+    },
+    {
+      "word": "Flughafen",
+      "display": "der Flughafen",
+      "part_of_speech": "noun",
+      "english": "airport",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Flughafen",
+      "image_search": "airport",
+      "examples": [
+        {
+          "de": "Ich fahre zum Flughafen.",
+          "en": "I'm going to the airport."
+        },
+        {
+          "de": "Der Flughafen ist weit weg.",
+          "en": "The airport is far away."
+        },
+        {
+          "de": "Wir treffen uns am Flughafen.",
+          "en": "We're meeting at the airport."
+        }
+      ],
+      "emoji": "🛬",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Flughäfen",
+      "source_text": "r Flughafen,¨"
+    },
+    {
+      "word": "Flugzeug",
+      "display": "das Flugzeug",
+      "part_of_speech": "noun",
+      "english": "plane; aircraft",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "das Flugzeug",
+      "image_search": "aeroplane",
+      "examples": [
+        {
+          "de": "Das Flugzeug fliegt nach Rom.",
+          "en": "The plane is flying to Rome."
+        },
+        {
+          "de": "Ich reise gern mit dem Flugzeug.",
+          "en": "I like travelling by plane."
+        },
+        {
+          "de": "Das Flugzeug ist pünktlich.",
+          "en": "The plane is on time."
+        }
+      ],
+      "emoji": "✈️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Flugzeuge",
+      "source_text": "s Flugzeug,-e"
+    },
+    {
+      "word": "Freiheit",
+      "display": "die Freiheit",
+      "part_of_speech": "noun",
+      "english": "freedom",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "die Freiheit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Freiheit ist wichtig.",
+          "en": "Freedom is important."
+        },
+        {
+          "de": "Die Menschen wollen Freiheit.",
+          "en": "People want freedom."
+        },
+        {
+          "de": "Im Urlaub genieße ich die Freiheit.",
+          "en": "On holiday I enjoy the freedom."
+        }
+      ],
+      "emoji": "🗽",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Freiheiten",
+      "source_text": "e Freiheit,-en"
+    },
+    {
+      "word": "Gebäude",
+      "display": "das Gebäude",
+      "part_of_speech": "noun",
+      "english": "building",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98,
+        102
+      ],
+      "tts_text": "das Gebäude",
+      "image_search": "building",
+      "examples": [
+        {
+          "de": "Das Gebäude ist sehr alt.",
+          "en": "The building is very old."
+        },
+        {
+          "de": "In dem Gebäude ist ein Museum.",
+          "en": "There's a museum in the building."
+        },
+        {
+          "de": "Das Gebäude hat zehn Stockwerke.",
+          "en": "The building has ten floors."
+        }
+      ],
+      "emoji": "🏚️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Gebäude",
+      "source_text": "s Gebäude,-"
+    },
+    {
+      "word": "Interesse",
+      "display": "das Interesse",
+      "part_of_speech": "noun",
+      "english": "interest",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "das Interesse",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich habe großes Interesse an Kunst.",
+          "en": "I'm very interested in art."
+        },
+        {
+          "de": "Was sind deine Interessen?",
+          "en": "What are your interests?"
+        },
+        {
+          "de": "Danke für Ihr Interesse!",
+          "en": "Thank you for your interest!"
+        }
+      ],
+      "emoji": "⭐",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Interessen",
+      "source_text": "s Interesse,-n"
+    },
+    {
+      "word": "Journalist",
+      "display": "der Journalist",
+      "part_of_speech": "noun",
+      "english": "journalist",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Journalist",
+      "image_search": "journalist",
+      "examples": [
+        {
+          "de": "Er ist Journalist.",
+          "en": "He's a journalist."
+        },
+        {
+          "de": "Der Journalist schreibt einen Bericht.",
+          "en": "The journalist writes a report."
+        },
+        {
+          "de": "Der Journalist arbeitet für eine Zeitung.",
+          "en": "The journalist works for a newspaper."
+        }
+      ],
+      "emoji": "🎙️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Journalisten",
+      "source_text": "r Journalist,-en"
+    },
+    {
+      "word": "Jugendliche",
+      "display": "der Jugendliche",
+      "part_of_speech": "noun",
+      "english": "young person; teenager (also: die Jugendliche)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Jugendliche",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Jugendlichen treffen sich im Park.",
+          "en": "The young people meet in the park."
+        },
+        {
+          "de": "Ein Jugendlicher zahlt weniger.",
+          "en": "A young person pays less."
+        },
+        {
+          "de": "Für Jugendliche ist der Eintritt frei.",
+          "en": "Admission is free for young people."
+        }
+      ],
+      "emoji": "🧑‍🎤",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Jugendlichen",
+      "source_text": "e/r Jugendliche,-n (ein Jugendlicher)",
+      "review_note": "The book lists 'e/r Jugendliche' (both der and die). The card uses 'der Jugendliche'; the meaning mentions 'die Jugendliche'."
+    },
+    {
+      "word": "Kirche",
+      "display": "die Kirche",
+      "part_of_speech": "noun",
+      "english": "church",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        94
+      ],
+      "tts_text": "die Kirche",
+      "image_search": "church",
+      "examples": [
+        {
+          "de": "Die Kirche ist sehr alt.",
+          "en": "The church is very old."
+        },
+        {
+          "de": "Wir gehen am Sonntag in die Kirche.",
+          "en": "We go to church on Sunday."
+        },
+        {
+          "de": "Das Café ist hinter der Kirche.",
+          "en": "The café is behind the church."
+        }
+      ],
+      "emoji": "⛪",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kirchen",
+      "source_text": "e Kirche,-n"
+    },
+    {
+      "word": "Kleidung",
+      "display": "die Kleidung",
+      "part_of_speech": "noun",
+      "english": "clothes; clothing",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "die Kleidung",
+      "image_search": "clothes",
+      "examples": [
+        {
+          "de": "Die Kleidung ist sauber.",
+          "en": "The clothes are clean."
+        },
+        {
+          "de": "Ich kaufe neue Kleidung.",
+          "en": "I'm buying new clothes."
+        },
+        {
+          "de": "Die Reinigung reinigt die Kleidung.",
+          "en": "The dry cleaner's cleans the clothes."
+        }
+      ],
+      "emoji": "👚",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Kleidung"
+    },
+    {
+      "word": "Krieg",
+      "display": "der Krieg",
+      "part_of_speech": "noun",
+      "english": "war",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Krieg",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Krieg ist zu Ende.",
+          "en": "The war is over."
+        },
+        {
+          "de": "Nach dem Krieg war die Stadt kaputt.",
+          "en": "After the war the city was destroyed."
+        },
+        {
+          "de": "Niemand will Krieg.",
+          "en": "Nobody wants war."
+        }
+      ],
+      "emoji": "🪖",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kriege",
+      "source_text": "r Krieg,-e"
+    },
+    {
+      "word": "Künstler",
+      "display": "der Künstler",
+      "part_of_speech": "noun",
+      "english": "artist",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Künstler",
+      "image_search": "artist",
+      "examples": [
+        {
+          "de": "Der Künstler malt ein Bild.",
+          "en": "The artist paints a picture."
+        },
+        {
+          "de": "Er ist ein berühmter Künstler.",
+          "en": "He's a famous artist."
+        },
+        {
+          "de": "In Berlin leben viele Künstler.",
+          "en": "Lots of artists live in Berlin."
+        }
+      ],
+      "emoji": "🧑‍🎨",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Künstler",
+      "source_text": "r Künstler,-"
+    },
+    {
+      "word": "Mantel",
+      "display": "der Mantel",
+      "part_of_speech": "noun",
+      "english": "coat",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96,
+        100
+      ],
+      "tts_text": "der Mantel",
+      "image_search": "coat",
+      "examples": [
+        {
+          "de": "Zieh den Mantel an!",
+          "en": "Put your coat on!"
+        },
+        {
+          "de": "Der Mantel ist warm.",
+          "en": "The coat is warm."
+        },
+        {
+          "de": "Ich bringe den Mantel zur Reinigung.",
+          "en": "I'm taking the coat to the dry cleaner's."
+        }
+      ],
+      "emoji": "🥼",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Mäntel",
+      "source_text": "r Mantel,¨"
+    },
+    {
+      "word": "Mauer",
+      "display": "die Mauer",
+      "part_of_speech": "noun",
+      "english": "wall (outside)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98,
+        102
+      ],
+      "tts_text": "die Mauer",
+      "image_search": "stone wall",
+      "examples": [
+        {
+          "de": "Die Berliner Mauer ist weg.",
+          "en": "The Berlin Wall is gone."
+        },
+        {
+          "de": "Die Mauer ist sehr hoch.",
+          "en": "The wall is very high."
+        },
+        {
+          "de": "Hinter der Mauer ist ein Garten.",
+          "en": "There's a garden behind the wall."
+        }
+      ],
+      "emoji": "🪨",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Mauern",
+      "source_text": "e Mauer,-n"
+    },
+    {
+      "word": "Metzgerei",
+      "display": "die Metzgerei",
+      "part_of_speech": "noun",
+      "english": "butcher's (shop)",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        93
+      ],
+      "tts_text": "die Metzgerei",
+      "image_search": "butcher shop",
+      "examples": [
+        {
+          "de": "Ich kaufe Fleisch in der Metzgerei.",
+          "en": "I buy meat at the butcher's."
+        },
+        {
+          "de": "Die Metzgerei ist neben der Bäckerei.",
+          "en": "The butcher's is next to the bakery."
+        },
+        {
+          "de": "Die Metzgerei ist am Montag geschlossen.",
+          "en": "The butcher's is closed on Monday."
+        }
+      ],
+      "emoji": "🥩",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Metzgereien",
+      "source_text": "e Metzgerei,-en"
+    },
+    {
+      "word": "Mitte",
+      "display": "die Mitte",
+      "part_of_speech": "noun",
+      "english": "middle; centre",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "die Mitte",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Rathaus ist in der Mitte der Stadt.",
+          "en": "The town hall is in the middle of the town."
+        },
+        {
+          "de": "In der Mitte steht ein Tisch.",
+          "en": "There's a table in the middle."
+        },
+        {
+          "de": "Wir wohnen in Berlin-Mitte.",
+          "en": "We live in Berlin-Mitte."
+        }
+      ],
+      "emoji": "⏺️",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Mitte"
+    },
+    {
+      "word": "Museum",
+      "display": "das Museum",
+      "part_of_speech": "noun",
+      "english": "museum",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        94,
+        102
+      ],
+      "tts_text": "das Museum",
+      "image_search": "museum",
+      "examples": [
+        {
+          "de": "Wir gehen ins Museum.",
+          "en": "We're going to the museum."
+        },
+        {
+          "de": "Das Museum ist am Montag geschlossen.",
+          "en": "The museum is closed on Mondays."
+        },
+        {
+          "de": "Berlin hat viele Museen.",
+          "en": "Berlin has many museums."
+        }
+      ],
+      "emoji": "🖼️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Museen",
+      "source_text": "s Museum, Museen"
+    },
+    {
+      "word": "Norden",
+      "display": "der Norden",
+      "part_of_speech": "noun",
+      "english": "north",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Norden",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Hamburg liegt im Norden.",
+          "en": "Hamburg is in the north."
+        },
+        {
+          "de": "Wir fahren nach Norden.",
+          "en": "We're driving north."
+        },
+        {
+          "de": "Im Norden ist es kalt.",
+          "en": "It's cold in the north."
+        }
+      ],
+      "emoji": "⬆️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Norden"
+    },
+    {
+      "word": "Oper",
+      "display": "die Oper",
+      "part_of_speech": "noun",
+      "english": "opera; opera house",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "die Oper",
+      "image_search": "opera house",
+      "examples": [
+        {
+          "de": "Wir gehen in die Oper.",
+          "en": "We're going to the opera."
+        },
+        {
+          "de": "Die Oper beginnt um sieben.",
+          "en": "The opera starts at seven."
+        },
+        {
+          "de": "Die Oper ist sehr berühmt.",
+          "en": "The opera house is very famous."
+        }
+      ],
+      "emoji": "🎼",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Opern",
+      "source_text": "e Oper,-n"
+    },
+    {
+      "word": "Osten",
+      "display": "der Osten",
+      "part_of_speech": "noun",
+      "english": "east",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Osten",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Sonne geht im Osten auf.",
+          "en": "The sun rises in the east."
+        },
+        {
+          "de": "Wir wohnen im Osten der Stadt.",
+          "en": "We live in the east of the city."
+        },
+        {
+          "de": "Polen liegt im Osten.",
+          "en": "Poland is in the east."
+        }
+      ],
+      "emoji": "➡️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Osten"
+    },
+    {
+      "word": "Paket",
+      "display": "das Paket",
+      "part_of_speech": "noun",
+      "english": "parcel; package",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        96
+      ],
+      "tts_text": "das Paket",
+      "image_search": "parcel",
+      "examples": [
+        {
+          "de": "Ich schicke ein Paket.",
+          "en": "I'm sending a parcel."
+        },
+        {
+          "de": "Das Paket ist schwer.",
+          "en": "The parcel is heavy."
+        },
+        {
+          "de": "Ist ein Paket für mich da?",
+          "en": "Is there a parcel for me?"
+        }
+      ],
+      "emoji": "📦",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Pakete",
+      "source_text": "s Paket,-e"
+    },
+    {
+      "word": "Park",
+      "display": "der Park",
+      "part_of_speech": "noun",
+      "english": "park",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        94
+      ],
+      "tts_text": "der Park",
+      "image_search": "park",
+      "examples": [
+        {
+          "de": "Wir gehen im Park spazieren.",
+          "en": "We go for a walk in the park."
+        },
+        {
+          "de": "Der Park ist sehr schön.",
+          "en": "The park is very nice."
+        },
+        {
+          "de": "Die Kinder spielen im Park.",
+          "en": "The children play in the park."
+        }
+      ],
+      "emoji": "⛲",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Parks",
+      "source_text": "r Park,-s"
+    },
+    {
+      "word": "Pass",
+      "display": "der Pass",
+      "part_of_speech": "noun",
+      "english": "passport",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        95
+      ],
+      "tts_text": "der Pass",
+      "image_search": "passport",
+      "examples": [
+        {
+          "de": "Zeigen Sie bitte Ihren Pass!",
+          "en": "Please show your passport!"
+        },
+        {
+          "de": "Mein Pass ist weg.",
+          "en": "My passport is gone."
+        },
+        {
+          "de": "Ich brauche einen neuen Pass.",
+          "en": "I need a new passport."
+        }
+      ],
+      "emoji": "🛂",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Pässe",
+      "source_text": "r Pass,¨-e"
+    },
+    {
+      "word": "Platz",
+      "display": "der Platz",
+      "part_of_speech": "noun",
+      "english": "square; place; seat",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        94,
+        98
+      ],
+      "tts_text": "der Platz",
+      "image_search": "town square",
+      "examples": [
+        {
+          "de": "Das Café ist am Platz.",
+          "en": "The café is on the square."
+        },
+        {
+          "de": "Ist der Platz frei?",
+          "en": "Is this seat free?"
+        },
+        {
+          "de": "Der Platz ist sehr groß.",
+          "en": "The square is very big."
+        }
+      ],
+      "emoji": "🏟️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Plätze",
+      "source_text": "r Platz,¨-e"
+    },
+    {
+      "word": "Post",
+      "display": "die Post",
+      "part_of_speech": "noun",
+      "english": "post office; mail",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        93,
+        94
+      ],
+      "tts_text": "die Post",
+      "image_search": "post office",
+      "examples": [
+        {
+          "de": "Ich gehe zur Post.",
+          "en": "I'm going to the post office."
+        },
+        {
+          "de": "Die Post ist neben der Bank.",
+          "en": "The post office is next to the bank."
+        },
+        {
+          "de": "Ist Post für mich da?",
+          "en": "Is there any mail for me?"
+        }
+      ],
+      "emoji": "🏤",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Post"
+    },
+    {
+      "word": "Rathaus",
+      "display": "das Rathaus",
+      "part_of_speech": "noun",
+      "english": "town hall",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        94
+      ],
+      "tts_text": "das Rathaus",
+      "image_search": "town hall",
+      "examples": [
+        {
+          "de": "Das Rathaus ist im Zentrum.",
+          "en": "The town hall is in the centre."
+        },
+        {
+          "de": "Wir heiraten im Rathaus.",
+          "en": "We're getting married at the town hall."
+        },
+        {
+          "de": "Das Rathaus ist sehr alt.",
+          "en": "The town hall is very old."
+        }
+      ],
+      "emoji": "🏛️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Rathäuser",
+      "source_text": "s Rathaus,¨-er"
+    },
+    {
+      "word": "Reinigung",
+      "display": "die Reinigung",
+      "part_of_speech": "noun",
+      "english": "dry cleaner's",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        93,
+        94
+      ],
+      "tts_text": "die Reinigung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bringe den Mantel zur Reinigung.",
+          "en": "I'm taking the coat to the dry cleaner's."
+        },
+        {
+          "de": "Die Reinigung ist neben der Post.",
+          "en": "The dry cleaner's is next to the post office."
+        },
+        {
+          "de": "Die Reinigung macht um acht auf.",
+          "en": "The dry cleaner's opens at eight."
+        }
+      ],
+      "emoji": "🧺",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Reinigungen",
+      "source_text": "e Reinigung,-en"
+    },
+    {
+      "word": "Rest",
+      "display": "der Rest",
+      "part_of_speech": "noun",
+      "english": "rest; remainder",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98
+      ],
+      "tts_text": "der Rest",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Den Rest esse ich morgen.",
+          "en": "I'll eat the rest tomorrow."
+        },
+        {
+          "de": "Der Rest ist für dich.",
+          "en": "The rest is for you."
+        },
+        {
+          "de": "Wo ist der Rest der Gruppe?",
+          "en": "Where's the rest of the group?"
+        }
+      ],
+      "emoji": "🥡",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Reste",
+      "source_text": "r Rest,-e"
+    },
+    {
+      "word": "Schalter",
+      "display": "der Schalter",
+      "part_of_speech": "noun",
+      "english": "counter; ticket window",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Schalter",
+      "image_search": "ticket counter",
+      "examples": [
+        {
+          "de": "Fragen Sie am Schalter!",
+          "en": "Ask at the counter!"
+        },
+        {
+          "de": "Der Schalter ist geschlossen.",
+          "en": "The counter is closed."
+        },
+        {
+          "de": "Ich kaufe die Fahrkarte am Schalter.",
+          "en": "I buy the ticket at the counter."
+        }
+      ],
+      "emoji": "🏪",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schalter",
+      "source_text": "r Schalter,-"
+    },
+    {
+      "word": "See",
+      "display": "der See",
+      "part_of_speech": "noun",
+      "english": "lake",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "der See",
+      "image_search": "lake",
+      "examples": [
+        {
+          "de": "Wir schwimmen im See.",
+          "en": "We're swimming in the lake."
+        },
+        {
+          "de": "Der See ist sehr schön.",
+          "en": "The lake is very beautiful."
+        },
+        {
+          "de": "Das Hotel liegt am See.",
+          "en": "The hotel is by the lake."
+        }
+      ],
+      "emoji": "🦆",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Seen",
+      "source_text": "r See,-n"
+    },
+    {
+      "word": "Soldat",
+      "display": "der Soldat",
+      "part_of_speech": "noun",
+      "english": "soldier",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "der Soldat",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Soldat steht vor dem Tor.",
+          "en": "The soldier stands in front of the gate."
+        },
+        {
+          "de": "Er war Soldat.",
+          "en": "He was a soldier."
+        },
+        {
+          "de": "Die Soldaten gehen nach Hause.",
+          "en": "The soldiers are going home."
+        }
+      ],
+      "emoji": "💂",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Soldaten",
+      "source_text": "r Soldat,-en"
+    },
+    {
+      "word": "Stadtplan",
+      "display": "der Stadtplan",
+      "part_of_speech": "noun",
+      "english": "city map",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "der Stadtplan",
+      "image_search": "city map",
+      "examples": [
+        {
+          "de": "Hast du einen Stadtplan?",
+          "en": "Do you have a city map?"
+        },
+        {
+          "de": "Ich suche die Straße auf dem Stadtplan.",
+          "en": "I'm looking for the street on the map."
+        },
+        {
+          "de": "Der Stadtplan ist sehr groß.",
+          "en": "The city map is very big."
+        }
+      ],
+      "emoji": "🗺️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Stadtpläne",
+      "source_text": "r Stadtplan,¨-e"
+    },
+    {
+      "word": "Süden",
+      "display": "der Süden",
+      "part_of_speech": "noun",
+      "english": "south",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Süden",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "München liegt im Süden.",
+          "en": "Munich is in the south."
+        },
+        {
+          "de": "Im Süden ist es warm.",
+          "en": "It's warm in the south."
+        },
+        {
+          "de": "Wir fahren in den Süden.",
+          "en": "We're going south."
+        }
+      ],
+      "emoji": "⬇️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Süden"
+    },
+    {
+      "word": "Tasche",
+      "display": "die Tasche",
+      "part_of_speech": "noun",
+      "english": "bag; pocket",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        100
+      ],
+      "tts_text": "die Tasche",
+      "image_search": "handbag",
+      "examples": [
+        {
+          "de": "Die Tasche ist schwer.",
+          "en": "The bag is heavy."
+        },
+        {
+          "de": "Das Geld ist in der Tasche.",
+          "en": "The money is in the bag."
+        },
+        {
+          "de": "Wo ist meine Tasche?",
+          "en": "Where's my bag?"
+        }
+      ],
+      "emoji": "👝",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Taschen",
+      "source_text": "e Tasche,-n"
+    },
+    {
+      "word": "Teil",
+      "display": "der Teil",
+      "part_of_speech": "noun",
+      "english": "part",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98,
+        102
+      ],
+      "tts_text": "der Teil",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ein Teil der Stadt ist alt.",
+          "en": "Part of the town is old."
+        },
+        {
+          "de": "Der erste Teil ist interessant.",
+          "en": "The first part is interesting."
+        },
+        {
+          "de": "Das Auto hat viele Teile.",
+          "en": "The car has lots of parts."
+        }
+      ],
+      "emoji": "🍕",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Teile",
+      "source_text": "r Teil,-e"
+    },
+    {
+      "word": "Tor",
+      "display": "das Tor",
+      "part_of_speech": "noun",
+      "english": "gate",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        98,
+        99,
+        102
+      ],
+      "tts_text": "das Tor",
+      "image_search": "Brandenburg Gate",
+      "examples": [
+        {
+          "de": "Das Brandenburger Tor ist in Berlin.",
+          "en": "The Brandenburg Gate is in Berlin."
+        },
+        {
+          "de": "Das Tor ist offen.",
+          "en": "The gate is open."
+        },
+        {
+          "de": "Wir treffen uns am Tor.",
+          "en": "We're meeting at the gate."
+        }
+      ],
+      "emoji": "⛩️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Tore",
+      "source_text": "s Tor,-e"
+    },
+    {
+      "word": "Universität",
+      "display": "die Universität",
+      "part_of_speech": "noun",
+      "english": "university",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102,
+        103
+      ],
+      "tts_text": "die Universität",
+      "image_search": "university",
+      "examples": [
+        {
+          "de": "Sie studiert an der Universität.",
+          "en": "She studies at university."
+        },
+        {
+          "de": "Die Universität ist sehr alt.",
+          "en": "The university is very old."
+        },
+        {
+          "de": "Er arbeitet an der Universität.",
+          "en": "He works at the university."
+        }
+      ],
+      "emoji": "🎓",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Universitäten",
+      "source_text": "e Universität,-en"
+    },
+    {
+      "word": "Wahl",
+      "display": "die Wahl",
+      "part_of_speech": "noun",
+      "english": "choice; election",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "die Wahl",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Du hast die Wahl.",
+          "en": "The choice is yours."
+        },
+        {
+          "de": "Wir haben keine Wahl.",
+          "en": "We have no choice."
+        },
+        {
+          "de": "Morgen ist Wahl.",
+          "en": "Tomorrow is election day."
+        }
+      ],
+      "emoji": "🗳️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wahlen",
+      "source_text": "e Wahl,-en",
+      "review_note": "'Wahl' can mean 'choice' or 'election'. Check page 101 for the meaning used."
+    },
+    {
+      "word": "Weg",
+      "display": "der Weg",
+      "part_of_speech": "noun",
+      "english": "way; path",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97,
+        101
+      ],
+      "tts_text": "der Weg",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ist das der richtige Weg?",
+          "en": "Is this the right way?"
+        },
+        {
+          "de": "Der Weg ist lang.",
+          "en": "The way is long."
+        },
+        {
+          "de": "Können Sie mir den Weg zeigen?",
+          "en": "Can you show me the way?"
+        }
+      ],
+      "emoji": "🥾",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wege",
+      "source_text": "r Weg,-e"
+    },
+    {
+      "word": "Westen",
+      "display": "der Westen",
+      "part_of_speech": "noun",
+      "english": "west",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "der Westen",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Köln liegt im Westen.",
+          "en": "Cologne is in the west."
+        },
+        {
+          "de": "Die Sonne geht im Westen unter.",
+          "en": "The sun sets in the west."
+        },
+        {
+          "de": "Wir fahren nach Westen.",
+          "en": "We're driving west."
+        }
+      ],
+      "emoji": "⬅️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Westen"
+    },
+    {
+      "word": "Zentrum",
+      "display": "das Zentrum",
+      "part_of_speech": "noun",
+      "english": "centre; city centre",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101,
+        102
+      ],
+      "tts_text": "das Zentrum",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Hotel liegt im Zentrum.",
+          "en": "The hotel is in the centre."
+        },
+        {
+          "de": "Wie komme ich ins Zentrum?",
+          "en": "How do I get to the centre?"
+        },
+        {
+          "de": "Im Zentrum gibt es viele Geschäfte.",
+          "en": "There are lots of shops in the centre."
+        }
+      ],
+      "emoji": "🔵",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Zentren",
+      "source_text": "s Zentrum, Zentren"
+    },
+    {
+      "word": "arbeitslos",
+      "display": "arbeitslos",
+      "part_of_speech": "adjective",
+      "english": "unemployed",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "arbeitslos",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist arbeitslos.",
+          "en": "He's unemployed."
+        },
+        {
+          "de": "Viele Menschen sind arbeitslos.",
+          "en": "Many people are unemployed."
+        },
+        {
+          "de": "Seit einem Jahr bin ich arbeitslos.",
+          "en": "I've been unemployed for a year."
+        }
+      ],
+      "emoji": "😞"
+    },
+    {
+      "word": "berühmt",
+      "display": "berühmt",
+      "part_of_speech": "adjective",
+      "english": "famous",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "berühmt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Tor ist sehr berühmt.",
+          "en": "The gate is very famous."
+        },
+        {
+          "de": "Er ist ein berühmter Künstler.",
+          "en": "He's a famous artist."
+        },
+        {
+          "de": "Berlin ist berühmt für seine Museen.",
+          "en": "Berlin is famous for its museums."
+        }
+      ],
+      "emoji": "🌟"
+    },
+    {
+      "word": "bunt",
+      "display": "bunt",
+      "part_of_speech": "adjective",
+      "english": "colourful",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "bunt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Bild ist sehr bunt.",
+          "en": "The picture is very colourful."
+        },
+        {
+          "de": "Sie trägt ein buntes Kleid.",
+          "en": "She's wearing a colourful dress."
+        },
+        {
+          "de": "Die Mauer ist bunt.",
+          "en": "The wall is colourful."
+        }
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "word": "deutsch",
+      "display": "deutsch",
+      "part_of_speech": "adjective",
+      "english": "German",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "deutsch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich lese eine deutsche Zeitung.",
+          "en": "I'm reading a German newspaper."
+        },
+        {
+          "de": "Das ist ein deutsches Auto.",
+          "en": "That's a German car."
+        },
+        {
+          "de": "Die deutsche Sprache ist schön.",
+          "en": "The German language is beautiful."
+        }
+      ],
+      "emoji": "🇩🇪"
+    },
+    {
+      "word": "früher",
+      "display": "früher",
+      "part_of_speech": "adjective",
+      "english": "earlier; former; in the past",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "früher",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Früher war hier eine Mauer.",
+          "en": "There used to be a wall here."
+        },
+        {
+          "de": "Er ist mein früherer Chef.",
+          "en": "He's my former boss."
+        },
+        {
+          "de": "Früher wohnte ich in Köln.",
+          "en": "I used to live in Cologne."
+        }
+      ],
+      "emoji": "⏪"
+    },
+    {
+      "word": "grau",
+      "display": "grau",
+      "part_of_speech": "adjective",
+      "english": "grey",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "grau",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Himmel ist grau.",
+          "en": "The sky is grey."
+        },
+        {
+          "de": "Das Haus ist grau.",
+          "en": "The house is grey."
+        },
+        {
+          "de": "Er hat graue Haare.",
+          "en": "He has grey hair."
+        }
+      ],
+      "emoji": "🩶"
+    },
+    {
+      "word": "sozial",
+      "display": "sozial",
+      "part_of_speech": "adjective",
+      "english": "social",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "sozial",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist ein soziales Problem.",
+          "en": "That's a social problem."
+        },
+        {
+          "de": "Sie arbeitet im sozialen Bereich.",
+          "en": "She works in the social sector."
+        },
+        {
+          "de": "Er ist sehr sozial.",
+          "en": "He's very sociable."
+        }
+      ],
+      "emoji": "🫂"
+    },
+    {
+      "word": "voll",
+      "display": "voll",
+      "part_of_speech": "adjective",
+      "english": "full",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "voll",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Bus ist voll.",
+          "en": "The bus is full."
+        },
+        {
+          "de": "Das Glas ist voll.",
+          "en": "The glass is full."
+        },
+        {
+          "de": "Das Museum ist heute sehr voll.",
+          "en": "The museum is very crowded today."
+        }
+      ],
+      "emoji": "🥛"
+    },
+    {
+      "word": "anders",
+      "display": "anders",
+      "part_of_speech": "adverb",
+      "english": "different; differently",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "anders",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Heute ist alles anders.",
+          "en": "Everything is different today."
+        },
+        {
+          "de": "Ich mache das anders.",
+          "en": "I do it differently."
+        },
+        {
+          "de": "Berlin ist anders als München.",
+          "en": "Berlin is different from Munich."
+        }
+      ],
+      "emoji": "🦓"
+    },
+    {
+      "word": "geradeaus",
+      "display": "geradeaus",
+      "part_of_speech": "adverb",
+      "english": "straight ahead",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "geradeaus",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gehen Sie geradeaus!",
+          "en": "Go straight ahead!"
+        },
+        {
+          "de": "Fahren Sie immer geradeaus.",
+          "en": "Keep driving straight on."
+        },
+        {
+          "de": "Die Post ist geradeaus.",
+          "en": "The post office is straight ahead."
+        }
+      ],
+      "emoji": "⏫"
+    },
+    {
+      "word": "links",
+      "display": "links",
+      "part_of_speech": "adverb",
+      "english": "left; on the left",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "links",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gehen Sie hier links!",
+          "en": "Turn left here!"
+        },
+        {
+          "de": "Die Bank ist links.",
+          "en": "The bank is on the left."
+        },
+        {
+          "de": "Links ist die Kirche.",
+          "en": "On the left is the church."
+        }
+      ],
+      "emoji": "👈"
+    },
+    {
+      "word": "rechts",
+      "display": "rechts",
+      "part_of_speech": "adverb",
+      "english": "right; on the right",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "rechts",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gehen Sie die zweite Straße rechts!",
+          "en": "Take the second street on the right!"
+        },
+        {
+          "de": "Das Museum ist rechts.",
+          "en": "The museum is on the right."
+        },
+        {
+          "de": "Rechts sehen Sie das Rathaus.",
+          "en": "On the right you can see the town hall."
+        }
+      ],
+      "emoji": "👉"
+    },
+    {
+      "word": "völlig",
+      "display": "völlig",
+      "part_of_speech": "adverb",
+      "english": "completely; totally",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        102
+      ],
+      "tts_text": "völlig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist völlig falsch.",
+          "en": "That's completely wrong."
+        },
+        {
+          "de": "Ich bin völlig müde.",
+          "en": "I'm totally exhausted."
+        },
+        {
+          "de": "Die Stadt ist völlig anders.",
+          "en": "The town is completely different."
+        }
+      ],
+      "emoji": "🌕"
+    },
+    {
+      "word": "weiter",
+      "display": "weiter",
+      "part_of_speech": "adverb",
+      "english": "further; on",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "weiter",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gehen Sie geradeaus weiter!",
+          "en": "Carry straight on!"
+        },
+        {
+          "de": "Wie geht es weiter?",
+          "en": "What happens next?"
+        },
+        {
+          "de": "Wir fahren weiter nach Hamburg.",
+          "en": "We're driving on to Hamburg."
+        }
+      ],
+      "emoji": "🏃‍♀️"
+    },
+    {
+      "word": "Europa",
+      "display": "Europa",
+      "part_of_speech": "noun",
+      "english": "Europe",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "Europa",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Berlin liegt in Europa.",
+          "en": "Berlin is in Europe."
+        },
+        {
+          "de": "Wir reisen durch Europa.",
+          "en": "We're travelling around Europe."
+        },
+        {
+          "de": "Europa ist nicht sehr groß.",
+          "en": "Europe isn't very big."
+        }
+      ],
+      "emoji": "🇪🇺",
+      "source_text": "(s) Europa"
+    },
+    {
+      "word": "bis zu",
+      "display": "bis zu",
+      "part_of_speech": "preposition",
+      "english": "up to; as far as",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        97
+      ],
+      "tts_text": "bis zu",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gehen Sie bis zur Kirche!",
+          "en": "Go as far as the church!"
+        },
+        {
+          "de": "Fahren Sie bis zum Bahnhof!",
+          "en": "Drive up to the station!"
+        },
+        {
+          "de": "Bis zu zehn Personen dürfen mitkommen.",
+          "en": "Up to ten people can come along."
+        }
+      ],
+      "emoji": "🚩"
+    },
+    {
+      "word": "so...wie...",
+      "display": "so ... wie ...",
+      "part_of_speech": "conjunction",
+      "english": "as ... as ...",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        103
+      ],
+      "tts_text": "so ... wie",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist so groß wie sein Vater.",
+          "en": "He's as tall as his father."
+        },
+        {
+          "de": "Berlin ist nicht so teuer wie München.",
+          "en": "Berlin isn't as expensive as Munich."
+        },
+        {
+          "de": "Komm so schnell wie möglich!",
+          "en": "Come as quickly as possible!"
+        }
+      ],
+      "emoji": "〰️"
+    },
+    {
+      "word": "über...nach...",
+      "display": "über ... nach ...",
+      "part_of_speech": "preposition",
+      "english": "via ... to ...",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "über ... nach",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir fahren über Köln nach Berlin.",
+          "en": "We're travelling via Cologne to Berlin."
+        },
+        {
+          "de": "Der Zug fährt über Hannover nach Hamburg.",
+          "en": "The train goes via Hanover to Hamburg."
+        },
+        {
+          "de": "Fliegst du über Frankfurt nach Rom?",
+          "en": "Are you flying to Rome via Frankfurt?"
+        }
+      ],
+      "emoji": "🔃"
+    },
+    {
+      "word": "von...nach...",
+      "display": "von ... nach ...",
+      "part_of_speech": "preposition",
+      "english": "from ... to ...",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        101
+      ],
+      "tts_text": "von ... nach",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Zug fährt von Berlin nach Hamburg.",
+          "en": "The train goes from Berlin to Hamburg."
+        },
+        {
+          "de": "Wir fliegen von München nach Rom.",
+          "en": "We're flying from Munich to Rome."
+        },
+        {
+          "de": "Wie lange dauert die Fahrt von Köln nach Bonn?",
+          "en": "How long is the journey from Cologne to Bonn?"
+        }
+      ],
+      "emoji": "🚀"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "zum Schluss",
+      "english": "finally; at the end",
+      "cefr": "A1",
+      "lesson": 8,
+      "references": [
+        99
+      ],
+      "tts_text": "zum Schluss",
+      "example": "Zum Schluss gehen wir ins Museum."
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Präpositionen",
+      "english_topic": "Prepositions",
+      "section_reference": "§15–18",
+      "forms": {
+        "an": {
+          "Wo?": {
+            "masculine": "am Turm",
+            "feminine": "an der Tür",
+            "neuter": "am Fenster"
+          },
+          "Wohin?": {
+            "masculine": "an den Turm",
+            "feminine": "an die Tür",
+            "neuter": "ans Fenster"
+          }
+        },
+        "auf": {
+          "Wo?": {
+            "masculine": "auf dem Bahnhof",
+            "feminine": "auf der Straße",
+            "neuter": "auf dem Rathaus"
+          },
+          "Wohin?": {
+            "masculine": "auf den Bahnhof",
+            "feminine": "auf die Straße",
+            "neuter": "auf das Rathaus"
+          }
+        },
+        "aus": {
+          "Woher?": {
+            "masculine": "aus dem Garten",
+            "feminine": "aus der Schweiz",
+            "neuter": "aus dem Haus"
+          }
+        },
+        "bei": {
+          "Wo?": {
+            "masculine": "beim Arzt",
+            "feminine": "bei der Arbeit",
+            "neuter": "beim Essen"
+          }
+        },
+        "für": {
+          "Wofür?": {
+            "masculine": "für den Flur",
+            "feminine": "für die Küche",
+            "neuter": "für das Zimmer"
+          }
+        },
+        "gegen": {
+          "Wogegen?": {
+            "masculine": "gegen den Durchfall",
+            "feminine": "gegen die Erkältung",
+            "neuter": "gegen das Fieber"
+          }
+        },
+        "hinter": {
+          "Wo?": {
+            "masculine": "hinter dem Park",
+            "feminine": "hinter der Kirche",
+            "neuter": "hinter dem Tor"
+          },
+          "Wohin?": {
+            "masculine": "hinter den Park",
+            "feminine": "hinter die Kirche",
+            "neuter": "hinter das Tor"
+          }
+        },
+        "in": {
+          "Wo?": {
+            "masculine": "im Stadtpark",
+            "feminine": "in der Apotheke",
+            "neuter": "im Kino"
+          },
+          "Wohin?": {
+            "masculine": "in den Stadtpark",
+            "feminine": "in die Apotheke",
+            "neuter": "ins Kino"
+          }
+        },
+        "mit": {
+          "Mit wem?": {
+            "masculine": "mit dem Freund",
+            "feminine": "mit der Freundin",
+            "neuter": "mit dem Kind"
+          }
+        },
+        "nach": {
+          "Wann?": {
+            "masculine": "nach dem Krieg",
+            "feminine": "nach der Arbeit",
+            "neuter": "nach dem Essen"
+          }
+        },
+        "neben": {
+          "Wo?": {
+            "masculine": "neben dem Supermarkt",
+            "feminine": "neben der Post",
+            "neuter": "neben dem Kino"
+          },
+          "Wohin?": {
+            "masculine": "neben den Supermarkt",
+            "feminine": "neben die Post",
+            "neuter": "neben das Kino"
+          }
+        },
+        "ohne": {
+          "Ohne wen?": {
+            "masculine": "ohne den Freund",
+            "feminine": "ohne die Freundin",
+            "neuter": "ohne das Kind"
+          }
+        },
+        "seit": {
+          "Seit wann?": {
+            "masculine": "seit dem Besuch",
+            "feminine": "seit der Reise",
+            "neuter": "seit dem Gespräch"
+          }
+        },
+        "über": {
+          "Wo?": {
+            "masculine": "über dem Platz",
+            "feminine": "über der Stadt",
+            "neuter": "über dem Haus"
+          },
+          "Wohin?": {
+            "masculine": "über den Platz",
+            "feminine": "über die Stadt",
+            "neuter": "über das Haus"
+          }
+        },
+        "unter": {
+          "Wo?": {
+            "masculine": "unter dem Turm",
+            "feminine": "unter der Bank",
+            "neuter": "unter dem Dach"
+          },
+          "Wohin?": {
+            "masculine": "unter den Turm",
+            "feminine": "unter die Bank",
+            "neuter": "unter das Dach"
+          }
+        },
+        "von": {
+          "Von wem?": {
+            "masculine": "vom Arzt",
+            "feminine": "von der Ärztin",
+            "neuter": "vom Kind"
+          }
+        },
+        "vor": {
+          "Wo?": {
+            "masculine": "vor dem Tisch",
+            "feminine": "vor der Kirche",
+            "neuter": "vor dem Tor"
+          },
+          "Wohin?": {
+            "masculine": "vor den Tisch",
+            "feminine": "vor die Kirche",
+            "neuter": "vor das Tor"
+          }
+        },
+        "zu": {
+          "Wohin?": {
+            "masculine": "zum Arzt",
+            "feminine": "zur Schule",
+            "neuter": "zum Fenster"
+          }
+        },
+        "zwischen": {
+          "Wo?": [
+            "zwischen dem Schrank und der Kommode",
+            "zwischen der Kommode und dem Regal"
+          ],
+          "Wohin?": [
+            "zwischen den Schrank und die Kommode",
+            "zwischen die Lampe und das Regal"
+          ]
+        }
+      }
+    }
+  ]
+}
