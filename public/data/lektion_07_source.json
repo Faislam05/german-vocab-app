@@ -1,0 +1,850 @@
+{
+  "lesson": 7,
+  "title": "Lektion 7",
+  "source_pages": [
+    77,
+    78
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change",
+    "this lesson has no Funktionswörter section"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "abfahren",
+        "references": [
+          88
+        ]
+      },
+      {
+        "text": "abholen",
+        "references": [
+          86,
+          87,
+          89
+        ]
+      },
+      {
+        "text": "abstellen",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "ansehen",
+        "references": [
+          91
+        ]
+      },
+      {
+        "text": "anstellen",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "ausmachen",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "aussteigen",
+        "references": [
+          88,
+          89
+        ]
+      },
+      {
+        "text": "ausziehen",
+        "references": [
+          84,
+          90
+        ]
+      },
+      {
+        "text": "einsteigen",
+        "references": [
+          91
+        ]
+      },
+      {
+        "text": "fallen",
+        "references": [
+          82
+        ]
+      },
+      {
+        "text": "geben",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "gewinnen",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "gießen",
+        "references": [
+          81,
+          85
+        ]
+      },
+      {
+        "text": "heiraten",
+        "references": [
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "text": "kennen lernen",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "kündigen",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "lassen",
+        "references": [
+          87
+        ]
+      },
+      {
+        "text": "malen",
+        "references": [
+          81
+        ]
+      },
+      {
+        "text": "merken",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "operieren",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "parken",
+        "references": [
+          88
+        ]
+      },
+      {
+        "text": "putzen",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "rufen",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "sitzen",
+        "references": [
+          88
+        ]
+      },
+      {
+        "text": "telefonieren",
+        "references": [
+          86,
+          89
+        ]
+      },
+      {
+        "text": "überlegen",
+        "references": [
+          82
+        ]
+      },
+      {
+        "text": "vorbeikommen",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "wecken",
+        "references": [
+          86
+        ]
+      },
+      {
+        "text": "wegfahren",
+        "references": [
+          83
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Adresse",
+        "printed": "e Adresse,-n",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "April",
+        "printed": "r April",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "August",
+        "printed": "r August",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Autobahn",
+        "printed": "e Autobahn,-en",
+        "references": [
+          88
+        ]
+      },
+      {
+        "text": "Bank",
+        "printed": "e Bank,¨-e",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "Bericht",
+        "printed": "r Bericht,-e",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "Besuch",
+        "printed": "r Besuch,-e",
+        "references": [
+          82
+        ]
+      },
+      {
+        "text": "Blume",
+        "printed": "e Blume,-n",
+        "references": [
+          81,
+          85
+        ]
+      },
+      {
+        "text": "Boden",
+        "printed": "r Boden,¨",
+        "references": [
+          91
+        ]
+      },
+      {
+        "text": "Brief",
+        "printed": "r Brief,-e",
+        "references": [
+          72,
+          78
+        ]
+      },
+      {
+        "text": "Büro",
+        "printed": "s Büro,-s",
+        "references": [
+          82,
+          86
+        ]
+      },
+      {
+        "text": "Decke",
+        "printed": "e Decke,-n",
+        "references": [
+          91
+        ]
+      },
+      {
+        "text": "Dezember",
+        "printed": "r Dezember",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Fahrrad",
+        "printed": "s Fahrrad,¨-er",
+        "references": [
+          81
+        ]
+      },
+      {
+        "text": "Farbe",
+        "printed": "e Farbe,-n",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Februar",
+        "printed": "r Februar",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Freundin/Freund",
+        "printed": "e Freundin,-nen / r Freund,-e",
+        "references": [
+          42,
+          51,
+          54,
+          66,
+          75,
+          86
+        ]
+      },
+      {
+        "text": "Haltestelle",
+        "printed": "e Haltestelle,-n",
+        "references": [
+          86
+        ]
+      },
+      {
+        "text": "Handwerker",
+        "printed": "r Handwerker,-",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Heizung",
+        "printed": "e Heizung",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "Jacke",
+        "printed": "e Jacke,-n",
+        "references": [
+          89
+        ]
+      },
+      {
+        "text": "Januar",
+        "printed": "r Januar",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Juni",
+        "printed": "r Juni",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Katze",
+        "printed": "e Katze,-n",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "Kindergarten",
+        "printed": "r Kindergarten,¨",
+        "references": [
+          86
+        ]
+      },
+      {
+        "text": "Knopf",
+        "printed": "r Knopf,¨-e",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "Loch",
+        "printed": "s Loch,¨-er",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Mai",
+        "printed": "r Mai",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Maler",
+        "printed": "r Maler,-",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Mann",
+        "printed": "r Mann,¨-er",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "März",
+        "printed": "r März",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Möglichkeit",
+        "printed": "e Möglichkeit,-en",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "November",
+        "printed": "r November",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Oktober",
+        "printed": "r Oktober",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Parkplatz",
+        "printed": "r Parkplatz,¨-e",
+        "references": [
+          88,
+          89
+        ]
+      },
+      {
+        "text": "Pech",
+        "printed": "s Pech",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Polizei",
+        "printed": "e Polizei",
+        "references": [
+          89,
+          91
+        ]
+      },
+      {
+        "text": "Polizistin/Polizist",
+        "printed": "e Polizistin,-nen / r Polizist,-en",
+        "references": [
+          84,
+          89
+        ]
+      },
+      {
+        "text": "Prüfung",
+        "printed": "e Prüfung,-en",
+        "references": [
+          82,
+          83
+        ]
+      },
+      {
+        "text": "Reise",
+        "printed": "e Reise,-n",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "Sache",
+        "printed": "e Sache,-n",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "Schule",
+        "printed": "e Schule,-n",
+        "references": [
+          87
+        ]
+      },
+      {
+        "text": "September",
+        "printed": "r September",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "Stadt",
+        "printed": "e Stadt,¨-e",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Supermarkt",
+        "printed": "r Supermarkt,¨-e",
+        "references": [
+          86
+        ]
+      },
+      {
+        "text": "Theater",
+        "printed": "s Theater,-",
+        "references": [
+          81
+        ]
+      },
+      {
+        "text": "Treppe",
+        "printed": "e Treppe,-n",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "Tür",
+        "printed": "e Tür,-en",
+        "references": [
+          90,
+          91
+        ]
+      },
+      {
+        "text": "Unfall",
+        "printed": "r Unfall,¨-e",
+        "references": [
+          83,
+          84
+        ]
+      },
+      {
+        "text": "Vater",
+        "printed": "r Vater,¨",
+        "references": [
+          83,
+          85
+        ]
+      },
+      {
+        "text": "Wand",
+        "printed": "e Wand,¨-e",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "Welt",
+        "printed": "e Welt",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "Zettel",
+        "printed": "r Zettel,-",
+        "references": [
+          41,
+          87,
+          91
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "falsch",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "schrecklich",
+        "references": [
+          84
+        ]
+      },
+      {
+        "text": "still",
+        "references": [
+          88
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "allein",
+        "references": [
+          87,
+          88,
+          89
+        ]
+      },
+      {
+        "text": "auf einmal",
+        "references": [
+          88,
+          89
+        ]
+      },
+      {
+        "text": "außerdem",
+        "references": [
+          82
+        ]
+      },
+      {
+        "text": "diesmal",
+        "references": [
+          90
+        ]
+      },
+      {
+        "text": "einfach",
+        "references": [
+          88
+        ]
+      },
+      {
+        "text": "gerade",
+        "references": [
+          82
+        ]
+      },
+      {
+        "text": "gestern",
+        "references": [
+          90,
+          92
+        ]
+      },
+      {
+        "text": "letzt-",
+        "references": [
+          83
+        ]
+      },
+      {
+        "text": "selbstverständlich",
+        "references": [
+          85
+        ]
+      },
+      {
+        "text": "wieder",
+        "references": [
+          84,
+          87,
+          90
+        ]
+      },
+      {
+        "text": "wohl",
+        "references": [
+          84
+        ]
+      }
+    ],
+    "function_words": []
+  },
+  "expressions": [
+    {
+      "text": "Besuch haben",
+      "references": [
+        83
+      ]
+    },
+    {
+      "text": "Bis bald!",
+      "references": [
+        90
+      ]
+    },
+    {
+      "text": "da sein",
+      "references": [
+        88
+      ]
+    },
+    {
+      "text": "ein paar",
+      "references": [
+        84
+      ]
+    },
+    {
+      "text": "Grüß dich!",
+      "references": [
+        83
+      ]
+    },
+    {
+      "text": "Klar!",
+      "references": [
+        85
+      ]
+    },
+    {
+      "text": "nach Hause",
+      "references": [
+        86,
+        90
+      ]
+    },
+    {
+      "text": "verabredet sein",
+      "references": [
+        83
+      ]
+    },
+    {
+      "text": "weg sein",
+      "references": [
+        88
+      ]
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Perfekt: Partizip bei trennbaren Verbzusätzen",
+      "english_topic": "Present perfect: participles of separable verbs",
+      "section_reference": "§30, §36",
+      "forms": {
+        "an": "hat angefangen",
+        "auf": "hat aufgehängt",
+        "aus": "hat ausgegeben",
+        "ein": "hat eingekauft",
+        "fern": "hat ferngesehen",
+        "her": "hat hergestellt",
+        "hin": "ist hingefallen",
+        "mit": "hat mitgebracht",
+        "statt": "hat stattgefunden",
+        "um": "ist umgezogen",
+        "vor": "hat vorgehabt",
+        "zu": "hat zugehört"
+      }
+    },
+    {
+      "topic": "Perfekt: Partizip ohne „ge“",
+      "english_topic": "Present perfect: participles without 'ge-'",
+      "section_reference": "§30",
+      "forms": {
+        "be-": [
+          "bekommen – hat bekommen",
+          "beschreiben – hat beschrieben",
+          "betreiben – hat betrieben"
+        ],
+        "ent-": [
+          "entscheiden – hat entschieden"
+        ],
+        "er-": [
+          "erkennen – hat erkannt",
+          "erzählen – hat erzählt",
+          "erziehen – hat erzogen"
+        ],
+        "ver-": [
+          "verbieten – hat verboten",
+          "vergessen – hat vergessen",
+          "vergleichen – hat verglichen",
+          "verstehen – hat verstanden"
+        ],
+        "-ieren": [
+          "operieren – hat operiert",
+          "passieren – ist passiert"
+        ]
+      }
+    },
+    {
+      "topic": "Präteritum: „haben“ und „sein“",
+      "english_topic": "Simple past of 'haben' and 'sein'",
+      "section_reference": "",
+      "forms": {
+        "haben": {
+          "ich": "hatte",
+          "du": "hattest",
+          "Sie": "hatten",
+          "er/sie/es": "hatte",
+          "wir": "hatten",
+          "ihr": "hattet",
+          "sie": "hatten"
+        },
+        "sein": {
+          "ich": "war",
+          "du": "warst",
+          "Sie": "waren",
+          "er/sie/es": "war",
+          "wir": "waren",
+          "ihr": "wart",
+          "sie": "waren"
+        }
+      }
+    },
+    {
+      "topic": "Wohin?",
+      "english_topic": "Where to?",
+      "section_reference": "§2, §16a, §45",
+      "examples": [
+        "Wohin gehst du? Wohin fährst du?",
+        "In den Supermarkt.",
+        "In den Kindergarten.",
+        "In die Schule.",
+        "Ins Büro.",
+        "Ins Bett.",
+        "Zum Arzt.",
+        "Zum Kiosk.",
+        "Zur Haltestelle.",
+        "Zur Telefonzelle.",
+        "Nach Hause.",
+        "Nach Lenggries."
+      ]
+    },
+    {
+      "topic": "Personalpronomen im Akkusativ",
+      "english_topic": "Personal pronouns in the accusative",
+      "section_reference": "§11, §41",
+      "examples": [
+        "Jens schläft noch. Man muss ihn wecken.",
+        "Anna ist müde. Man muss sie ins Bett bringen.",
+        "Das Zimmer ist schön. Jemand hat es aufgeräumt.",
+        "Die Schuhe sind sauber. Wer hat sie geputzt?"
+      ]
+    }
+  ]
+}

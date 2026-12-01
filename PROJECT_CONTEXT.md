@@ -77,6 +77,9 @@ Current lessons:
 | Lektion 4 | `lektion_04_enriched_with_emojis.json` | 135 | 41–42 |
 | Lektion 5 | `lektion_05_enriched_with_emojis.json` | 120 | 54–55 |
 | Lektion 6 | `lektion_06_enriched_with_emojis.json` | 110 | 66–67 |
+| Lektion 7 | `lektion_07_enriched_with_emojis.json` | 97 | 77–78 |
+
+**Same spelling, different word:** `word` is only an internal id (progress is saved under it; the card shows `display`). If a new lesson has a word with the same spelling but a different meaning, give it its own id, e.g. `"word": "Bank (bench)"` with `"display": "die Bank"` (Lektion 7), so it doesn't share progress with *die Bank* (bank) from Lektion 4. A word that really is the same (same meaning) is left out of the new lesson instead.
 
 Each lesson also has a `lektion_XX_source.json` with exactly what is printed in the book (words, page references, article codes, expressions and grammar tables). The app does not read the source files; they are kept so the enriched files can be rebuilt or checked. (`lektion_01_enriched.json` is an older Lektion 1 version that is not used.)
 

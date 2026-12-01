@@ -1,0 +1,3189 @@
+{
+  "schema_version": 1,
+  "lesson": 7,
+  "title": "Lektion 7",
+  "source_pages": [
+    77,
+    78
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 7 pages (77-78) and enriched for app use.",
+    "'r Zettel' (Lektion 3) is listed again but already exists, so it is left out here (kept in the source file).",
+    "'e Bank,¨-e' (bench) is a different word from 'die Bank' (bank) in Lektion 4; its internal id is 'Bank (bench)'.",
+    "'letzt-' (listed under Adverbien) is shown as 'letzte' and labelled adjective.",
+    "'kennen lernen' is the book's spelling; today it is usually written 'kennenlernen'.",
+    "Paired nouns (Freundin/Freund, Polizistin/Polizist) are separate cards, as in earlier lessons.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "abfahren",
+      "display": "abfahren",
+      "part_of_speech": "verb",
+      "english": "to leave; to depart",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "abfahren",
+      "image_search": "to leave",
+      "examples": [
+        {
+          "de": "Der Zug fährt um acht Uhr ab.",
+          "en": "The train leaves at eight o'clock."
+        },
+        {
+          "de": "Wann fahrt ihr ab?",
+          "en": "When are you leaving?"
+        },
+        {
+          "de": "Der Bus ist schon abgefahren.",
+          "en": "The bus has already left."
+        }
+      ],
+      "emoji": "🚆"
+    },
+    {
+      "word": "abholen",
+      "display": "abholen",
+      "part_of_speech": "verb",
+      "english": "to pick up; to collect",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86,
+        87,
+        89
+      ],
+      "tts_text": "abholen",
+      "image_search": "to pick up",
+      "examples": [
+        {
+          "de": "Ich hole dich am Bahnhof ab.",
+          "en": "I'll pick you up at the station."
+        },
+        {
+          "de": "Wer holt die Kinder ab?",
+          "en": "Who's picking up the children?"
+        },
+        {
+          "de": "Kannst du mich abholen?",
+          "en": "Can you pick me up?"
+        }
+      ],
+      "emoji": "🚘"
+    },
+    {
+      "word": "abstellen",
+      "display": "abstellen",
+      "part_of_speech": "verb",
+      "english": "to turn off; to put down",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "abstellen",
+      "image_search": "to turn off",
+      "examples": [
+        {
+          "de": "Stell bitte das Radio ab!",
+          "en": "Please turn off the radio!"
+        },
+        {
+          "de": "Ich stelle die Heizung ab.",
+          "en": "I'm turning off the heating."
+        },
+        {
+          "de": "Wo kann ich das Fahrrad abstellen?",
+          "en": "Where can I leave the bike?"
+        }
+      ],
+      "emoji": "🔌",
+      "review_note": "'abstellen' can mean 'to turn off' or 'to put down / park'. Page 85 is next to anstellen, ausmachen and Heizung, so 'turn off' comes first. Check page 85."
+    },
+    {
+      "word": "ansehen",
+      "display": "ansehen",
+      "part_of_speech": "verb",
+      "english": "to look at; to watch",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        91
+      ],
+      "tts_text": "ansehen",
+      "image_search": "to look at",
+      "examples": [
+        {
+          "de": "Sieh mal das Bild an!",
+          "en": "Look at the picture!"
+        },
+        {
+          "de": "Wir sehen uns einen Film an.",
+          "en": "We're watching a film."
+        },
+        {
+          "de": "Er sieht mich an.",
+          "en": "He looks at me."
+        }
+      ],
+      "emoji": "🔭"
+    },
+    {
+      "word": "anstellen",
+      "display": "anstellen",
+      "part_of_speech": "verb",
+      "english": "to turn on; to switch on",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "anstellen",
+      "image_search": "to turn on",
+      "examples": [
+        {
+          "de": "Stell bitte die Heizung an!",
+          "en": "Please turn on the heating!"
+        },
+        {
+          "de": "Ich stelle das Radio an.",
+          "en": "I'm turning on the radio."
+        },
+        {
+          "de": "Kannst du den Fernseher anstellen?",
+          "en": "Can you switch on the TV?"
+        }
+      ],
+      "emoji": "🔛"
+    },
+    {
+      "word": "ausmachen",
+      "display": "ausmachen",
+      "part_of_speech": "verb",
+      "english": "to turn off; to switch off",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "ausmachen",
+      "image_search": "to turn off",
+      "examples": [
+        {
+          "de": "Mach bitte das Licht aus!",
+          "en": "Please turn off the light!"
+        },
+        {
+          "de": "Ich mache den Fernseher aus.",
+          "en": "I'm switching off the TV."
+        },
+        {
+          "de": "Hast du die Heizung ausgemacht?",
+          "en": "Did you turn off the heating?"
+        }
+      ],
+      "emoji": "📴"
+    },
+    {
+      "word": "aussteigen",
+      "display": "aussteigen",
+      "part_of_speech": "verb",
+      "english": "to get off; to get out",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88,
+        89
+      ],
+      "tts_text": "aussteigen",
+      "image_search": "to get off",
+      "examples": [
+        {
+          "de": "Wir steigen am Bahnhof aus.",
+          "en": "We get off at the station."
+        },
+        {
+          "de": "Wo muss ich aussteigen?",
+          "en": "Where do I have to get off?"
+        },
+        {
+          "de": "Steig bitte hier aus!",
+          "en": "Please get out here!"
+        }
+      ],
+      "emoji": "⬇️"
+    },
+    {
+      "word": "ausziehen",
+      "display": "ausziehen",
+      "part_of_speech": "verb",
+      "english": "to move out; to take off (clothes)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84,
+        90
+      ],
+      "tts_text": "ausziehen",
+      "image_search": "to move out",
+      "examples": [
+        {
+          "de": "Wir ziehen aus der Wohnung aus.",
+          "en": "We're moving out of the flat."
+        },
+        {
+          "de": "Zieh die Jacke aus!",
+          "en": "Take off your jacket!"
+        },
+        {
+          "de": "Er zieht nächste Woche aus.",
+          "en": "He's moving out next week."
+        }
+      ],
+      "emoji": "🧳"
+    },
+    {
+      "word": "einsteigen",
+      "display": "einsteigen",
+      "part_of_speech": "verb",
+      "english": "to get on; to get in",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        91
+      ],
+      "tts_text": "einsteigen",
+      "image_search": "to get on",
+      "examples": [
+        {
+          "de": "Bitte einsteigen!",
+          "en": "All aboard, please!"
+        },
+        {
+          "de": "Wir steigen in den Bus ein.",
+          "en": "We get on the bus."
+        },
+        {
+          "de": "Steig schnell ein!",
+          "en": "Get in quickly!"
+        }
+      ],
+      "emoji": "🚋"
+    },
+    {
+      "word": "fallen",
+      "display": "fallen",
+      "part_of_speech": "verb",
+      "english": "to fall; to drop",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82
+      ],
+      "tts_text": "fallen",
+      "image_search": "to fall",
+      "examples": [
+        {
+          "de": "Das Glas fällt auf den Boden.",
+          "en": "The glass falls on the floor."
+        },
+        {
+          "de": "Der Brief ist auf den Boden gefallen.",
+          "en": "The letter fell on the floor."
+        },
+        {
+          "de": "Pass auf, du fällst!",
+          "en": "Careful, you'll fall!"
+        }
+      ],
+      "emoji": "🍂"
+    },
+    {
+      "word": "geben",
+      "display": "geben",
+      "part_of_speech": "verb",
+      "english": "to give",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "geben",
+      "image_search": "to give",
+      "examples": [
+        {
+          "de": "Gib mir bitte den Zettel!",
+          "en": "Please give me the note!"
+        },
+        {
+          "de": "Ich gebe dir meine Adresse.",
+          "en": "I'll give you my address."
+        },
+        {
+          "de": "Was gibt es heute?",
+          "en": "What is there today?"
+        }
+      ],
+      "emoji": "💝"
+    },
+    {
+      "word": "gewinnen",
+      "display": "gewinnen",
+      "part_of_speech": "verb",
+      "english": "to win",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "gewinnen",
+      "image_search": "to win",
+      "examples": [
+        {
+          "de": "Wer gewinnt das Spiel?",
+          "en": "Who's winning the game?"
+        },
+        {
+          "de": "Ich gewinne nie.",
+          "en": "I never win."
+        },
+        {
+          "de": "Unsere Mannschaft hat gewonnen.",
+          "en": "Our team has won."
+        }
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "word": "gießen",
+      "display": "gießen",
+      "part_of_speech": "verb",
+      "english": "to water; to pour",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        81,
+        85
+      ],
+      "tts_text": "gießen",
+      "image_search": "to water",
+      "examples": [
+        {
+          "de": "Ich gieße die Blumen.",
+          "en": "I'm watering the flowers."
+        },
+        {
+          "de": "Gießt du bitte die Pflanzen?",
+          "en": "Will you water the plants, please?"
+        },
+        {
+          "de": "Er gießt Kaffee in die Tasse.",
+          "en": "He pours coffee into the cup."
+        }
+      ],
+      "emoji": "🪣"
+    },
+    {
+      "word": "heiraten",
+      "display": "heiraten",
+      "part_of_speech": "verb",
+      "english": "to marry; to get married",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82,
+        83,
+        84
+      ],
+      "tts_text": "heiraten",
+      "image_search": "to marry",
+      "examples": [
+        {
+          "de": "Wir heiraten im Mai.",
+          "en": "We're getting married in May."
+        },
+        {
+          "de": "Sie heiratet einen Arzt.",
+          "en": "She's marrying a doctor."
+        },
+        {
+          "de": "Wann heiratet ihr?",
+          "en": "When are you getting married?"
+        }
+      ],
+      "emoji": "💍"
+    },
+    {
+      "word": "kennen lernen",
+      "display": "kennen lernen",
+      "part_of_speech": "verb",
+      "english": "to get to know; to meet",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "kennen lernen",
+      "image_search": "to get to know",
+      "examples": [
+        {
+          "de": "Ich möchte dich kennen lernen.",
+          "en": "I'd like to get to know you."
+        },
+        {
+          "de": "Wir haben uns im Urlaub kennen gelernt.",
+          "en": "We met on holiday."
+        },
+        {
+          "de": "Freut mich, Sie kennen zu lernen.",
+          "en": "Nice to meet you."
+        }
+      ],
+      "emoji": "🤗"
+    },
+    {
+      "word": "kündigen",
+      "display": "kündigen",
+      "part_of_speech": "verb",
+      "english": "to give notice; to cancel; to quit",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "kündigen",
+      "image_search": "to give notice",
+      "examples": [
+        {
+          "de": "Ich kündige meine Wohnung.",
+          "en": "I'm giving notice on my flat."
+        },
+        {
+          "de": "Er kündigt seine Arbeit.",
+          "en": "He's quitting his job."
+        },
+        {
+          "de": "Der Vermieter kündigt uns.",
+          "en": "The landlord is giving us notice."
+        }
+      ],
+      "emoji": "📤"
+    },
+    {
+      "word": "lassen",
+      "display": "lassen",
+      "part_of_speech": "verb",
+      "english": "to let; to leave",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        87
+      ],
+      "tts_text": "lassen",
+      "image_search": "to let",
+      "examples": [
+        {
+          "de": "Lass mich in Ruhe!",
+          "en": "Leave me alone!"
+        },
+        {
+          "de": "Ich lasse das Auto zu Hause.",
+          "en": "I'm leaving the car at home."
+        },
+        {
+          "de": "Lass uns gehen!",
+          "en": "Let's go!"
+        }
+      ],
+      "emoji": "🕊️"
+    },
+    {
+      "word": "malen",
+      "display": "malen",
+      "part_of_speech": "verb",
+      "english": "to paint",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        81
+      ],
+      "tts_text": "malen",
+      "image_search": "to paint",
+      "examples": [
+        {
+          "de": "Das Kind malt ein Bild.",
+          "en": "The child is painting a picture."
+        },
+        {
+          "de": "Ich male gern.",
+          "en": "I like painting."
+        },
+        {
+          "de": "Wir malen die Wand blau.",
+          "en": "We're painting the wall blue."
+        }
+      ],
+      "emoji": "🖌️"
+    },
+    {
+      "word": "merken",
+      "display": "merken",
+      "part_of_speech": "verb",
+      "english": "to notice; to remember",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "merken",
+      "image_search": "to notice",
+      "examples": [
+        {
+          "de": "Das merke ich mir.",
+          "en": "I'll remember that."
+        },
+        {
+          "de": "Er merkt nichts.",
+          "en": "He doesn't notice anything."
+        },
+        {
+          "de": "Hast du das gemerkt?",
+          "en": "Did you notice that?"
+        }
+      ],
+      "emoji": "🧷"
+    },
+    {
+      "word": "operieren",
+      "display": "operieren",
+      "part_of_speech": "verb",
+      "english": "to operate (on)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "operieren",
+      "image_search": "to operate",
+      "examples": [
+        {
+          "de": "Der Arzt operiert das Knie.",
+          "en": "The doctor operates on the knee."
+        },
+        {
+          "de": "Sie wird morgen operiert.",
+          "en": "She's having an operation tomorrow."
+        },
+        {
+          "de": "Muss man das operieren?",
+          "en": "Does that need an operation?"
+        }
+      ],
+      "emoji": "🩻"
+    },
+    {
+      "word": "parken",
+      "display": "parken",
+      "part_of_speech": "verb",
+      "english": "to park",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "parken",
+      "image_search": "to park",
+      "examples": [
+        {
+          "de": "Hier darf man nicht parken.",
+          "en": "You're not allowed to park here."
+        },
+        {
+          "de": "Wo kann ich parken?",
+          "en": "Where can I park?"
+        },
+        {
+          "de": "Ich parke vor dem Haus.",
+          "en": "I park in front of the house."
+        }
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "word": "putzen",
+      "display": "putzen",
+      "part_of_speech": "verb",
+      "english": "to clean",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "putzen",
+      "image_search": "to clean",
+      "examples": [
+        {
+          "de": "Ich putze die Wohnung.",
+          "en": "I'm cleaning the flat."
+        },
+        {
+          "de": "Putz dir die Zähne!",
+          "en": "Brush your teeth!"
+        },
+        {
+          "de": "Wer putzt die Fenster?",
+          "en": "Who cleans the windows?"
+        }
+      ],
+      "emoji": "🧽"
+    },
+    {
+      "word": "rufen",
+      "display": "rufen",
+      "part_of_speech": "verb",
+      "english": "to call; to shout",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "rufen",
+      "image_search": "to call",
+      "examples": [
+        {
+          "de": "Ruf bitte die Polizei!",
+          "en": "Please call the police!"
+        },
+        {
+          "de": "Die Mutter ruft die Kinder.",
+          "en": "The mother calls the children."
+        },
+        {
+          "de": "Wer ruft da?",
+          "en": "Who's calling there?"
+        }
+      ],
+      "emoji": "📣"
+    },
+    {
+      "word": "sitzen",
+      "display": "sitzen",
+      "part_of_speech": "verb",
+      "english": "to sit",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "sitzen",
+      "image_search": "to sit",
+      "examples": [
+        {
+          "de": "Ich sitze im Büro.",
+          "en": "I'm sitting in the office."
+        },
+        {
+          "de": "Wo sitzt du?",
+          "en": "Where are you sitting?"
+        },
+        {
+          "de": "Die Katze sitzt auf dem Sofa.",
+          "en": "The cat is sitting on the sofa."
+        }
+      ],
+      "emoji": "💺"
+    },
+    {
+      "word": "telefonieren",
+      "display": "telefonieren",
+      "part_of_speech": "verb",
+      "english": "to talk on the phone",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86,
+        89
+      ],
+      "tts_text": "telefonieren",
+      "image_search": "to talk on the phone",
+      "examples": [
+        {
+          "de": "Ich telefoniere mit meiner Mutter.",
+          "en": "I'm on the phone with my mother."
+        },
+        {
+          "de": "Er telefoniert jeden Tag.",
+          "en": "He phones every day."
+        },
+        {
+          "de": "Darf ich kurz telefonieren?",
+          "en": "May I make a quick call?"
+        }
+      ],
+      "emoji": "📱"
+    },
+    {
+      "word": "überlegen",
+      "display": "überlegen",
+      "part_of_speech": "verb",
+      "english": "to think (about); to consider",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82
+      ],
+      "tts_text": "überlegen",
+      "image_search": "to think",
+      "examples": [
+        {
+          "de": "Ich überlege noch.",
+          "en": "I'm still thinking about it."
+        },
+        {
+          "de": "Überleg mal!",
+          "en": "Think about it!"
+        },
+        {
+          "de": "Wir überlegen, was wir machen.",
+          "en": "We're thinking about what to do."
+        }
+      ],
+      "emoji": "🤔"
+    },
+    {
+      "word": "vorbeikommen",
+      "display": "vorbeikommen",
+      "part_of_speech": "verb",
+      "english": "to come by; to drop in",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "vorbeikommen",
+      "image_search": "to come by",
+      "examples": [
+        {
+          "de": "Komm doch mal vorbei!",
+          "en": "Do drop by sometime!"
+        },
+        {
+          "de": "Ich komme morgen vorbei.",
+          "en": "I'll come by tomorrow."
+        },
+        {
+          "de": "Der Handwerker kommt um zehn vorbei.",
+          "en": "The workman is coming by at ten."
+        }
+      ],
+      "emoji": "👋"
+    },
+    {
+      "word": "wecken",
+      "display": "wecken",
+      "part_of_speech": "verb",
+      "english": "to wake (someone) up",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86
+      ],
+      "tts_text": "wecken",
+      "image_search": "to wake",
+      "examples": [
+        {
+          "de": "Weck mich bitte um sieben!",
+          "en": "Please wake me at seven!"
+        },
+        {
+          "de": "Die Mutter weckt die Kinder.",
+          "en": "The mother wakes the children."
+        },
+        {
+          "de": "Der Wecker weckt mich.",
+          "en": "The alarm clock wakes me up."
+        }
+      ],
+      "emoji": "🐓"
+    },
+    {
+      "word": "wegfahren",
+      "display": "wegfahren",
+      "part_of_speech": "verb",
+      "english": "to go away; to drive off",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "wegfahren",
+      "image_search": "to go away",
+      "examples": [
+        {
+          "de": "Wir fahren am Wochenende weg.",
+          "en": "We're going away at the weekend."
+        },
+        {
+          "de": "Das Auto fährt weg.",
+          "en": "The car drives off."
+        },
+        {
+          "de": "Fahrt ihr im Sommer weg?",
+          "en": "Are you going away in the summer?"
+        }
+      ],
+      "emoji": "💨"
+    },
+    {
+      "word": "Adresse",
+      "display": "die Adresse",
+      "part_of_speech": "noun",
+      "english": "address",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "die Adresse",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wie ist deine Adresse?",
+          "en": "What's your address?"
+        },
+        {
+          "de": "Ich schreibe die Adresse auf den Brief.",
+          "en": "I write the address on the letter."
+        },
+        {
+          "de": "Die Adresse ist falsch.",
+          "en": "The address is wrong."
+        }
+      ],
+      "emoji": "📮",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Adressen",
+      "source_text": "e Adresse,-n"
+    },
+    {
+      "word": "April",
+      "display": "der April",
+      "part_of_speech": "noun",
+      "english": "April",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der April",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im April regnet es oft.",
+          "en": "It often rains in April."
+        },
+        {
+          "de": "Mein Geburtstag ist im April.",
+          "en": "My birthday is in April."
+        },
+        {
+          "de": "Der Kurs beginnt im April.",
+          "en": "The course starts in April."
+        }
+      ],
+      "emoji": "🌦️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r April"
+    },
+    {
+      "word": "August",
+      "display": "der August",
+      "part_of_speech": "noun",
+      "english": "August",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der August",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im August machen wir Urlaub.",
+          "en": "In August we're on holiday."
+        },
+        {
+          "de": "Im August ist es heiß.",
+          "en": "It's hot in August."
+        },
+        {
+          "de": "Wir heiraten im August.",
+          "en": "We're getting married in August."
+        }
+      ],
+      "emoji": "🍉",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r August"
+    },
+    {
+      "word": "Autobahn",
+      "display": "die Autobahn",
+      "part_of_speech": "noun",
+      "english": "motorway; highway",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "die Autobahn",
+      "image_search": "motorway",
+      "examples": [
+        {
+          "de": "Wir fahren auf der Autobahn.",
+          "en": "We're driving on the motorway."
+        },
+        {
+          "de": "Auf der Autobahn ist ein Unfall.",
+          "en": "There's an accident on the motorway."
+        },
+        {
+          "de": "Die Autobahn ist voll.",
+          "en": "The motorway is busy."
+        }
+      ],
+      "emoji": "🛣️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Autobahnen",
+      "source_text": "e Autobahn,-en"
+    },
+    {
+      "word": "Bank (bench)",
+      "display": "die Bank",
+      "part_of_speech": "noun",
+      "english": "bench",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "die Bank",
+      "image_search": "park bench",
+      "examples": [
+        {
+          "de": "Wir sitzen auf einer Bank im Park.",
+          "en": "We're sitting on a bench in the park."
+        },
+        {
+          "de": "Im Garten steht eine Bank.",
+          "en": "There's a bench in the garden."
+        },
+        {
+          "de": "Die Bank ist nass.",
+          "en": "The bench is wet."
+        }
+      ],
+      "emoji": "🪑",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Bänke",
+      "source_text": "e Bank,¨-e",
+      "review_note": "'e Bank,¨-e' here is 'bench' (plural Bänke), a different word from 'die Bank' (bank, plural Banken) in Lektion 4. Its internal id is 'Bank (bench)'; the card shows 'die Bank'."
+    },
+    {
+      "word": "Bericht",
+      "display": "der Bericht",
+      "part_of_speech": "noun",
+      "english": "report",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "der Bericht",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich schreibe einen Bericht.",
+          "en": "I'm writing a report."
+        },
+        {
+          "de": "Der Bericht ist interessant.",
+          "en": "The report is interesting."
+        },
+        {
+          "de": "Die Polizei schreibt einen Bericht.",
+          "en": "The police write a report."
+        }
+      ],
+      "emoji": "🗒️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Berichte",
+      "source_text": "r Bericht,-e"
+    },
+    {
+      "word": "Besuch",
+      "display": "der Besuch",
+      "part_of_speech": "noun",
+      "english": "visit; visitors",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82
+      ],
+      "tts_text": "der Besuch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir haben Besuch.",
+          "en": "We have visitors."
+        },
+        {
+          "de": "Der Besuch bleibt drei Tage.",
+          "en": "The visitors are staying three days."
+        },
+        {
+          "de": "Danke für deinen Besuch!",
+          "en": "Thanks for your visit!"
+        }
+      ],
+      "emoji": "🙋‍♀️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Besuche",
+      "source_text": "r Besuch,-e"
+    },
+    {
+      "word": "Blume",
+      "display": "die Blume",
+      "part_of_speech": "noun",
+      "english": "flower",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        81,
+        85
+      ],
+      "tts_text": "die Blume",
+      "image_search": "flowers",
+      "examples": [
+        {
+          "de": "Ich gieße die Blumen.",
+          "en": "I'm watering the flowers."
+        },
+        {
+          "de": "Die Blumen sind schön.",
+          "en": "The flowers are beautiful."
+        },
+        {
+          "de": "Er bringt mir Blumen.",
+          "en": "He brings me flowers."
+        }
+      ],
+      "emoji": "💐",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Blumen",
+      "source_text": "e Blume,-n"
+    },
+    {
+      "word": "Boden",
+      "display": "der Boden",
+      "part_of_speech": "noun",
+      "english": "floor; ground",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        91
+      ],
+      "tts_text": "der Boden",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Buch liegt auf dem Boden.",
+          "en": "The book is lying on the floor."
+        },
+        {
+          "de": "Der Boden ist nass.",
+          "en": "The ground is wet."
+        },
+        {
+          "de": "Setz dich nicht auf den Boden!",
+          "en": "Don't sit on the floor!"
+        }
+      ],
+      "emoji": "🪵",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Böden",
+      "source_text": "r Boden,¨"
+    },
+    {
+      "word": "Brief",
+      "display": "der Brief",
+      "part_of_speech": "noun",
+      "english": "letter",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        72,
+        78
+      ],
+      "tts_text": "der Brief",
+      "image_search": "letter",
+      "examples": [
+        {
+          "de": "Ich schreibe einen Brief.",
+          "en": "I'm writing a letter."
+        },
+        {
+          "de": "Der Brief ist von meiner Mutter.",
+          "en": "The letter is from my mother."
+        },
+        {
+          "de": "Hast du meinen Brief bekommen?",
+          "en": "Did you get my letter?"
+        }
+      ],
+      "emoji": "✉️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Briefe",
+      "source_text": "r Brief,-e"
+    },
+    {
+      "word": "Büro",
+      "display": "das Büro",
+      "part_of_speech": "noun",
+      "english": "office",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82,
+        86
+      ],
+      "tts_text": "das Büro",
+      "image_search": "office",
+      "examples": [
+        {
+          "de": "Ich arbeite im Büro.",
+          "en": "I work in an office."
+        },
+        {
+          "de": "Das Büro ist im zweiten Stock.",
+          "en": "The office is on the second floor."
+        },
+        {
+          "de": "Wann gehst du ins Büro?",
+          "en": "When are you going to the office?"
+        }
+      ],
+      "emoji": "🗄️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Büros",
+      "source_text": "s Büro,-s"
+    },
+    {
+      "word": "Decke",
+      "display": "die Decke",
+      "part_of_speech": "noun",
+      "english": "blanket; ceiling",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        91
+      ],
+      "tts_text": "die Decke",
+      "image_search": "blanket",
+      "examples": [
+        {
+          "de": "Die Decke ist warm.",
+          "en": "The blanket is warm."
+        },
+        {
+          "de": "Die Lampe hängt an der Decke.",
+          "en": "The lamp hangs from the ceiling."
+        },
+        {
+          "de": "Gib mir bitte eine Decke!",
+          "en": "Please give me a blanket!"
+        }
+      ],
+      "emoji": "🛏️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Decken",
+      "source_text": "e Decke,-n"
+    },
+    {
+      "word": "Dezember",
+      "display": "der Dezember",
+      "part_of_speech": "noun",
+      "english": "December",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Dezember",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Dezember ist Weihnachten.",
+          "en": "Christmas is in December."
+        },
+        {
+          "de": "Im Dezember ist es kalt.",
+          "en": "It's cold in December."
+        },
+        {
+          "de": "Wir fahren im Dezember weg.",
+          "en": "We're going away in December."
+        }
+      ],
+      "emoji": "🎄",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Dezember"
+    },
+    {
+      "word": "Fahrrad",
+      "display": "das Fahrrad",
+      "part_of_speech": "noun",
+      "english": "bicycle; bike",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        81
+      ],
+      "tts_text": "das Fahrrad",
+      "image_search": "bicycle",
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Fahrrad.",
+          "en": "I go by bike."
+        },
+        {
+          "de": "Mein Fahrrad ist kaputt.",
+          "en": "My bike is broken."
+        },
+        {
+          "de": "Wo ist dein Fahrrad?",
+          "en": "Where's your bike?"
+        }
+      ],
+      "emoji": "🚴",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Fahrräder",
+      "source_text": "s Fahrrad,¨-er"
+    },
+    {
+      "word": "Farbe",
+      "display": "die Farbe",
+      "part_of_speech": "noun",
+      "english": "colour; paint",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "die Farbe",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Welche Farbe hat das Auto?",
+          "en": "What colour is the car?"
+        },
+        {
+          "de": "Meine Lieblingsfarbe ist Blau.",
+          "en": "My favourite colour is blue."
+        },
+        {
+          "de": "Die Farbe an der Wand ist neu.",
+          "en": "The paint on the wall is new."
+        }
+      ],
+      "emoji": "🖍️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Farben",
+      "source_text": "e Farbe,-n"
+    },
+    {
+      "word": "Februar",
+      "display": "der Februar",
+      "part_of_speech": "noun",
+      "english": "February",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Februar",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Februar ist es kalt.",
+          "en": "It's cold in February."
+        },
+        {
+          "de": "Der Februar hat 28 Tage.",
+          "en": "February has 28 days."
+        },
+        {
+          "de": "Im Februar habe ich Prüfungen.",
+          "en": "I have exams in February."
+        }
+      ],
+      "emoji": "❄️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Februar"
+    },
+    {
+      "word": "Freundin",
+      "display": "die Freundin",
+      "part_of_speech": "noun",
+      "english": "female friend; girlfriend",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        42,
+        51,
+        54,
+        66,
+        75,
+        86
+      ],
+      "tts_text": "die Freundin",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist meine Freundin.",
+          "en": "This is my friend."
+        },
+        {
+          "de": "Ich treffe meine Freundin.",
+          "en": "I'm meeting my friend."
+        },
+        {
+          "de": "Sie ist meine beste Freundin.",
+          "en": "She's my best friend."
+        }
+      ],
+      "emoji": "👭",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Freundinnen",
+      "source_text": "e Freundin,-nen / r Freund,-e"
+    },
+    {
+      "word": "Freund",
+      "display": "der Freund",
+      "part_of_speech": "noun",
+      "english": "male friend; boyfriend",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        42,
+        51,
+        54,
+        66,
+        75,
+        86
+      ],
+      "tts_text": "der Freund",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist mein Freund.",
+          "en": "This is my friend."
+        },
+        {
+          "de": "Ich habe viele Freunde.",
+          "en": "I have lots of friends."
+        },
+        {
+          "de": "Er besucht seinen Freund.",
+          "en": "He's visiting his friend."
+        }
+      ],
+      "emoji": "👬",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Freunde",
+      "source_text": "e Freundin,-nen / r Freund,-e"
+    },
+    {
+      "word": "Haltestelle",
+      "display": "die Haltestelle",
+      "part_of_speech": "noun",
+      "english": "stop (bus, tram)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86
+      ],
+      "tts_text": "die Haltestelle",
+      "image_search": "bus stop",
+      "examples": [
+        {
+          "de": "Die Haltestelle ist vor dem Haus.",
+          "en": "The stop is in front of the house."
+        },
+        {
+          "de": "Ich warte an der Haltestelle.",
+          "en": "I'm waiting at the stop."
+        },
+        {
+          "de": "Wo ist die nächste Haltestelle?",
+          "en": "Where's the next stop?"
+        }
+      ],
+      "emoji": "🚏",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Haltestellen",
+      "source_text": "e Haltestelle,-n"
+    },
+    {
+      "word": "Handwerker",
+      "display": "der Handwerker",
+      "part_of_speech": "noun",
+      "english": "tradesman; workman",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "der Handwerker",
+      "image_search": "workman",
+      "examples": [
+        {
+          "de": "Der Handwerker repariert die Heizung.",
+          "en": "The workman is fixing the heating."
+        },
+        {
+          "de": "Wir brauchen einen Handwerker.",
+          "en": "We need a tradesman."
+        },
+        {
+          "de": "Der Handwerker kommt morgen.",
+          "en": "The workman is coming tomorrow."
+        }
+      ],
+      "emoji": "🔨",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Handwerker",
+      "source_text": "r Handwerker,-"
+    },
+    {
+      "word": "Heizung",
+      "display": "die Heizung",
+      "part_of_speech": "noun",
+      "english": "heating; radiator",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "die Heizung",
+      "image_search": "radiator",
+      "examples": [
+        {
+          "de": "Die Heizung ist kaputt.",
+          "en": "The heating is broken."
+        },
+        {
+          "de": "Mach bitte die Heizung an!",
+          "en": "Please turn on the heating!"
+        },
+        {
+          "de": "Die Heizung ist zu warm.",
+          "en": "The heating is too warm."
+        }
+      ],
+      "emoji": "♨️",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Heizung"
+    },
+    {
+      "word": "Jacke",
+      "display": "die Jacke",
+      "part_of_speech": "noun",
+      "english": "jacket",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89
+      ],
+      "tts_text": "die Jacke",
+      "image_search": "jacket",
+      "examples": [
+        {
+          "de": "Zieh die Jacke an!",
+          "en": "Put your jacket on!"
+        },
+        {
+          "de": "Die Jacke ist neu.",
+          "en": "The jacket is new."
+        },
+        {
+          "de": "Wo ist meine Jacke?",
+          "en": "Where's my jacket?"
+        }
+      ],
+      "emoji": "🧥",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Jacken",
+      "source_text": "e Jacke,-n"
+    },
+    {
+      "word": "Januar",
+      "display": "der Januar",
+      "part_of_speech": "noun",
+      "english": "January",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Januar",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Januar ist es sehr kalt.",
+          "en": "It's very cold in January."
+        },
+        {
+          "de": "Der Kurs beginnt im Januar.",
+          "en": "The course starts in January."
+        },
+        {
+          "de": "Im Januar ist Neujahr.",
+          "en": "New Year is in January."
+        }
+      ],
+      "emoji": "⛄",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Januar"
+    },
+    {
+      "word": "Juni",
+      "display": "der Juni",
+      "part_of_speech": "noun",
+      "english": "June",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Juni",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Juni ist es warm.",
+          "en": "It's warm in June."
+        },
+        {
+          "de": "Wir heiraten im Juni.",
+          "en": "We're getting married in June."
+        },
+        {
+          "de": "Im Juni habe ich Urlaub.",
+          "en": "I'm on holiday in June."
+        }
+      ],
+      "emoji": "🍓",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Juni"
+    },
+    {
+      "word": "Katze",
+      "display": "die Katze",
+      "part_of_speech": "noun",
+      "english": "cat",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "die Katze",
+      "image_search": "cat",
+      "examples": [
+        {
+          "de": "Die Katze schläft.",
+          "en": "The cat is sleeping."
+        },
+        {
+          "de": "Wir haben eine Katze.",
+          "en": "We have a cat."
+        },
+        {
+          "de": "Die Katze sitzt auf dem Dach.",
+          "en": "The cat is sitting on the roof."
+        }
+      ],
+      "emoji": "🐈",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Katzen",
+      "source_text": "e Katze,-n"
+    },
+    {
+      "word": "Kindergarten",
+      "display": "der Kindergarten",
+      "part_of_speech": "noun",
+      "english": "kindergarten; nursery school",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86
+      ],
+      "tts_text": "der Kindergarten",
+      "image_search": "kindergarten",
+      "examples": [
+        {
+          "de": "Das Kind geht in den Kindergarten.",
+          "en": "The child goes to kindergarten."
+        },
+        {
+          "de": "Ich hole die Kinder vom Kindergarten ab.",
+          "en": "I pick the children up from kindergarten."
+        },
+        {
+          "de": "Der Kindergarten ist neben der Schule.",
+          "en": "The kindergarten is next to the school."
+        }
+      ],
+      "emoji": "🧸",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kindergärten",
+      "source_text": "r Kindergarten,¨"
+    },
+    {
+      "word": "Knopf",
+      "display": "der Knopf",
+      "part_of_speech": "noun",
+      "english": "button",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "der Knopf",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Drück auf den Knopf!",
+          "en": "Press the button!"
+        },
+        {
+          "de": "Der Knopf ist ab.",
+          "en": "The button has come off."
+        },
+        {
+          "de": "Die Jacke hat drei Knöpfe.",
+          "en": "The jacket has three buttons."
+        }
+      ],
+      "emoji": "🔘",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Knöpfe",
+      "source_text": "r Knopf,¨-e"
+    },
+    {
+      "word": "Loch",
+      "display": "das Loch",
+      "part_of_speech": "noun",
+      "english": "hole",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "das Loch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Wand hat ein Loch.",
+          "en": "The wall has a hole."
+        },
+        {
+          "de": "Im Pullover ist ein Loch.",
+          "en": "There's a hole in the jumper."
+        },
+        {
+          "de": "Der Handwerker macht ein Loch.",
+          "en": "The workman makes a hole."
+        }
+      ],
+      "emoji": "🕳️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Löcher",
+      "source_text": "s Loch,¨-er"
+    },
+    {
+      "word": "Mai",
+      "display": "der Mai",
+      "part_of_speech": "noun",
+      "english": "May",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Mai",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Mai ist es schön.",
+          "en": "It's nice in May."
+        },
+        {
+          "de": "Wir heiraten im Mai.",
+          "en": "We're getting married in May."
+        },
+        {
+          "de": "Mein Geburtstag ist im Mai.",
+          "en": "My birthday is in May."
+        }
+      ],
+      "emoji": "🌼",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Mai"
+    },
+    {
+      "word": "Maler",
+      "display": "der Maler",
+      "part_of_speech": "noun",
+      "english": "painter (also house painter)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "der Maler",
+      "image_search": "house painter",
+      "examples": [
+        {
+          "de": "Der Maler streicht die Wand.",
+          "en": "The painter paints the wall."
+        },
+        {
+          "de": "Wir brauchen einen Maler.",
+          "en": "We need a painter."
+        },
+        {
+          "de": "Er ist Maler von Beruf.",
+          "en": "He's a painter by trade."
+        }
+      ],
+      "emoji": "👨‍🎨",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Maler",
+      "source_text": "r Maler,-"
+    },
+    {
+      "word": "Mann",
+      "display": "der Mann",
+      "part_of_speech": "noun",
+      "english": "man; husband",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "der Mann",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Mann wartet an der Haltestelle.",
+          "en": "The man is waiting at the stop."
+        },
+        {
+          "de": "Das ist mein Mann.",
+          "en": "This is my husband."
+        },
+        {
+          "de": "Die Männer arbeiten.",
+          "en": "The men are working."
+        }
+      ],
+      "emoji": "👨",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Männer",
+      "source_text": "r Mann,¨-er"
+    },
+    {
+      "word": "März",
+      "display": "der März",
+      "part_of_speech": "noun",
+      "english": "March",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der März",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im März beginnt der Frühling.",
+          "en": "Spring begins in March."
+        },
+        {
+          "de": "Die Prüfung ist im März.",
+          "en": "The exam is in March."
+        },
+        {
+          "de": "Im März ziehen wir um.",
+          "en": "We're moving in March."
+        }
+      ],
+      "emoji": "☘️",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r März"
+    },
+    {
+      "word": "Möglichkeit",
+      "display": "die Möglichkeit",
+      "part_of_speech": "noun",
+      "english": "possibility; option",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "die Möglichkeit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Es gibt zwei Möglichkeiten.",
+          "en": "There are two options."
+        },
+        {
+          "de": "Das ist eine gute Möglichkeit.",
+          "en": "That's a good possibility."
+        },
+        {
+          "de": "Gibt es eine andere Möglichkeit?",
+          "en": "Is there another option?"
+        }
+      ],
+      "emoji": "🚦",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Möglichkeiten",
+      "source_text": "e Möglichkeit,-en"
+    },
+    {
+      "word": "November",
+      "display": "der November",
+      "part_of_speech": "noun",
+      "english": "November",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der November",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im November regnet es oft.",
+          "en": "It often rains in November."
+        },
+        {
+          "de": "Der Kurs endet im November.",
+          "en": "The course ends in November."
+        },
+        {
+          "de": "Im November ist es dunkel.",
+          "en": "It's dark in November."
+        }
+      ],
+      "emoji": "🍁",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r November"
+    },
+    {
+      "word": "Oktober",
+      "display": "der Oktober",
+      "part_of_speech": "noun",
+      "english": "October",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der Oktober",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im Oktober fahren wir weg.",
+          "en": "We're going away in October."
+        },
+        {
+          "de": "Mein Geburtstag ist im Oktober.",
+          "en": "My birthday is in October."
+        },
+        {
+          "de": "Im Oktober ist es kühl.",
+          "en": "It's cool in October."
+        }
+      ],
+      "emoji": "🎃",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Oktober"
+    },
+    {
+      "word": "Parkplatz",
+      "display": "der Parkplatz",
+      "part_of_speech": "noun",
+      "english": "car park; parking space",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88,
+        89
+      ],
+      "tts_text": "der Parkplatz",
+      "image_search": "car park",
+      "examples": [
+        {
+          "de": "Ich suche einen Parkplatz.",
+          "en": "I'm looking for a parking space."
+        },
+        {
+          "de": "Der Parkplatz ist voll.",
+          "en": "The car park is full."
+        },
+        {
+          "de": "Gibt es hier einen Parkplatz?",
+          "en": "Is there a car park here?"
+        }
+      ],
+      "emoji": "🅿️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Parkplätze",
+      "source_text": "r Parkplatz,¨-e"
+    },
+    {
+      "word": "Pech",
+      "display": "das Pech",
+      "part_of_speech": "noun",
+      "english": "bad luck",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "das Pech",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "So ein Pech!",
+          "en": "What bad luck!"
+        },
+        {
+          "de": "Wir haben Pech gehabt.",
+          "en": "We were unlucky."
+        },
+        {
+          "de": "Pech gehabt!",
+          "en": "Bad luck!"
+        }
+      ],
+      "emoji": "🐈‍⬛",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Pech"
+    },
+    {
+      "word": "Polizei",
+      "display": "die Polizei",
+      "part_of_speech": "noun",
+      "english": "police",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        89,
+        91
+      ],
+      "tts_text": "die Polizei",
+      "image_search": "police car",
+      "examples": [
+        {
+          "de": "Ruf die Polizei!",
+          "en": "Call the police!"
+        },
+        {
+          "de": "Die Polizei kommt gleich.",
+          "en": "The police are coming in a moment."
+        },
+        {
+          "de": "Die Polizei kontrolliert die Autos.",
+          "en": "The police are checking the cars."
+        }
+      ],
+      "emoji": "🚓",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Polizei"
+    },
+    {
+      "word": "Polizistin",
+      "display": "die Polizistin",
+      "part_of_speech": "noun",
+      "english": "female police officer",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84,
+        89
+      ],
+      "tts_text": "die Polizistin",
+      "image_search": "police officer",
+      "examples": [
+        {
+          "de": "Sie ist Polizistin.",
+          "en": "She's a police officer."
+        },
+        {
+          "de": "Die Polizistin hilft uns.",
+          "en": "The police officer helps us."
+        },
+        {
+          "de": "Fragen Sie die Polizistin!",
+          "en": "Ask the police officer!"
+        }
+      ],
+      "emoji": "👮‍♀️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Polizistinnen",
+      "source_text": "e Polizistin,-nen / r Polizist,-en"
+    },
+    {
+      "word": "Polizist",
+      "display": "der Polizist",
+      "part_of_speech": "noun",
+      "english": "male police officer",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84,
+        89
+      ],
+      "tts_text": "der Polizist",
+      "image_search": "police officer",
+      "examples": [
+        {
+          "de": "Er ist Polizist.",
+          "en": "He's a police officer."
+        },
+        {
+          "de": "Der Polizist schreibt einen Bericht.",
+          "en": "The police officer writes a report."
+        },
+        {
+          "de": "Der Polizist kontrolliert den Wagen.",
+          "en": "The policeman checks the car."
+        }
+      ],
+      "emoji": "👮‍♂️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Polizisten",
+      "source_text": "e Polizistin,-nen / r Polizist,-en"
+    },
+    {
+      "word": "Prüfung",
+      "display": "die Prüfung",
+      "part_of_speech": "noun",
+      "english": "exam; test",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82,
+        83
+      ],
+      "tts_text": "die Prüfung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Morgen habe ich eine Prüfung.",
+          "en": "I have an exam tomorrow."
+        },
+        {
+          "de": "Die Prüfung ist schwer.",
+          "en": "The exam is difficult."
+        },
+        {
+          "de": "Ich lerne für die Prüfung.",
+          "en": "I'm studying for the exam."
+        }
+      ],
+      "emoji": "📝",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Prüfungen",
+      "source_text": "e Prüfung,-en"
+    },
+    {
+      "word": "Reise",
+      "display": "die Reise",
+      "part_of_speech": "noun",
+      "english": "trip; journey",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "die Reise",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gute Reise!",
+          "en": "Have a good trip!"
+        },
+        {
+          "de": "Die Reise dauert zehn Stunden.",
+          "en": "The journey takes ten hours."
+        },
+        {
+          "de": "Wir machen eine Reise nach Italien.",
+          "en": "We're taking a trip to Italy."
+        }
+      ],
+      "emoji": "✈️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Reisen",
+      "source_text": "e Reise,-n"
+    },
+    {
+      "word": "Sache",
+      "display": "die Sache",
+      "part_of_speech": "noun",
+      "english": "thing; matter",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "die Sache",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Pack deine Sachen ein!",
+          "en": "Pack your things!"
+        },
+        {
+          "de": "Das ist meine Sache.",
+          "en": "That's my business."
+        },
+        {
+          "de": "Wo sind meine Sachen?",
+          "en": "Where are my things?"
+        }
+      ],
+      "emoji": "🧩",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Sachen",
+      "source_text": "e Sache,-n"
+    },
+    {
+      "word": "Schule",
+      "display": "die Schule",
+      "part_of_speech": "noun",
+      "english": "school",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        87
+      ],
+      "tts_text": "die Schule",
+      "image_search": "school",
+      "examples": [
+        {
+          "de": "Die Kinder gehen in die Schule.",
+          "en": "The children go to school."
+        },
+        {
+          "de": "Die Schule beginnt um acht.",
+          "en": "School starts at eight."
+        },
+        {
+          "de": "Die Schule ist neben dem Park.",
+          "en": "The school is next to the park."
+        }
+      ],
+      "emoji": "🏫",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Schulen",
+      "source_text": "e Schule,-n"
+    },
+    {
+      "word": "September",
+      "display": "der September",
+      "part_of_speech": "noun",
+      "english": "September",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "der September",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Im September beginnt die Schule.",
+          "en": "School starts in September."
+        },
+        {
+          "de": "Wir fahren im September weg.",
+          "en": "We're going away in September."
+        },
+        {
+          "de": "Im September ist es noch warm.",
+          "en": "It's still warm in September."
+        }
+      ],
+      "emoji": "🎒",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r September"
+    },
+    {
+      "word": "Stadt",
+      "display": "die Stadt",
+      "part_of_speech": "noun",
+      "english": "town; city",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "die Stadt",
+      "image_search": "city",
+      "examples": [
+        {
+          "de": "Wir wohnen in der Stadt.",
+          "en": "We live in town."
+        },
+        {
+          "de": "Berlin ist eine große Stadt.",
+          "en": "Berlin is a big city."
+        },
+        {
+          "de": "Ich fahre in die Stadt.",
+          "en": "I'm going into town."
+        }
+      ],
+      "emoji": "🏛️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Städte",
+      "source_text": "e Stadt,¨-e"
+    },
+    {
+      "word": "Supermarkt",
+      "display": "der Supermarkt",
+      "part_of_speech": "noun",
+      "english": "supermarket",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86
+      ],
+      "tts_text": "der Supermarkt",
+      "image_search": "supermarket",
+      "examples": [
+        {
+          "de": "Ich gehe in den Supermarkt.",
+          "en": "I'm going to the supermarket."
+        },
+        {
+          "de": "Der Supermarkt ist bis acht Uhr geöffnet.",
+          "en": "The supermarket is open until eight o'clock."
+        },
+        {
+          "de": "Im Supermarkt kaufe ich Obst.",
+          "en": "I buy fruit at the supermarket."
+        }
+      ],
+      "emoji": "🛒",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Supermärkte",
+      "source_text": "r Supermarkt,¨-e"
+    },
+    {
+      "word": "Theater",
+      "display": "das Theater",
+      "part_of_speech": "noun",
+      "english": "theatre",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        81
+      ],
+      "tts_text": "das Theater",
+      "image_search": "theatre",
+      "examples": [
+        {
+          "de": "Wir gehen ins Theater.",
+          "en": "We're going to the theatre."
+        },
+        {
+          "de": "Das Theater ist ausverkauft.",
+          "en": "The theatre is sold out."
+        },
+        {
+          "de": "Das Theater beginnt um acht.",
+          "en": "The play starts at eight."
+        }
+      ],
+      "emoji": "🎭",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Theater",
+      "source_text": "s Theater,-"
+    },
+    {
+      "word": "Treppe",
+      "display": "die Treppe",
+      "part_of_speech": "noun",
+      "english": "stairs; staircase",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "die Treppe",
+      "image_search": "staircase",
+      "examples": [
+        {
+          "de": "Die Treppe ist steil.",
+          "en": "The stairs are steep."
+        },
+        {
+          "de": "Er fällt die Treppe hinunter.",
+          "en": "He falls down the stairs."
+        },
+        {
+          "de": "Wir nehmen die Treppe.",
+          "en": "We take the stairs."
+        }
+      ],
+      "emoji": "🪜",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Treppen",
+      "source_text": "e Treppe,-n"
+    },
+    {
+      "word": "Tür",
+      "display": "die Tür",
+      "part_of_speech": "noun",
+      "english": "door",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90,
+        91
+      ],
+      "tts_text": "die Tür",
+      "image_search": "door",
+      "examples": [
+        {
+          "de": "Mach bitte die Tür zu!",
+          "en": "Please close the door!"
+        },
+        {
+          "de": "Es klingelt an der Tür.",
+          "en": "Someone's at the door."
+        },
+        {
+          "de": "Die Tür ist offen.",
+          "en": "The door is open."
+        }
+      ],
+      "emoji": "🚪",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Türen",
+      "source_text": "e Tür,-en"
+    },
+    {
+      "word": "Unfall",
+      "display": "der Unfall",
+      "part_of_speech": "noun",
+      "english": "accident",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83,
+        84
+      ],
+      "tts_text": "der Unfall",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Auf der Autobahn ist ein Unfall.",
+          "en": "There's an accident on the motorway."
+        },
+        {
+          "de": "Der Unfall war schlimm.",
+          "en": "The accident was bad."
+        },
+        {
+          "de": "Hatten Sie einen Unfall?",
+          "en": "Did you have an accident?"
+        }
+      ],
+      "emoji": "🚑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Unfälle",
+      "source_text": "r Unfall,¨-e"
+    },
+    {
+      "word": "Vater",
+      "display": "der Vater",
+      "part_of_speech": "noun",
+      "english": "father",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83,
+        85
+      ],
+      "tts_text": "der Vater",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Mein Vater ist Arzt.",
+          "en": "My father is a doctor."
+        },
+        {
+          "de": "Der Vater spielt mit den Kindern.",
+          "en": "The father plays with the children."
+        },
+        {
+          "de": "Ich rufe meinen Vater an.",
+          "en": "I'm calling my father."
+        }
+      ],
+      "emoji": "👨‍👧",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Väter",
+      "source_text": "r Vater,¨"
+    },
+    {
+      "word": "Wand",
+      "display": "die Wand",
+      "part_of_speech": "noun",
+      "english": "wall",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "die Wand",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Bild hängt an der Wand.",
+          "en": "The picture hangs on the wall."
+        },
+        {
+          "de": "Wir malen die Wand weiß.",
+          "en": "We're painting the wall white."
+        },
+        {
+          "de": "Die Wand hat ein Loch.",
+          "en": "The wall has a hole."
+        }
+      ],
+      "emoji": "🧱",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Wände",
+      "source_text": "e Wand,¨-e"
+    },
+    {
+      "word": "Welt",
+      "display": "die Welt",
+      "part_of_speech": "noun",
+      "english": "world",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "die Welt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Welt ist groß.",
+          "en": "The world is big."
+        },
+        {
+          "de": "Er reist um die Welt.",
+          "en": "He travels around the world."
+        },
+        {
+          "de": "Das ist das schönste Land der Welt.",
+          "en": "It's the most beautiful country in the world."
+        }
+      ],
+      "emoji": "🌍",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Welt"
+    },
+    {
+      "word": "falsch",
+      "display": "falsch",
+      "part_of_speech": "adjective",
+      "english": "wrong; false",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "falsch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Antwort ist falsch.",
+          "en": "The answer is wrong."
+        },
+        {
+          "de": "Die Adresse ist falsch.",
+          "en": "The address is wrong."
+        },
+        {
+          "de": "Das ist nicht falsch.",
+          "en": "That isn't wrong."
+        }
+      ],
+      "emoji": "❌"
+    },
+    {
+      "word": "schrecklich",
+      "display": "schrecklich",
+      "part_of_speech": "adjective",
+      "english": "terrible; awful",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "schrecklich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Wetter ist schrecklich.",
+          "en": "The weather is terrible."
+        },
+        {
+          "de": "Der Unfall war schrecklich.",
+          "en": "The accident was terrible."
+        },
+        {
+          "de": "Wie schrecklich!",
+          "en": "How awful!"
+        }
+      ],
+      "emoji": "😱"
+    },
+    {
+      "word": "still",
+      "display": "still",
+      "part_of_speech": "adjective",
+      "english": "quiet; still",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "still",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Sei still!",
+          "en": "Be quiet!"
+        },
+        {
+          "de": "Im Haus ist es still.",
+          "en": "It's quiet in the house."
+        },
+        {
+          "de": "Sitz still!",
+          "en": "Sit still!"
+        }
+      ],
+      "emoji": "🤐"
+    },
+    {
+      "word": "allein",
+      "display": "allein",
+      "part_of_speech": "adverb",
+      "english": "alone; on your own",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        87,
+        88,
+        89
+      ],
+      "tts_text": "allein",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich wohne allein.",
+          "en": "I live alone."
+        },
+        {
+          "de": "Das Kind geht allein in die Schule.",
+          "en": "The child goes to school on their own."
+        },
+        {
+          "de": "Bist du allein?",
+          "en": "Are you alone?"
+        }
+      ],
+      "emoji": "🙍"
+    },
+    {
+      "word": "auf einmal",
+      "display": "auf einmal",
+      "part_of_speech": "adverb",
+      "english": "suddenly; all at once",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88,
+        89
+      ],
+      "tts_text": "auf einmal",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Auf einmal klingelt das Telefon.",
+          "en": "Suddenly the phone rings."
+        },
+        {
+          "de": "Alle sprechen auf einmal.",
+          "en": "Everyone's talking at once."
+        },
+        {
+          "de": "Auf einmal war er weg.",
+          "en": "Suddenly he was gone."
+        }
+      ],
+      "emoji": "💫"
+    },
+    {
+      "word": "außerdem",
+      "display": "außerdem",
+      "part_of_speech": "adverb",
+      "english": "besides; also",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82
+      ],
+      "tts_text": "außerdem",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Außerdem brauchen wir Brot.",
+          "en": "We also need bread."
+        },
+        {
+          "de": "Die Wohnung ist groß und außerdem günstig.",
+          "en": "The flat is big, and cheap too."
+        },
+        {
+          "de": "Außerdem habe ich keine Zeit.",
+          "en": "Besides, I don't have time."
+        }
+      ],
+      "emoji": "🔗"
+    },
+    {
+      "word": "diesmal",
+      "display": "diesmal",
+      "part_of_speech": "adverb",
+      "english": "this time",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "diesmal",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Diesmal komme ich mit.",
+          "en": "This time I'm coming along."
+        },
+        {
+          "de": "Diesmal gewinnen wir.",
+          "en": "This time we'll win."
+        },
+        {
+          "de": "Diesmal ist es nicht schlimm.",
+          "en": "It's not bad this time."
+        }
+      ],
+      "emoji": "🔂"
+    },
+    {
+      "word": "einfach",
+      "display": "einfach",
+      "part_of_speech": "adverb",
+      "english": "simply; just; easy",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "einfach",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Komm einfach vorbei!",
+          "en": "Just come by!"
+        },
+        {
+          "de": "Das ist ganz einfach.",
+          "en": "That's really simple."
+        },
+        {
+          "de": "Die Prüfung war einfach.",
+          "en": "The exam was easy."
+        }
+      ],
+      "emoji": "👌"
+    },
+    {
+      "word": "gerade",
+      "display": "gerade",
+      "part_of_speech": "adverb",
+      "english": "just; right now",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        82
+      ],
+      "tts_text": "gerade",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich telefoniere gerade.",
+          "en": "I'm on the phone right now."
+        },
+        {
+          "de": "Er ist gerade gekommen.",
+          "en": "He's just arrived."
+        },
+        {
+          "de": "Was machst du gerade?",
+          "en": "What are you doing right now?"
+        }
+      ],
+      "emoji": "⏯️"
+    },
+    {
+      "word": "gestern",
+      "display": "gestern",
+      "part_of_speech": "adverb",
+      "english": "yesterday",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90,
+        92
+      ],
+      "tts_text": "gestern",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Gestern war ich im Kino.",
+          "en": "Yesterday I was at the cinema."
+        },
+        {
+          "de": "Wo warst du gestern?",
+          "en": "Where were you yesterday?"
+        },
+        {
+          "de": "Gestern hatte ich keine Zeit.",
+          "en": "Yesterday I didn't have time."
+        }
+      ],
+      "emoji": "◀️"
+    },
+    {
+      "word": "letzte",
+      "display": "letzte",
+      "part_of_speech": "adjective",
+      "english": "last",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "letzte",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Letzte Woche war ich krank.",
+          "en": "Last week I was ill."
+        },
+        {
+          "de": "Das ist der letzte Bus.",
+          "en": "That's the last bus."
+        },
+        {
+          "de": "Letztes Jahr haben wir geheiratet.",
+          "en": "We got married last year."
+        }
+      ],
+      "emoji": "⬅️",
+      "source_text": "letzt-"
+    },
+    {
+      "word": "selbstverständlich",
+      "display": "selbstverständlich",
+      "part_of_speech": "adverb",
+      "english": "of course; naturally",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "selbstverständlich",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Selbstverständlich helfe ich dir.",
+          "en": "Of course I'll help you."
+        },
+        {
+          "de": "Das ist doch selbstverständlich!",
+          "en": "That goes without saying!"
+        },
+        {
+          "de": "Kommst du mit? – Selbstverständlich!",
+          "en": "Are you coming? – Of course!"
+        }
+      ],
+      "emoji": "🆗"
+    },
+    {
+      "word": "wieder",
+      "display": "wieder",
+      "part_of_speech": "adverb",
+      "english": "again",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84,
+        87,
+        90
+      ],
+      "tts_text": "wieder",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin wieder gesund.",
+          "en": "I'm healthy again."
+        },
+        {
+          "de": "Komm bald wieder!",
+          "en": "Come back soon!"
+        },
+        {
+          "de": "Er ist schon wieder krank.",
+          "en": "He's ill again."
+        }
+      ],
+      "emoji": "♻️"
+    },
+    {
+      "word": "wohl",
+      "display": "wohl",
+      "part_of_speech": "adverb",
+      "english": "probably",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "wohl",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist wohl krank.",
+          "en": "He's probably ill."
+        },
+        {
+          "de": "Das ist wohl richtig.",
+          "en": "That's probably right."
+        },
+        {
+          "de": "Sie kommt wohl nicht.",
+          "en": "She's probably not coming."
+        }
+      ],
+      "emoji": "🧭"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "Besuch haben",
+      "english": "to have visitors",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "Besuch haben",
+      "example": "Am Wochenende haben wir Besuch."
+    },
+    {
+      "text": "Bis bald!",
+      "english": "See you soon!",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        90
+      ],
+      "tts_text": "Bis bald!",
+      "example": "Tschüs, bis bald!"
+    },
+    {
+      "text": "da sein",
+      "english": "to be there; to be here",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "da sein",
+      "example": "Ist Herr Braun da?"
+    },
+    {
+      "text": "ein paar",
+      "english": "a few; a couple of",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        84
+      ],
+      "tts_text": "ein paar",
+      "example": "Ich habe ein paar Fragen."
+    },
+    {
+      "text": "Grüß dich!",
+      "english": "Hi! (informal)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "Grüß dich!",
+      "example": "Grüß dich, Anna!"
+    },
+    {
+      "text": "Klar!",
+      "english": "Sure!; Of course!",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        85
+      ],
+      "tts_text": "Klar!",
+      "example": "Kommst du mit? – Klar!"
+    },
+    {
+      "text": "nach Hause",
+      "english": "home (going home)",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        86,
+        90
+      ],
+      "tts_text": "nach Hause",
+      "example": "Ich gehe jetzt nach Hause."
+    },
+    {
+      "text": "verabredet sein",
+      "english": "to have arranged to meet; to have a date",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        83
+      ],
+      "tts_text": "verabredet sein",
+      "example": "Ich bin heute mit Anna verabredet."
+    },
+    {
+      "text": "weg sein",
+      "english": "to be gone; to be away",
+      "cefr": "A1",
+      "lesson": 7,
+      "references": [
+        88
+      ],
+      "tts_text": "weg sein",
+      "example": "Mein Schlüssel ist weg."
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Perfekt: Partizip bei trennbaren Verbzusätzen",
+      "english_topic": "Present perfect: participles of separable verbs",
+      "section_reference": "§30, §36",
+      "forms": {
+        "an": "hat angefangen",
+        "auf": "hat aufgehängt",
+        "aus": "hat ausgegeben",
+        "ein": "hat eingekauft",
+        "fern": "hat ferngesehen",
+        "her": "hat hergestellt",
+        "hin": "ist hingefallen",
+        "mit": "hat mitgebracht",
+        "statt": "hat stattgefunden",
+        "um": "ist umgezogen",
+        "vor": "hat vorgehabt",
+        "zu": "hat zugehört"
+      }
+    },
+    {
+      "topic": "Perfekt: Partizip ohne „ge“",
+      "english_topic": "Present perfect: participles without 'ge-'",
+      "section_reference": "§30",
+      "forms": {
+        "be-": [
+          "bekommen – hat bekommen",
+          "beschreiben – hat beschrieben",
+          "betreiben – hat betrieben"
+        ],
+        "ent-": [
+          "entscheiden – hat entschieden"
+        ],
+        "er-": [
+          "erkennen – hat erkannt",
+          "erzählen – hat erzählt",
+          "erziehen – hat erzogen"
+        ],
+        "ver-": [
+          "verbieten – hat verboten",
+          "vergessen – hat vergessen",
+          "vergleichen – hat verglichen",
+          "verstehen – hat verstanden"
+        ],
+        "-ieren": [
+          "operieren – hat operiert",
+          "passieren – ist passiert"
+        ]
+      }
+    },
+    {
+      "topic": "Präteritum: „haben“ und „sein“",
+      "english_topic": "Simple past of 'haben' and 'sein'",
+      "section_reference": "",
+      "forms": {
+        "haben": {
+          "ich": "hatte",
+          "du": "hattest",
+          "Sie": "hatten",
+          "er/sie/es": "hatte",
+          "wir": "hatten",
+          "ihr": "hattet",
+          "sie": "hatten"
+        },
+        "sein": {
+          "ich": "war",
+          "du": "warst",
+          "Sie": "waren",
+          "er/sie/es": "war",
+          "wir": "waren",
+          "ihr": "wart",
+          "sie": "waren"
+        }
+      }
+    },
+    {
+      "topic": "Wohin?",
+      "english_topic": "Where to?",
+      "section_reference": "§2, §16a, §45",
+      "examples": [
+        "Wohin gehst du? Wohin fährst du?",
+        "In den Supermarkt.",
+        "In den Kindergarten.",
+        "In die Schule.",
+        "Ins Büro.",
+        "Ins Bett.",
+        "Zum Arzt.",
+        "Zum Kiosk.",
+        "Zur Haltestelle.",
+        "Zur Telefonzelle.",
+        "Nach Hause.",
+        "Nach Lenggries."
+      ]
+    },
+    {
+      "topic": "Personalpronomen im Akkusativ",
+      "english_topic": "Personal pronouns in the accusative",
+      "section_reference": "§11, §41",
+      "examples": [
+        "Jens schläft noch. Man muss ihn wecken.",
+        "Anna ist müde. Man muss sie ins Bett bringen.",
+        "Das Zimmer ist schön. Jemand hat es aufgeräumt.",
+        "Die Schuhe sind sauber. Wer hat sie geputzt?"
+      ]
+    }
+  ]
+}
