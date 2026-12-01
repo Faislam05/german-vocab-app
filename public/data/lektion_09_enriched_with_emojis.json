@@ -1,0 +1,2659 @@
+{
+  "schema_version": 1,
+  "lesson": 9,
+  "title": "Lektion 9",
+  "source_pages": [
+    101,
+    102
+  ],
+  "language": "de",
+  "translation_language": "en",
+  "cefr": "A1",
+  "generation_notes": [
+    "Vocabulary was extracted from the supplied Lektion 9 pages (101-102) and enriched for app use.",
+    "'r Geburtstag' (Lektion 1) is listed again but already exists, so it is left out here (kept in the source file).",
+    "'Möbel (plural)' is a plural-only noun like 'die Eltern' (gender 'plural').",
+    "'(s) Weihnachten' is stored like 'Europa': a noun without an article.",
+    "'e/r Bekannte' is stored with 'der'; the meaning mentions the 'die' form.",
+    "Paired nouns (Ingenieurin/Ingenieur, Verkäuferin/Verkäufer) are separate cards, as in earlier lessons.",
+    "Funktionswörter 'deshalb' and 'selber' are labelled adverb.",
+    "Nouns without a plural in the book are stored without a plural (the card shows 'Plural: N/A').",
+    "Image searches are suggestions only; for abstract words image_search is null.",
+    "Pronunciation audio can be generated on-device from tts_text using German text-to-speech."
+  ],
+  "vocabulary": [
+    {
+      "word": "behalten",
+      "display": "behalten",
+      "part_of_speech": "verb",
+      "english": "to keep",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "behalten",
+      "image_search": "to keep",
+      "examples": [
+        {
+          "de": "Behalte das Geld!",
+          "en": "Keep the money!"
+        },
+        {
+          "de": "Darf ich das Buch behalten?",
+          "en": "May I keep the book?"
+        },
+        {
+          "de": "Ich behalte den Ring.",
+          "en": "I'm keeping the ring."
+        }
+      ],
+      "emoji": "🗝️"
+    },
+    {
+      "word": "beraten",
+      "display": "beraten",
+      "part_of_speech": "verb",
+      "english": "to advise",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        108
+      ],
+      "tts_text": "beraten",
+      "image_search": "to advise",
+      "examples": [
+        {
+          "de": "Die Verkäuferin berät den Kunden.",
+          "en": "The shop assistant advises the customer."
+        },
+        {
+          "de": "Können Sie mich beraten?",
+          "en": "Can you advise me?"
+        },
+        {
+          "de": "Er berät mich gut.",
+          "en": "He gives me good advice."
+        }
+      ],
+      "emoji": "🗨️"
+    },
+    {
+      "word": "einschalten",
+      "display": "einschalten",
+      "part_of_speech": "verb",
+      "english": "to switch on",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "einschalten",
+      "image_search": "to switch on",
+      "examples": [
+        {
+          "de": "Schalt bitte den Fernseher ein!",
+          "en": "Please switch on the TV!"
+        },
+        {
+          "de": "Ich schalte den Computer ein.",
+          "en": "I'm switching on the computer."
+        },
+        {
+          "de": "Wie schaltet man das Gerät ein?",
+          "en": "How do you switch the device on?"
+        }
+      ],
+      "emoji": "🔆"
+    },
+    {
+      "word": "erklären",
+      "display": "erklären",
+      "part_of_speech": "verb",
+      "english": "to explain",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107
+      ],
+      "tts_text": "erklären",
+      "image_search": "to explain",
+      "examples": [
+        {
+          "de": "Können Sie mir das erklären?",
+          "en": "Can you explain that to me?"
+        },
+        {
+          "de": "Der Lehrer erklärt die Grammatik.",
+          "en": "The teacher explains the grammar."
+        },
+        {
+          "de": "Ich erkläre dir den Weg.",
+          "en": "I'll explain the way to you."
+        }
+      ],
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "word": "freuen",
+      "display": "freuen",
+      "part_of_speech": "verb",
+      "english": "to be pleased; to look forward (sich freuen)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105
+      ],
+      "tts_text": "freuen",
+      "image_search": "to be pleased",
+      "examples": [
+        {
+          "de": "Ich freue mich auf die Party.",
+          "en": "I'm looking forward to the party."
+        },
+        {
+          "de": "Das freut mich!",
+          "en": "I'm glad!"
+        },
+        {
+          "de": "Sie freut sich über das Geschenk.",
+          "en": "She's happy about the present."
+        }
+      ],
+      "emoji": "😃"
+    },
+    {
+      "word": "gebrauchen",
+      "display": "gebrauchen",
+      "part_of_speech": "verb",
+      "english": "to use; to make use of",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "gebrauchen",
+      "image_search": "to use",
+      "examples": [
+        {
+          "de": "Kannst du das gebrauchen?",
+          "en": "Can you use that?"
+        },
+        {
+          "de": "Ich kann das Werkzeug gut gebrauchen.",
+          "en": "The tools will come in handy."
+        },
+        {
+          "de": "Das kann ich nicht gebrauchen.",
+          "en": "I have no use for that."
+        }
+      ],
+      "emoji": "🪚"
+    },
+    {
+      "word": "gefallen",
+      "display": "gefallen",
+      "part_of_speech": "verb",
+      "english": "to please; to like",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "gefallen",
+      "image_search": "to please",
+      "examples": [
+        {
+          "de": "Das Kleid gefällt mir.",
+          "en": "I like the dress."
+        },
+        {
+          "de": "Gefällt dir die Kette?",
+          "en": "Do you like the necklace?"
+        },
+        {
+          "de": "Berlin gefällt uns sehr.",
+          "en": "We like Berlin very much."
+        }
+      ],
+      "emoji": "😍"
+    },
+    {
+      "word": "laufen",
+      "display": "laufen",
+      "part_of_speech": "verb",
+      "english": "to run; to walk",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "laufen",
+      "image_search": "to run",
+      "examples": [
+        {
+          "de": "Ich laufe jeden Morgen.",
+          "en": "I run every morning."
+        },
+        {
+          "de": "Das Kind läuft schnell.",
+          "en": "The child runs fast."
+        },
+        {
+          "de": "Wir laufen zum Bahnhof.",
+          "en": "We walk to the station."
+        }
+      ],
+      "emoji": "👟"
+    },
+    {
+      "word": "lieben",
+      "display": "lieben",
+      "part_of_speech": "verb",
+      "english": "to love",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107,
+        114
+      ],
+      "tts_text": "lieben",
+      "image_search": "to love",
+      "examples": [
+        {
+          "de": "Ich liebe dich.",
+          "en": "I love you."
+        },
+        {
+          "de": "Sie liebt Tiere.",
+          "en": "She loves animals."
+        },
+        {
+          "de": "Wir lieben das Meer.",
+          "en": "We love the sea."
+        }
+      ],
+      "emoji": "💕"
+    },
+    {
+      "word": "nennen",
+      "display": "nennen",
+      "part_of_speech": "verb",
+      "english": "to name; to call",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "nennen",
+      "image_search": "to name",
+      "examples": [
+        {
+          "de": "Wir nennen den Hund Max.",
+          "en": "We're calling the dog Max."
+        },
+        {
+          "de": "Wie nennt man das auf Deutsch?",
+          "en": "What do you call that in German?"
+        },
+        {
+          "de": "Nennen Sie drei Tiere!",
+          "en": "Name three animals!"
+        }
+      ],
+      "emoji": "📛"
+    },
+    {
+      "word": "passen",
+      "display": "passen",
+      "part_of_speech": "verb",
+      "english": "to fit; to suit",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107,
+        113
+      ],
+      "tts_text": "passen",
+      "image_search": "to fit",
+      "examples": [
+        {
+          "de": "Die Hose passt mir nicht.",
+          "en": "The trousers don't fit me."
+        },
+        {
+          "de": "Passt dir Montag?",
+          "en": "Does Monday suit you?"
+        },
+        {
+          "de": "Die Farbe passt gut.",
+          "en": "The colour goes well."
+        }
+      ],
+      "emoji": "🧦"
+    },
+    {
+      "word": "reichen",
+      "display": "reichen",
+      "part_of_speech": "verb",
+      "english": "to be enough; to pass",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "reichen",
+      "image_search": "to be enough",
+      "examples": [
+        {
+          "de": "Das Geld reicht nicht.",
+          "en": "The money isn't enough."
+        },
+        {
+          "de": "Reicht das?",
+          "en": "Is that enough?"
+        },
+        {
+          "de": "Reich mir bitte das Salz!",
+          "en": "Please pass me the salt!"
+        }
+      ],
+      "emoji": "☑️"
+    },
+    {
+      "word": "schenken",
+      "display": "schenken",
+      "part_of_speech": "verb",
+      "english": "to give (as a present)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105,
+        107,
+        108
+      ],
+      "tts_text": "schenken",
+      "image_search": "to give",
+      "examples": [
+        {
+          "de": "Was schenkst du deiner Mutter?",
+          "en": "What are you giving your mother?"
+        },
+        {
+          "de": "Ich schenke ihr eine Kette.",
+          "en": "I'm giving her a necklace."
+        },
+        {
+          "de": "Er schenkt mir Blumen.",
+          "en": "He gives me flowers."
+        }
+      ],
+      "emoji": "🎁"
+    },
+    {
+      "word": "sterben",
+      "display": "sterben",
+      "part_of_speech": "verb",
+      "english": "to die",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "sterben",
+      "image_search": "to die",
+      "examples": [
+        {
+          "de": "Der Hund ist gestorben.",
+          "en": "The dog has died."
+        },
+        {
+          "de": "Die Pflanze stirbt.",
+          "en": "The plant is dying."
+        },
+        {
+          "de": "Er starb im Krieg.",
+          "en": "He died in the war."
+        }
+      ],
+      "emoji": "🥀"
+    },
+    {
+      "word": "tragen",
+      "display": "tragen",
+      "part_of_speech": "verb",
+      "english": "to carry; to wear",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "tragen",
+      "image_search": "to carry",
+      "examples": [
+        {
+          "de": "Ich trage die Tasche.",
+          "en": "I'm carrying the bag."
+        },
+        {
+          "de": "Sie trägt ein rotes Kleid.",
+          "en": "She's wearing a red dress."
+        },
+        {
+          "de": "Kannst du den Koffer tragen?",
+          "en": "Can you carry the suitcase?"
+        }
+      ],
+      "emoji": "🛍️"
+    },
+    {
+      "word": "verkaufen",
+      "display": "verkaufen",
+      "part_of_speech": "verb",
+      "english": "to sell",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        15,
+        110
+      ],
+      "tts_text": "verkaufen",
+      "image_search": "to sell",
+      "examples": [
+        {
+          "de": "Er verkauft sein Auto.",
+          "en": "He's selling his car."
+        },
+        {
+          "de": "Was verkaufen Sie hier?",
+          "en": "What do you sell here?"
+        },
+        {
+          "de": "Die Verkäuferin verkauft Schmuck.",
+          "en": "The shop assistant sells jewellery."
+        }
+      ],
+      "emoji": "💰"
+    },
+    {
+      "word": "verlassen",
+      "display": "verlassen",
+      "part_of_speech": "verb",
+      "english": "to leave",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        116
+      ],
+      "tts_text": "verlassen",
+      "image_search": "to leave",
+      "examples": [
+        {
+          "de": "Ich verlasse das Haus um acht.",
+          "en": "I leave the house at eight."
+        },
+        {
+          "de": "Er verlässt die Stadt.",
+          "en": "He's leaving the town."
+        },
+        {
+          "de": "Bitte verlassen Sie den Raum!",
+          "en": "Please leave the room!"
+        }
+      ],
+      "emoji": "🏃‍♂️"
+    },
+    {
+      "word": "zeigen",
+      "display": "zeigen",
+      "part_of_speech": "verb",
+      "english": "to show",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        68,
+        107,
+        111
+      ],
+      "tts_text": "zeigen",
+      "image_search": "to show",
+      "examples": [
+        {
+          "de": "Zeig mir das Foto!",
+          "en": "Show me the photo!"
+        },
+        {
+          "de": "Ich zeige dir die Stadt.",
+          "en": "I'll show you the town."
+        },
+        {
+          "de": "Können Sie mir den Weg zeigen?",
+          "en": "Can you show me the way?"
+        }
+      ],
+      "emoji": "👆"
+    },
+    {
+      "word": "zusammengehören",
+      "display": "zusammengehören",
+      "part_of_speech": "verb",
+      "english": "to belong together; to go together",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "zusammengehören",
+      "image_search": "to belong together",
+      "examples": [
+        {
+          "de": "Die Schuhe gehören zusammen.",
+          "en": "The shoes belong together."
+        },
+        {
+          "de": "Welche Wörter gehören zusammen?",
+          "en": "Which words go together?"
+        },
+        {
+          "de": "Wir gehören zusammen.",
+          "en": "We belong together."
+        }
+      ],
+      "emoji": "👫"
+    },
+    {
+      "word": "Abschnitt",
+      "display": "der Abschnitt",
+      "part_of_speech": "noun",
+      "english": "section; paragraph",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "der Abschnitt",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Lesen Sie den ersten Abschnitt!",
+          "en": "Read the first section!"
+        },
+        {
+          "de": "Der Abschnitt ist kurz.",
+          "en": "The paragraph is short."
+        },
+        {
+          "de": "Der Text hat drei Abschnitte.",
+          "en": "The text has three sections."
+        }
+      ],
+      "emoji": "📑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Abschnitte",
+      "source_text": "r Abschnitt,-e"
+    },
+    {
+      "word": "Bekannte",
+      "display": "der Bekannte",
+      "part_of_speech": "noun",
+      "english": "acquaintance (also: die Bekannte)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        109
+      ],
+      "tts_text": "der Bekannte",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Er ist ein Bekannter von mir.",
+          "en": "He's an acquaintance of mine."
+        },
+        {
+          "de": "Ich treffe einen Bekannten.",
+          "en": "I'm meeting an acquaintance."
+        },
+        {
+          "de": "Viele Bekannte kommen zur Party.",
+          "en": "Lots of acquaintances are coming to the party."
+        }
+      ],
+      "emoji": "🙋‍♂️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Bekannten",
+      "source_text": "e/r Bekannte,-n (ein Bekannter)",
+      "review_note": "The book lists 'e/r Bekannte' (both der and die). The card uses 'der Bekannte'; the meaning mentions 'die Bekannte'."
+    },
+    {
+      "word": "Beschäftigung",
+      "display": "die Beschäftigung",
+      "part_of_speech": "noun",
+      "english": "activity; occupation",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "die Beschäftigung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Lesen ist meine liebste Beschäftigung.",
+          "en": "Reading is my favourite activity."
+        },
+        {
+          "de": "Er sucht eine Beschäftigung.",
+          "en": "He's looking for an occupation."
+        },
+        {
+          "de": "Die Kinder brauchen eine Beschäftigung.",
+          "en": "The children need something to do."
+        }
+      ],
+      "emoji": "🏓",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Beschäftigungen",
+      "source_text": "e Beschäftigung,-en"
+    },
+    {
+      "word": "Camping",
+      "display": "das Camping",
+      "part_of_speech": "noun",
+      "english": "camping",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106,
+        108
+      ],
+      "tts_text": "das Camping",
+      "image_search": "camping",
+      "examples": [
+        {
+          "de": "Camping macht Spaß.",
+          "en": "Camping is fun."
+        },
+        {
+          "de": "Im Sommer gehen wir zum Camping.",
+          "en": "In summer we go camping."
+        },
+        {
+          "de": "Camping ist billig.",
+          "en": "Camping is cheap."
+        }
+      ],
+      "emoji": "🏕️",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Camping"
+    },
+    {
+      "word": "CD",
+      "display": "die CD",
+      "part_of_speech": "noun",
+      "english": "CD",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "die CD",
+      "image_search": "CD",
+      "examples": [
+        {
+          "de": "Ich schenke ihr eine CD.",
+          "en": "I'm giving her a CD."
+        },
+        {
+          "de": "Die CD ist neu.",
+          "en": "The CD is new."
+        },
+        {
+          "de": "Hörst du die CD?",
+          "en": "Are you listening to the CD?"
+        }
+      ],
+      "emoji": "💿",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "CDs",
+      "source_text": "e CD,-s"
+    },
+    {
+      "word": "Chance",
+      "display": "die Chance",
+      "part_of_speech": "noun",
+      "english": "chance",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "die Chance",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist eine gute Chance.",
+          "en": "That's a good chance."
+        },
+        {
+          "de": "Du hast eine zweite Chance.",
+          "en": "You have a second chance."
+        },
+        {
+          "de": "Wir haben keine Chance.",
+          "en": "We have no chance."
+        }
+      ],
+      "emoji": "🎰",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Chancen",
+      "source_text": "e Chance,-n"
+    },
+    {
+      "word": "Computer",
+      "display": "der Computer",
+      "part_of_speech": "noun",
+      "english": "computer",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "der Computer",
+      "image_search": "computer",
+      "examples": [
+        {
+          "de": "Der Computer ist neu.",
+          "en": "The computer is new."
+        },
+        {
+          "de": "Ich arbeite am Computer.",
+          "en": "I work at the computer."
+        },
+        {
+          "de": "Schalte den Computer ein!",
+          "en": "Switch on the computer!"
+        }
+      ],
+      "emoji": "💻",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Computer",
+      "source_text": "r Computer,-"
+    },
+    {
+      "word": "Datei",
+      "display": "die Datei",
+      "part_of_speech": "noun",
+      "english": "file (on a computer)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "die Datei",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich speichere die Datei.",
+          "en": "I'm saving the file."
+        },
+        {
+          "de": "Die Datei ist weg.",
+          "en": "The file is gone."
+        },
+        {
+          "de": "Schick mir die Datei!",
+          "en": "Send me the file!"
+        }
+      ],
+      "emoji": "📁",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Dateien",
+      "source_text": "e Datei,-en"
+    },
+    {
+      "word": "Erinnerung",
+      "display": "die Erinnerung",
+      "part_of_speech": "noun",
+      "english": "memory; reminder",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "die Erinnerung",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das ist eine schöne Erinnerung.",
+          "en": "That's a nice memory."
+        },
+        {
+          "de": "Ich habe keine Erinnerung daran.",
+          "en": "I have no memory of it."
+        },
+        {
+          "de": "Das Foto ist eine Erinnerung an den Urlaub.",
+          "en": "The photo is a memory of the holiday."
+        }
+      ],
+      "emoji": "📸",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Erinnerungen",
+      "source_text": "e Erinnerung,-en"
+    },
+    {
+      "word": "Feier",
+      "display": "die Feier",
+      "part_of_speech": "noun",
+      "english": "celebration; party",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        109
+      ],
+      "tts_text": "die Feier",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Feier beginnt um acht.",
+          "en": "The celebration starts at eight."
+        },
+        {
+          "de": "Kommst du zur Feier?",
+          "en": "Are you coming to the celebration?"
+        },
+        {
+          "de": "Die Feier war toll.",
+          "en": "The party was great."
+        }
+      ],
+      "emoji": "🎊",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Feiern",
+      "source_text": "e Feier,-n"
+    },
+    {
+      "word": "Fernseher",
+      "display": "der Fernseher",
+      "part_of_speech": "noun",
+      "english": "TV (set)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "der Fernseher",
+      "image_search": "television set",
+      "examples": [
+        {
+          "de": "Der Fernseher ist kaputt.",
+          "en": "The TV is broken."
+        },
+        {
+          "de": "Schalt den Fernseher aus!",
+          "en": "Switch off the TV!"
+        },
+        {
+          "de": "Wir kaufen einen neuen Fernseher.",
+          "en": "We're buying a new TV."
+        }
+      ],
+      "emoji": "📺",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Fernseher",
+      "source_text": "r Fernseher,-"
+    },
+    {
+      "word": "Feuerzeug",
+      "display": "das Feuerzeug",
+      "part_of_speech": "noun",
+      "english": "lighter",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "das Feuerzeug",
+      "image_search": "lighter",
+      "examples": [
+        {
+          "de": "Hast du ein Feuerzeug?",
+          "en": "Do you have a lighter?"
+        },
+        {
+          "de": "Das Feuerzeug ist leer.",
+          "en": "The lighter is empty."
+        },
+        {
+          "de": "Ich schenke ihm ein Feuerzeug.",
+          "en": "I'm giving him a lighter."
+        }
+      ],
+      "emoji": "🕯️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Feuerzeuge",
+      "source_text": "s Feuerzeug,-e"
+    },
+    {
+      "word": "Führerschein",
+      "display": "der Führerschein",
+      "part_of_speech": "noun",
+      "english": "driving licence",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        109
+      ],
+      "tts_text": "der Führerschein",
+      "image_search": "driving licence",
+      "examples": [
+        {
+          "de": "Ich mache den Führerschein.",
+          "en": "I'm learning to drive."
+        },
+        {
+          "de": "Haben Sie einen Führerschein?",
+          "en": "Do you have a driving licence?"
+        },
+        {
+          "de": "Mein Führerschein ist weg.",
+          "en": "My driving licence is gone."
+        }
+      ],
+      "emoji": "🪪",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Führerscheine",
+      "source_text": "r Führerschein,-e"
+    },
+    {
+      "word": "Gegenstand",
+      "display": "der Gegenstand",
+      "part_of_speech": "noun",
+      "english": "object; item",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        115
+      ],
+      "tts_text": "der Gegenstand",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Beschreiben Sie den Gegenstand!",
+          "en": "Describe the object!"
+        },
+        {
+          "de": "Was ist das für ein Gegenstand?",
+          "en": "What kind of object is that?"
+        },
+        {
+          "de": "Im Zimmer sind viele Gegenstände.",
+          "en": "There are lots of objects in the room."
+        }
+      ],
+      "emoji": "🪀",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Gegenstände",
+      "source_text": "r Gegenstand,¨-e"
+    },
+    {
+      "word": "Gerät",
+      "display": "das Gerät",
+      "part_of_speech": "noun",
+      "english": "device; appliance",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "das Gerät",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Gerät ist kaputt.",
+          "en": "The device is broken."
+        },
+        {
+          "de": "Wie funktioniert das Gerät?",
+          "en": "How does the device work?"
+        },
+        {
+          "de": "In der Küche gibt es viele Geräte.",
+          "en": "There are lots of appliances in the kitchen."
+        }
+      ],
+      "emoji": "📟",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Geräte",
+      "source_text": "s Gerät,-e"
+    },
+    {
+      "word": "Großstadt",
+      "display": "die Großstadt",
+      "part_of_speech": "noun",
+      "english": "big city",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "die Großstadt",
+      "image_search": "big city",
+      "examples": [
+        {
+          "de": "Berlin ist eine Großstadt.",
+          "en": "Berlin is a big city."
+        },
+        {
+          "de": "Ich lebe gern in der Großstadt.",
+          "en": "I like living in the big city."
+        },
+        {
+          "de": "In der Großstadt ist es laut.",
+          "en": "It's noisy in the big city."
+        }
+      ],
+      "emoji": "🌇",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Großstädte",
+      "source_text": "e Großstadt,¨-e"
+    },
+    {
+      "word": "Handtasche",
+      "display": "die Handtasche",
+      "part_of_speech": "noun",
+      "english": "handbag",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "die Handtasche",
+      "image_search": "handbag",
+      "examples": [
+        {
+          "de": "Die Handtasche ist neu.",
+          "en": "The handbag is new."
+        },
+        {
+          "de": "Das Geld ist in der Handtasche.",
+          "en": "The money is in the handbag."
+        },
+        {
+          "de": "Ich schenke ihr eine Handtasche.",
+          "en": "I'm giving her a handbag."
+        }
+      ],
+      "emoji": "👛",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Handtaschen",
+      "source_text": "e Handtasche,-n"
+    },
+    {
+      "word": "Hilfe",
+      "display": "die Hilfe",
+      "part_of_speech": "noun",
+      "english": "help",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "die Hilfe",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Danke für deine Hilfe!",
+          "en": "Thanks for your help!"
+        },
+        {
+          "de": "Ich brauche Hilfe.",
+          "en": "I need help."
+        },
+        {
+          "de": "Hilfe!",
+          "en": "Help!"
+        }
+      ],
+      "emoji": "🛟",
+      "article": "die",
+      "gender": "feminine",
+      "source_text": "e Hilfe"
+    },
+    {
+      "word": "Holz",
+      "display": "das Holz",
+      "part_of_speech": "noun",
+      "english": "wood",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "das Holz",
+      "image_search": "wood",
+      "examples": [
+        {
+          "de": "Der Tisch ist aus Holz.",
+          "en": "The table is made of wood."
+        },
+        {
+          "de": "Das Spielzeug ist aus Holz.",
+          "en": "The toy is made of wood."
+        },
+        {
+          "de": "Wir brauchen Holz für das Feuer.",
+          "en": "We need wood for the fire."
+        }
+      ],
+      "emoji": "🪵",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Holz"
+    },
+    {
+      "word": "Huhn",
+      "display": "das Huhn",
+      "part_of_speech": "noun",
+      "english": "chicken; hen",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "das Huhn",
+      "image_search": "hen",
+      "examples": [
+        {
+          "de": "Das Huhn legt Eier.",
+          "en": "The hen lays eggs."
+        },
+        {
+          "de": "Auf dem Hof gibt es Hühner.",
+          "en": "There are chickens on the farm."
+        },
+        {
+          "de": "Wir essen heute Huhn.",
+          "en": "We're eating chicken today."
+        }
+      ],
+      "emoji": "🐔",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Hühner",
+      "source_text": "s Huhn,¨-er"
+    },
+    {
+      "word": "Hund",
+      "display": "der Hund",
+      "part_of_speech": "noun",
+      "english": "dog",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106,
+        114
+      ],
+      "tts_text": "der Hund",
+      "image_search": "dog",
+      "examples": [
+        {
+          "de": "Der Hund spielt im Garten.",
+          "en": "The dog is playing in the garden."
+        },
+        {
+          "de": "Hast du einen Hund?",
+          "en": "Do you have a dog?"
+        },
+        {
+          "de": "Ich gehe mit dem Hund spazieren.",
+          "en": "I'm walking the dog."
+        }
+      ],
+      "emoji": "🐕",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Hunde",
+      "source_text": "r Hund,-e"
+    },
+    {
+      "word": "Information",
+      "display": "die Information",
+      "part_of_speech": "noun",
+      "english": "information",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        67,
+        112
+      ],
+      "tts_text": "die Information",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich brauche mehr Informationen.",
+          "en": "I need more information."
+        },
+        {
+          "de": "Danke für die Information!",
+          "en": "Thanks for the information!"
+        },
+        {
+          "de": "Die Information ist falsch.",
+          "en": "The information is wrong."
+        }
+      ],
+      "emoji": "ℹ️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Informationen",
+      "source_text": "e Information,-en"
+    },
+    {
+      "word": "Ingenieurin",
+      "display": "die Ingenieurin",
+      "part_of_speech": "noun",
+      "english": "female engineer",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        14,
+        108
+      ],
+      "tts_text": "die Ingenieurin",
+      "image_search": "female engineer",
+      "examples": [
+        {
+          "de": "Sie ist Ingenieurin.",
+          "en": "She's an engineer."
+        },
+        {
+          "de": "Die Ingenieurin arbeitet bei einer Firma.",
+          "en": "The engineer works for a company."
+        },
+        {
+          "de": "Meine Schwester ist Ingenieurin.",
+          "en": "My sister is an engineer."
+        }
+      ],
+      "emoji": "👩‍🔧",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ingenieurinnen",
+      "source_text": "e Ingenieurin,-nen / r Ingenieur,-e"
+    },
+    {
+      "word": "Ingenieur",
+      "display": "der Ingenieur",
+      "part_of_speech": "noun",
+      "english": "male engineer",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        14,
+        108
+      ],
+      "tts_text": "der Ingenieur",
+      "image_search": "male engineer",
+      "examples": [
+        {
+          "de": "Er ist Ingenieur.",
+          "en": "He's an engineer."
+        },
+        {
+          "de": "Der Ingenieur baut eine Brücke.",
+          "en": "The engineer is building a bridge."
+        },
+        {
+          "de": "Mein Vater war Ingenieur.",
+          "en": "My father was an engineer."
+        }
+      ],
+      "emoji": "👨‍🔧",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ingenieure",
+      "source_text": "e Ingenieurin,-nen / r Ingenieur,-e"
+    },
+    {
+      "word": "Kette",
+      "display": "die Kette",
+      "part_of_speech": "noun",
+      "english": "necklace; chain",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105,
+        106,
+        107
+      ],
+      "tts_text": "die Kette",
+      "image_search": "necklace",
+      "examples": [
+        {
+          "de": "Ich schenke ihr eine Kette.",
+          "en": "I'm giving her a necklace."
+        },
+        {
+          "de": "Die Kette ist aus Gold.",
+          "en": "The necklace is made of gold."
+        },
+        {
+          "de": "Die Kette ist sehr schön.",
+          "en": "The necklace is very beautiful."
+        }
+      ],
+      "emoji": "📿",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Ketten",
+      "source_text": "e Kette,-n"
+    },
+    {
+      "word": "Klima",
+      "display": "das Klima",
+      "part_of_speech": "noun",
+      "english": "climate",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "das Klima",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Klima ist hier mild.",
+          "en": "The climate is mild here."
+        },
+        {
+          "de": "Das Klima ändert sich.",
+          "en": "The climate is changing."
+        },
+        {
+          "de": "Mir gefällt das Klima in Spanien.",
+          "en": "I like the climate in Spain."
+        }
+      ],
+      "emoji": "⛅",
+      "article": "das",
+      "gender": "neuter",
+      "source_text": "s Klima"
+    },
+    {
+      "word": "König",
+      "display": "der König",
+      "part_of_speech": "noun",
+      "english": "king",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "der König",
+      "image_search": "king",
+      "examples": [
+        {
+          "de": "Der König wohnt im Schloss.",
+          "en": "The king lives in the castle."
+        },
+        {
+          "de": "Er ist der König von Spanien.",
+          "en": "He's the king of Spain."
+        },
+        {
+          "de": "Es war einmal ein König.",
+          "en": "Once upon a time there was a king."
+        }
+      ],
+      "emoji": "👑",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Könige",
+      "source_text": "r König,-e"
+    },
+    {
+      "word": "Kuh",
+      "display": "die Kuh",
+      "part_of_speech": "noun",
+      "english": "cow",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "die Kuh",
+      "image_search": "cow",
+      "examples": [
+        {
+          "de": "Die Kuh gibt Milch.",
+          "en": "The cow gives milk."
+        },
+        {
+          "de": "Auf der Wiese sind Kühe.",
+          "en": "There are cows in the field."
+        },
+        {
+          "de": "Die Kuh ist braun.",
+          "en": "The cow is brown."
+        }
+      ],
+      "emoji": "🐄",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Kühe",
+      "source_text": "e Kuh,¨-e"
+    },
+    {
+      "word": "Kunde",
+      "display": "der Kunde",
+      "part_of_speech": "noun",
+      "english": "customer",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112,
+        114
+      ],
+      "tts_text": "der Kunde",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Kunde möchte eine Kette.",
+          "en": "The customer wants a necklace."
+        },
+        {
+          "de": "Die Verkäuferin berät den Kunden.",
+          "en": "The shop assistant advises the customer."
+        },
+        {
+          "de": "Der Kunde ist zufrieden.",
+          "en": "The customer is satisfied."
+        }
+      ],
+      "emoji": "🧍‍♂️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Kunden",
+      "source_text": "r Kunde,-n"
+    },
+    {
+      "word": "Möbel",
+      "display": "die Möbel",
+      "part_of_speech": "noun",
+      "english": "furniture",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "die Möbel",
+      "image_search": "furniture",
+      "examples": [
+        {
+          "de": "Die Möbel sind neu.",
+          "en": "The furniture is new."
+        },
+        {
+          "de": "Wir kaufen Möbel.",
+          "en": "We're buying furniture."
+        },
+        {
+          "de": "Die Möbel sind aus Holz.",
+          "en": "The furniture is made of wood."
+        }
+      ],
+      "emoji": "🛋️",
+      "article": "die",
+      "gender": "plural",
+      "source_text": "Möbel (plural)"
+    },
+    {
+      "word": "Motorrad",
+      "display": "das Motorrad",
+      "part_of_speech": "noun",
+      "english": "motorbike",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        115
+      ],
+      "tts_text": "das Motorrad",
+      "image_search": "motorbike",
+      "examples": [
+        {
+          "de": "Er fährt Motorrad.",
+          "en": "He rides a motorbike."
+        },
+        {
+          "de": "Das Motorrad ist schnell.",
+          "en": "The motorbike is fast."
+        },
+        {
+          "de": "Ich verkaufe mein Motorrad.",
+          "en": "I'm selling my motorbike."
+        }
+      ],
+      "emoji": "🏍️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Motorräder",
+      "source_text": "s Motorrad,¨-er"
+    },
+    {
+      "word": "Party",
+      "display": "die Party",
+      "part_of_speech": "noun",
+      "english": "party",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105,
+        108
+      ],
+      "tts_text": "die Party",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Wir machen eine Party.",
+          "en": "We're having a party."
+        },
+        {
+          "de": "Kommst du zur Party?",
+          "en": "Are you coming to the party?"
+        },
+        {
+          "de": "Die Party war super.",
+          "en": "The party was great."
+        }
+      ],
+      "emoji": "🪅",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Partys",
+      "source_text": "e Party,-s"
+    },
+    {
+      "word": "Pfeife",
+      "display": "die Pfeife",
+      "part_of_speech": "noun",
+      "english": "pipe (for smoking)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105,
+        106,
+        115
+      ],
+      "tts_text": "die Pfeife",
+      "image_search": "tobacco pipe",
+      "examples": [
+        {
+          "de": "Mein Opa raucht Pfeife.",
+          "en": "My grandpa smokes a pipe."
+        },
+        {
+          "de": "Ich schenke ihm eine Pfeife.",
+          "en": "I'm giving him a pipe."
+        },
+        {
+          "de": "Die Pfeife ist aus Holz.",
+          "en": "The pipe is made of wood."
+        }
+      ],
+      "emoji": "🚬",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Pfeifen",
+      "source_text": "e Pfeife,-n"
+    },
+    {
+      "word": "Pferd",
+      "display": "das Pferd",
+      "part_of_speech": "noun",
+      "english": "horse",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "das Pferd",
+      "image_search": "horse",
+      "examples": [
+        {
+          "de": "Das Pferd läuft schnell.",
+          "en": "The horse runs fast."
+        },
+        {
+          "de": "Sie liebt Pferde.",
+          "en": "She loves horses."
+        },
+        {
+          "de": "Auf der Wiese steht ein Pferd.",
+          "en": "There's a horse in the field."
+        }
+      ],
+      "emoji": "🐎",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Pferde",
+      "source_text": "s Pferd,-e"
+    },
+    {
+      "word": "Rad",
+      "display": "das Rad",
+      "part_of_speech": "noun",
+      "english": "bike; wheel",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107
+      ],
+      "tts_text": "das Rad",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Kind bekommt ein Rad.",
+          "en": "The child is getting a bike."
+        },
+        {
+          "de": "Ich fahre mit dem Rad zur Arbeit.",
+          "en": "I cycle to work."
+        },
+        {
+          "de": "Das Rad ist kaputt.",
+          "en": "The wheel is broken."
+        }
+      ],
+      "emoji": "🛞",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Räder",
+      "source_text": "s Rad,¨-er",
+      "review_note": "'Rad' can mean 'bike' or 'wheel'. Page 107 is about presents, so 'bike' comes first. Check page 107."
+    },
+    {
+      "word": "Reiseführer",
+      "display": "der Reiseführer",
+      "part_of_speech": "noun",
+      "english": "guidebook; tour guide",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106,
+        111
+      ],
+      "tts_text": "der Reiseführer",
+      "image_search": "guidebook",
+      "examples": [
+        {
+          "de": "Ich kaufe einen Reiseführer für Berlin.",
+          "en": "I'm buying a guidebook for Berlin."
+        },
+        {
+          "de": "Im Reiseführer steht viel über das Museum.",
+          "en": "The guidebook says a lot about the museum."
+        },
+        {
+          "de": "Der Reiseführer zeigt uns die Stadt.",
+          "en": "The tour guide shows us the town."
+        }
+      ],
+      "emoji": "📘",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Reiseführer",
+      "source_text": "r Reiseführer,-"
+    },
+    {
+      "word": "Ring",
+      "display": "der Ring",
+      "part_of_speech": "noun",
+      "english": "ring",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105,
+        106
+      ],
+      "tts_text": "der Ring",
+      "image_search": "ring",
+      "examples": [
+        {
+          "de": "Er schenkt ihr einen Ring.",
+          "en": "He gives her a ring."
+        },
+        {
+          "de": "Der Ring ist aus Gold.",
+          "en": "The ring is made of gold."
+        },
+        {
+          "de": "Ich habe meinen Ring verloren.",
+          "en": "I've lost my ring."
+        }
+      ],
+      "emoji": "💍",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Ringe",
+      "source_text": "r Ring,-e"
+    },
+    {
+      "word": "Schlafsack",
+      "display": "der Schlafsack",
+      "part_of_speech": "noun",
+      "english": "sleeping bag",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "der Schlafsack",
+      "image_search": "sleeping bag",
+      "examples": [
+        {
+          "de": "Ich schlafe im Schlafsack.",
+          "en": "I sleep in a sleeping bag."
+        },
+        {
+          "de": "Für Camping brauche ich einen Schlafsack.",
+          "en": "I need a sleeping bag for camping."
+        },
+        {
+          "de": "Der Schlafsack ist warm.",
+          "en": "The sleeping bag is warm."
+        }
+      ],
+      "emoji": "🛌",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Schlafsäcke",
+      "source_text": "r Schlafsack,¨-e"
+    },
+    {
+      "word": "Schluss",
+      "display": "der Schluss",
+      "part_of_speech": "noun",
+      "english": "end",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "der Schluss",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Zum Schluss gehen wir essen.",
+          "en": "At the end we go and eat."
+        },
+        {
+          "de": "Schluss für heute!",
+          "en": "That's it for today!"
+        },
+        {
+          "de": "Der Schluss des Films ist traurig.",
+          "en": "The end of the film is sad."
+        }
+      ],
+      "emoji": "🔚",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Schluss"
+    },
+    {
+      "word": "Schmuck",
+      "display": "der Schmuck",
+      "part_of_speech": "noun",
+      "english": "jewellery",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "der Schmuck",
+      "image_search": "jewellery",
+      "examples": [
+        {
+          "de": "Sie trägt viel Schmuck.",
+          "en": "She wears a lot of jewellery."
+        },
+        {
+          "de": "Der Schmuck ist teuer.",
+          "en": "The jewellery is expensive."
+        },
+        {
+          "de": "Ich schenke ihr Schmuck.",
+          "en": "I'm giving her jewellery."
+        }
+      ],
+      "emoji": "💎",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Schmuck"
+    },
+    {
+      "word": "Strom",
+      "display": "der Strom",
+      "part_of_speech": "noun",
+      "english": "electricity; power",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "der Strom",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Strom ist weg.",
+          "en": "The power is off."
+        },
+        {
+          "de": "Strom ist teuer.",
+          "en": "Electricity is expensive."
+        },
+        {
+          "de": "Das Gerät braucht viel Strom.",
+          "en": "The appliance uses a lot of electricity."
+        }
+      ],
+      "emoji": "🔋",
+      "article": "der",
+      "gender": "masculine",
+      "source_text": "r Strom"
+    },
+    {
+      "word": "Tante",
+      "display": "die Tante",
+      "part_of_speech": "noun",
+      "english": "aunt",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "die Tante",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Meine Tante wohnt in Hamburg.",
+          "en": "My aunt lives in Hamburg."
+        },
+        {
+          "de": "Ich besuche meine Tante.",
+          "en": "I'm visiting my aunt."
+        },
+        {
+          "de": "Die Tante schenkt mir ein Buch.",
+          "en": "My aunt gives me a book."
+        }
+      ],
+      "emoji": "👵",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Tanten",
+      "source_text": "e Tante,-n"
+    },
+    {
+      "word": "Tier",
+      "display": "das Tier",
+      "part_of_speech": "noun",
+      "english": "animal",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "das Tier",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Welches Tier magst du?",
+          "en": "Which animal do you like?"
+        },
+        {
+          "de": "Auf dem Hof gibt es viele Tiere.",
+          "en": "There are lots of animals on the farm."
+        },
+        {
+          "de": "Der Hund ist mein liebstes Tier.",
+          "en": "The dog is my favourite animal."
+        }
+      ],
+      "emoji": "🐾",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Tiere",
+      "source_text": "s Tier,-e"
+    },
+    {
+      "word": "Verkäuferin",
+      "display": "die Verkäuferin",
+      "part_of_speech": "noun",
+      "english": "female shop assistant",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107
+      ],
+      "tts_text": "die Verkäuferin",
+      "image_search": "shop assistant",
+      "examples": [
+        {
+          "de": "Sie ist Verkäuferin.",
+          "en": "She's a shop assistant."
+        },
+        {
+          "de": "Die Verkäuferin ist sehr nett.",
+          "en": "The shop assistant is very nice."
+        },
+        {
+          "de": "Fragen Sie die Verkäuferin!",
+          "en": "Ask the shop assistant!"
+        }
+      ],
+      "emoji": "💁‍♀️",
+      "article": "die",
+      "gender": "feminine",
+      "plural": "Verkäuferinnen",
+      "source_text": "e Verkäuferin,-nen / r Verkäufer,-"
+    },
+    {
+      "word": "Verkäufer",
+      "display": "der Verkäufer",
+      "part_of_speech": "noun",
+      "english": "male shop assistant; salesman",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107
+      ],
+      "tts_text": "der Verkäufer",
+      "image_search": "salesman",
+      "examples": [
+        {
+          "de": "Er ist Verkäufer.",
+          "en": "He's a shop assistant."
+        },
+        {
+          "de": "Der Verkäufer berät mich.",
+          "en": "The salesman advises me."
+        },
+        {
+          "de": "Der Verkäufer verkauft Computer.",
+          "en": "The salesman sells computers."
+        }
+      ],
+      "emoji": "💁‍♂️",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Verkäufer",
+      "source_text": "e Verkäuferin,-nen / r Verkäufer,-"
+    },
+    {
+      "word": "Werkzeug",
+      "display": "das Werkzeug",
+      "part_of_speech": "noun",
+      "english": "tool; tools",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "das Werkzeug",
+      "image_search": "tools",
+      "examples": [
+        {
+          "de": "Das Werkzeug liegt im Keller.",
+          "en": "The tools are in the cellar."
+        },
+        {
+          "de": "Ich brauche Werkzeug.",
+          "en": "I need some tools."
+        },
+        {
+          "de": "Er schenkt ihm Werkzeug.",
+          "en": "He gives him tools."
+        }
+      ],
+      "emoji": "🛠️",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Werkzeuge",
+      "source_text": "s Werkzeug,-e"
+    },
+    {
+      "word": "Wörterbuch",
+      "display": "das Wörterbuch",
+      "part_of_speech": "noun",
+      "english": "dictionary",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "das Wörterbuch",
+      "image_search": "dictionary",
+      "examples": [
+        {
+          "de": "Ich brauche ein Wörterbuch.",
+          "en": "I need a dictionary."
+        },
+        {
+          "de": "Schau im Wörterbuch nach!",
+          "en": "Look it up in the dictionary!"
+        },
+        {
+          "de": "Das Wörterbuch ist dick.",
+          "en": "The dictionary is thick."
+        }
+      ],
+      "emoji": "📗",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Wörterbücher",
+      "source_text": "s Wörterbuch,¨-er"
+    },
+    {
+      "word": "Wunsch",
+      "display": "der Wunsch",
+      "part_of_speech": "noun",
+      "english": "wish",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "der Wunsch",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Hast du einen Wunsch?",
+          "en": "Do you have a wish?"
+        },
+        {
+          "de": "Mein Wunsch ist ein Hund.",
+          "en": "My wish is a dog."
+        },
+        {
+          "de": "Alle guten Wünsche!",
+          "en": "All the best!"
+        }
+      ],
+      "emoji": "🌠",
+      "article": "der",
+      "gender": "masculine",
+      "plural": "Wünsche",
+      "source_text": "r Wunsch,¨-e"
+    },
+    {
+      "word": "Zelt",
+      "display": "das Zelt",
+      "part_of_speech": "noun",
+      "english": "tent",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106
+      ],
+      "tts_text": "das Zelt",
+      "image_search": "tent",
+      "examples": [
+        {
+          "de": "Wir schlafen im Zelt.",
+          "en": "We sleep in a tent."
+        },
+        {
+          "de": "Das Zelt ist klein.",
+          "en": "The tent is small."
+        },
+        {
+          "de": "Für Camping braucht man ein Zelt.",
+          "en": "You need a tent for camping."
+        }
+      ],
+      "emoji": "⛺",
+      "article": "das",
+      "gender": "neuter",
+      "plural": "Zelte",
+      "source_text": "s Zelt,-e"
+    },
+    {
+      "word": "breit",
+      "display": "breit",
+      "part_of_speech": "adjective",
+      "english": "wide; broad",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "breit",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Straße ist breit.",
+          "en": "The street is wide."
+        },
+        {
+          "de": "Das Bett ist sehr breit.",
+          "en": "The bed is very wide."
+        },
+        {
+          "de": "Der Fluss ist breit.",
+          "en": "The river is broad."
+        }
+      ],
+      "emoji": "🛣️"
+    },
+    {
+      "word": "dünn",
+      "display": "dünn",
+      "part_of_speech": "adjective",
+      "english": "thin",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "dünn",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Buch ist dünn.",
+          "en": "The book is thin."
+        },
+        {
+          "de": "Er ist sehr dünn.",
+          "en": "He's very thin."
+        },
+        {
+          "de": "Die Wand ist zu dünn.",
+          "en": "The wall is too thin."
+        }
+      ],
+      "emoji": "🥢"
+    },
+    {
+      "word": "kurz",
+      "display": "kurz",
+      "part_of_speech": "adjective",
+      "english": "short",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "kurz",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Weg ist kurz.",
+          "en": "The way is short."
+        },
+        {
+          "de": "Sie hat kurze Haare.",
+          "en": "She has short hair."
+        },
+        {
+          "de": "Der Film ist kurz.",
+          "en": "The film is short."
+        }
+      ],
+      "emoji": "🩳"
+    },
+    {
+      "word": "lang",
+      "display": "lang",
+      "part_of_speech": "adjective",
+      "english": "long",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "lang",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Weg ist lang.",
+          "en": "The way is long."
+        },
+        {
+          "de": "Sie hat lange Haare.",
+          "en": "She has long hair."
+        },
+        {
+          "de": "Der Film ist sehr lang.",
+          "en": "The film is very long."
+        }
+      ],
+      "emoji": "📏"
+    },
+    {
+      "word": "langsam",
+      "display": "langsam",
+      "part_of_speech": "adjective",
+      "english": "slow; slowly",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "langsam",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Bitte sprechen Sie langsam!",
+          "en": "Please speak slowly!"
+        },
+        {
+          "de": "Der Bus ist langsam.",
+          "en": "The bus is slow."
+        },
+        {
+          "de": "Fahr langsam!",
+          "en": "Drive slowly!"
+        }
+      ],
+      "emoji": "🐌"
+    },
+    {
+      "word": "lebendig",
+      "display": "lebendig",
+      "part_of_speech": "adjective",
+      "english": "alive; lively",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        112
+      ],
+      "tts_text": "lebendig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Fisch ist noch lebendig.",
+          "en": "The fish is still alive."
+        },
+        {
+          "de": "Die Stadt ist sehr lebendig.",
+          "en": "The town is very lively."
+        },
+        {
+          "de": "Die Party war sehr lebendig.",
+          "en": "The party was very lively."
+        }
+      ],
+      "emoji": "🐣"
+    },
+    {
+      "word": "niedrig",
+      "display": "niedrig",
+      "part_of_speech": "adjective",
+      "english": "low",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "niedrig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Der Tisch ist niedrig.",
+          "en": "The table is low."
+        },
+        {
+          "de": "Die Miete ist niedrig.",
+          "en": "The rent is low."
+        },
+        {
+          "de": "Die Tür ist sehr niedrig.",
+          "en": "The door is very low."
+        }
+      ],
+      "emoji": "🔽"
+    },
+    {
+      "word": "richtig",
+      "display": "richtig",
+      "part_of_speech": "adjective",
+      "english": "right; correct",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        113
+      ],
+      "tts_text": "richtig",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Antwort ist richtig.",
+          "en": "The answer is right."
+        },
+        {
+          "de": "Das ist richtig.",
+          "en": "That's correct."
+        },
+        {
+          "de": "Ist das der richtige Weg?",
+          "en": "Is this the right way?"
+        }
+      ],
+      "emoji": "🟢"
+    },
+    {
+      "word": "schmal",
+      "display": "schmal",
+      "part_of_speech": "adjective",
+      "english": "narrow",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "schmal",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Die Straße ist schmal.",
+          "en": "The street is narrow."
+        },
+        {
+          "de": "Das Bett ist zu schmal.",
+          "en": "The bed is too narrow."
+        },
+        {
+          "de": "Der Weg ist sehr schmal.",
+          "en": "The path is very narrow."
+        }
+      ],
+      "emoji": "🧵"
+    },
+    {
+      "word": "schnell",
+      "display": "schnell",
+      "part_of_speech": "adjective",
+      "english": "fast; quick",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "schnell",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Auto ist schnell.",
+          "en": "The car is fast."
+        },
+        {
+          "de": "Komm schnell!",
+          "en": "Come quickly!"
+        },
+        {
+          "de": "Er läuft sehr schnell.",
+          "en": "He runs very fast."
+        }
+      ],
+      "emoji": "🏎️"
+    },
+    {
+      "word": "wunderbar",
+      "display": "wunderbar",
+      "part_of_speech": "adjective",
+      "english": "wonderful",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        110
+      ],
+      "tts_text": "wunderbar",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Das Wetter ist wunderbar.",
+          "en": "The weather is wonderful."
+        },
+        {
+          "de": "Die Party war wunderbar.",
+          "en": "The party was wonderful."
+        },
+        {
+          "de": "Das ist eine wunderbare Idee.",
+          "en": "That's a wonderful idea."
+        }
+      ],
+      "emoji": "🎆"
+    },
+    {
+      "word": "irgendwann",
+      "display": "irgendwann",
+      "part_of_speech": "adverb",
+      "english": "sometime; at some point",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        114
+      ],
+      "tts_text": "irgendwann",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Irgendwann fahre ich nach Berlin.",
+          "en": "Some day I'll go to Berlin."
+        },
+        {
+          "de": "Komm irgendwann vorbei!",
+          "en": "Come by sometime!"
+        },
+        {
+          "de": "Irgendwann verstehe ich das.",
+          "en": "At some point I'll understand that."
+        }
+      ],
+      "emoji": "🎐"
+    },
+    {
+      "word": "Weihnachten",
+      "display": "Weihnachten",
+      "part_of_speech": "noun",
+      "english": "Christmas",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        105
+      ],
+      "tts_text": "Weihnachten",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Frohe Weihnachten!",
+          "en": "Merry Christmas!"
+        },
+        {
+          "de": "Was schenkst du zu Weihnachten?",
+          "en": "What are you giving for Christmas?"
+        },
+        {
+          "de": "Weihnachten feiern wir zu Hause.",
+          "en": "We celebrate Christmas at home."
+        }
+      ],
+      "emoji": "🎅",
+      "source_text": "(s) Weihnachten"
+    },
+    {
+      "word": "deshalb",
+      "display": "deshalb",
+      "part_of_speech": "adverb",
+      "english": "that's why; therefore",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        107,
+        114
+      ],
+      "tts_text": "deshalb",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+          "en": "I'm ill, so I'm staying at home."
+        },
+        {
+          "de": "Deshalb komme ich nicht.",
+          "en": "That's why I'm not coming."
+        },
+        {
+          "de": "Er hat Geburtstag, deshalb feiern wir.",
+          "en": "It's his birthday, that's why we're celebrating."
+        }
+      ],
+      "emoji": "⤵️"
+    },
+    {
+      "word": "selber",
+      "display": "selber",
+      "part_of_speech": "adverb",
+      "english": "myself; yourself; himself (etc.)",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        106,
+        116
+      ],
+      "tts_text": "selber",
+      "image_search": null,
+      "examples": [
+        {
+          "de": "Ich mache das selber.",
+          "en": "I'll do it myself."
+        },
+        {
+          "de": "Hast du den Kuchen selber gebacken?",
+          "en": "Did you bake the cake yourself?"
+        },
+        {
+          "de": "Er repariert das Rad selber.",
+          "en": "He's repairing the bike himself."
+        }
+      ],
+      "emoji": "🤳"
+    }
+  ],
+  "expressions": [
+    {
+      "text": "zu Ende",
+      "english": "over; finished",
+      "cefr": "A1",
+      "lesson": 9,
+      "references": [
+        108
+      ],
+      "tts_text": "zu Ende",
+      "example": "Der Film ist zu Ende."
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Definiter Artikel und Nomen im Dativ",
+      "english_topic": "Definite article and nouns in the dative",
+      "section_reference": "§3",
+      "forms": {
+        "singular": {
+          "masculine": "dem Stuhl",
+          "feminine": "der Lampe",
+          "neuter": "dem Klavier"
+        },
+        "plural": [
+          "den Stühlen",
+          "den Lampen",
+          "den Klavieren"
+        ]
+      }
+    },
+    {
+      "topic": "Indefiniter Artikel, Possessivartikel, Negation im Dativ",
+      "english_topic": "Indefinite article, possessive articles and negation in the dative",
+      "section_reference": "§3, §6",
+      "forms": {
+        "masculine": {
+          "indefinite": "einem Stuhl",
+          "possessive": "meinem/seinem/deinem/Ihrem Stuhl",
+          "negation": "keinem Stuhl"
+        },
+        "feminine": {
+          "indefinite": "einer Lampe",
+          "possessive": "meiner/seiner/deiner/Ihrer Lampe",
+          "negation": "keiner Lampe"
+        },
+        "neuter": {
+          "indefinite": "einem Regal",
+          "possessive": "meinem/seinem/deinem/Ihrem Regal",
+          "negation": "keinem Regal"
+        },
+        "plural": {
+          "indefinite": "Stühlen/Lampen/Regalen",
+          "possessive": "meinen/seinen/deinen/Ihren Stühlen/Lampen/Regalen",
+          "negation": "keinen Stühlen/Lampen/Regalen"
+        }
+      }
+    },
+    {
+      "topic": "Personalpronomen im Dativ",
+      "english_topic": "Personal pronouns in the dative",
+      "section_reference": "§11",
+      "examples": {
+        "ich": "Bitte helfen Sie mir.",
+        "du": "Ich kann dir das erklären.",
+        "Sie": "Ich kann Ihnen das erklären.",
+        "er/es": "Das Essen schmeckt ihm nicht.",
+        "sie": "Hast du ihr schon geantwortet?",
+        "wir": "Herr Abt, Sie müssen uns helfen.",
+        "ihr": "Gehört der Hund euch?",
+        "Sie (plural)": "Gehört der Hund Ihnen?",
+        "sie (plural)": "Zeigst du ihnen ihre Zimmer?"
+      }
+    },
+    {
+      "topic": "Verben mit Dativergänzung",
+      "english_topic": "Verbs with a dative object",
+      "section_reference": "§3, §11, §38, §42",
+      "forms": {
+        "dative only": {
+          "antworten": "Was soll ich dem Kunden antworten?",
+          "fehlen": "Was fehlt dir denn?",
+          "gehören": "Gehört dieser Discman einem Schüler?",
+          "helfen": "Kannst du der Frau dort helfen?",
+          "schmecken": "Hoffentlich schmeckt der Kuchen den Kindern."
+        },
+        "dative and accusative": {
+          "geben": "Komm, ich gebe dir ein Buch.",
+          "schenken": "Was kann man einem Mädchen schenken?",
+          "zeigen": "Zeigen Sie dem Herrn da die Firma, bitte.",
+          "erklären": "Können Sie mir diesen Ausdruck erklären?"
+        }
+      }
+    }
+  ]
+}

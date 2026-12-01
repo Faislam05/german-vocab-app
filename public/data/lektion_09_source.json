@@ -1,0 +1,679 @@
+{
+  "lesson": 9,
+  "title": "Lektion 9",
+  "source_pages": [
+    101,
+    102
+  ],
+  "status": "clean_source_extraction",
+  "notes": [
+    "references are the page numbers printed next to each vocabulary item in the book",
+    "noun article codes as printed: r = der, e = die, s = das",
+    "plural notation as printed: ,-n adds -n; ,¨-e adds -e with umlaut; ,¨-er adds -er with umlaut; ,¨ adds only an umlaut; ,- means no change"
+  ],
+  "vocabulary": {
+    "verbs": [
+      {
+        "text": "behalten",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "beraten",
+        "references": [
+          108
+        ]
+      },
+      {
+        "text": "einschalten",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "erklären",
+        "references": [
+          107
+        ]
+      },
+      {
+        "text": "freuen",
+        "references": [
+          105
+        ]
+      },
+      {
+        "text": "gebrauchen",
+        "references": [
+          113
+        ]
+      },
+      {
+        "text": "gefallen",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "laufen",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "lieben",
+        "references": [
+          107,
+          114
+        ]
+      },
+      {
+        "text": "nennen",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "passen",
+        "references": [
+          107,
+          113
+        ]
+      },
+      {
+        "text": "reichen",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "schenken",
+        "references": [
+          105,
+          107,
+          108
+        ]
+      },
+      {
+        "text": "sterben",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "tragen",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "verkaufen",
+        "references": [
+          15,
+          110
+        ]
+      },
+      {
+        "text": "verlassen",
+        "references": [
+          116
+        ]
+      },
+      {
+        "text": "zeigen",
+        "references": [
+          68,
+          107,
+          111
+        ]
+      },
+      {
+        "text": "zusammengehören",
+        "references": [
+          113
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "text": "Abschnitt",
+        "printed": "r Abschnitt,-e",
+        "references": [
+          113
+        ]
+      },
+      {
+        "text": "Bekannte",
+        "printed": "e/r Bekannte,-n (ein Bekannter)",
+        "references": [
+          109
+        ]
+      },
+      {
+        "text": "Beschäftigung",
+        "printed": "e Beschäftigung,-en",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Camping",
+        "printed": "s Camping",
+        "references": [
+          106,
+          108
+        ]
+      },
+      {
+        "text": "CD",
+        "printed": "e CD,-s",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Chance",
+        "printed": "e Chance,-n",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Computer",
+        "printed": "r Computer,-",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Datei",
+        "printed": "e Datei,-en",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "Erinnerung",
+        "printed": "e Erinnerung,-en",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "Feier",
+        "printed": "e Feier,-n",
+        "references": [
+          109
+        ]
+      },
+      {
+        "text": "Fernseher",
+        "printed": "r Fernseher,-",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "Feuerzeug",
+        "printed": "s Feuerzeug,-e",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Führerschein",
+        "printed": "r Führerschein,-e",
+        "references": [
+          109
+        ]
+      },
+      {
+        "text": "Geburtstag",
+        "printed": "r Geburtstag,-e",
+        "references": [
+          18,
+          107
+        ]
+      },
+      {
+        "text": "Gegenstand",
+        "printed": "r Gegenstand,¨-e",
+        "references": [
+          115
+        ]
+      },
+      {
+        "text": "Gerät",
+        "printed": "s Gerät,-e",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "Großstadt",
+        "printed": "e Großstadt,¨-e",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Handtasche",
+        "printed": "e Handtasche,-n",
+        "references": [
+          113
+        ]
+      },
+      {
+        "text": "Hilfe",
+        "printed": "e Hilfe",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "Holz",
+        "printed": "s Holz",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "Huhn",
+        "printed": "s Huhn,¨-er",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Hund",
+        "printed": "r Hund,-e",
+        "references": [
+          106,
+          114
+        ]
+      },
+      {
+        "text": "Information",
+        "printed": "e Information,-en",
+        "references": [
+          67,
+          112
+        ]
+      },
+      {
+        "text": "Ingenieurin/Ingenieur",
+        "printed": "e Ingenieurin,-nen / r Ingenieur,-e",
+        "references": [
+          14,
+          108
+        ]
+      },
+      {
+        "text": "Kette",
+        "printed": "e Kette,-n",
+        "references": [
+          105,
+          106,
+          107
+        ]
+      },
+      {
+        "text": "Klima",
+        "printed": "s Klima",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "König",
+        "printed": "r König,-e",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "Kuh",
+        "printed": "e Kuh,¨-e",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Kunde",
+        "printed": "r Kunde,-n",
+        "references": [
+          112,
+          114
+        ]
+      },
+      {
+        "text": "Möbel",
+        "printed": "Möbel (plural)",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "Motorrad",
+        "printed": "s Motorrad,¨-er",
+        "references": [
+          115
+        ]
+      },
+      {
+        "text": "Party",
+        "printed": "e Party,-s",
+        "references": [
+          105,
+          108
+        ]
+      },
+      {
+        "text": "Pfeife",
+        "printed": "e Pfeife,-n",
+        "references": [
+          105,
+          106,
+          115
+        ]
+      },
+      {
+        "text": "Pferd",
+        "printed": "s Pferd,-e",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Rad",
+        "printed": "s Rad,¨-er",
+        "references": [
+          107
+        ]
+      },
+      {
+        "text": "Reiseführer",
+        "printed": "r Reiseführer,-",
+        "references": [
+          106,
+          111
+        ]
+      },
+      {
+        "text": "Ring",
+        "printed": "r Ring,-e",
+        "references": [
+          105,
+          106
+        ]
+      },
+      {
+        "text": "Schlafsack",
+        "printed": "r Schlafsack,¨-e",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Schluss",
+        "printed": "r Schluss",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Schmuck",
+        "printed": "r Schmuck",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Strom",
+        "printed": "r Strom",
+        "references": [
+          113
+        ]
+      },
+      {
+        "text": "Tante",
+        "printed": "e Tante,-n",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Tier",
+        "printed": "s Tier,-e",
+        "references": [
+          114
+        ]
+      },
+      {
+        "text": "Verkäuferin/Verkäufer",
+        "printed": "e Verkäuferin,-nen / r Verkäufer,-",
+        "references": [
+          107
+        ]
+      },
+      {
+        "text": "(s) Weihnachten",
+        "references": [
+          105
+        ]
+      },
+      {
+        "text": "Werkzeug",
+        "printed": "s Werkzeug,-e",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Wörterbuch",
+        "printed": "s Wörterbuch,¨-er",
+        "references": [
+          106
+        ]
+      },
+      {
+        "text": "Wunsch",
+        "printed": "r Wunsch,¨-e",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "Zelt",
+        "printed": "s Zelt,-e",
+        "references": [
+          106
+        ]
+      }
+    ],
+    "adjectives": [
+      {
+        "text": "breit",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "dünn",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "kurz",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "lang",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "langsam",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "lebendig",
+        "references": [
+          112
+        ]
+      },
+      {
+        "text": "niedrig",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "richtig",
+        "references": [
+          113
+        ]
+      },
+      {
+        "text": "schmal",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "schnell",
+        "references": [
+          110
+        ]
+      },
+      {
+        "text": "wunderbar",
+        "references": [
+          110
+        ]
+      }
+    ],
+    "adverbs": [
+      {
+        "text": "irgendwann",
+        "references": [
+          114
+        ]
+      }
+    ],
+    "function_words": [
+      {
+        "text": "deshalb",
+        "references": [
+          107,
+          114
+        ]
+      },
+      {
+        "text": "selber",
+        "references": [
+          106,
+          116
+        ]
+      }
+    ]
+  },
+  "expressions": [
+    {
+      "text": "zu Ende",
+      "references": [
+        108
+      ]
+    }
+  ],
+  "abbreviations": [],
+  "grammar": [
+    {
+      "topic": "Definiter Artikel und Nomen im Dativ",
+      "english_topic": "Definite article and nouns in the dative",
+      "section_reference": "§3",
+      "forms": {
+        "singular": {
+          "masculine": "dem Stuhl",
+          "feminine": "der Lampe",
+          "neuter": "dem Klavier"
+        },
+        "plural": [
+          "den Stühlen",
+          "den Lampen",
+          "den Klavieren"
+        ]
+      }
+    },
+    {
+      "topic": "Indefiniter Artikel, Possessivartikel, Negation im Dativ",
+      "english_topic": "Indefinite article, possessive articles and negation in the dative",
+      "section_reference": "§3, §6",
+      "forms": {
+        "masculine": {
+          "indefinite": "einem Stuhl",
+          "possessive": "meinem/seinem/deinem/Ihrem Stuhl",
+          "negation": "keinem Stuhl"
+        },
+        "feminine": {
+          "indefinite": "einer Lampe",
+          "possessive": "meiner/seiner/deiner/Ihrer Lampe",
+          "negation": "keiner Lampe"
+        },
+        "neuter": {
+          "indefinite": "einem Regal",
+          "possessive": "meinem/seinem/deinem/Ihrem Regal",
+          "negation": "keinem Regal"
+        },
+        "plural": {
+          "indefinite": "Stühlen/Lampen/Regalen",
+          "possessive": "meinen/seinen/deinen/Ihren Stühlen/Lampen/Regalen",
+          "negation": "keinen Stühlen/Lampen/Regalen"
+        }
+      }
+    },
+    {
+      "topic": "Personalpronomen im Dativ",
+      "english_topic": "Personal pronouns in the dative",
+      "section_reference": "§11",
+      "examples": {
+        "ich": "Bitte helfen Sie mir.",
+        "du": "Ich kann dir das erklären.",
+        "Sie": "Ich kann Ihnen das erklären.",
+        "er/es": "Das Essen schmeckt ihm nicht.",
+        "sie": "Hast du ihr schon geantwortet?",
+        "wir": "Herr Abt, Sie müssen uns helfen.",
+        "ihr": "Gehört der Hund euch?",
+        "Sie (plural)": "Gehört der Hund Ihnen?",
+        "sie (plural)": "Zeigst du ihnen ihre Zimmer?"
+      }
+    },
+    {
+      "topic": "Verben mit Dativergänzung",
+      "english_topic": "Verbs with a dative object",
+      "section_reference": "§3, §11, §38, §42",
+      "forms": {
+        "dative only": {
+          "antworten": "Was soll ich dem Kunden antworten?",
+          "fehlen": "Was fehlt dir denn?",
+          "gehören": "Gehört dieser Discman einem Schüler?",
+          "helfen": "Kannst du der Frau dort helfen?",
+          "schmecken": "Hoffentlich schmeckt der Kuchen den Kindern."
+        },
+        "dative and accusative": {
+          "geben": "Komm, ich gebe dir ein Buch.",
+          "schenken": "Was kann man einem Mädchen schenken?",
+          "zeigen": "Zeigen Sie dem Herrn da die Firma, bitte.",
+          "erklären": "Können Sie mir diesen Ausdruck erklären?"
+        }
+      }
+    }
+  ]
+}
