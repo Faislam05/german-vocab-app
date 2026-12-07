@@ -1,5 +1,6 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Figtree, Fraunces } from "next/font/google";
+import ServiceWorker from "@/components/ServiceWorker";
 import "./globals.css";
 
 // Two fonts (see "Design" in PROJECT_CONTEXT.md):
@@ -17,8 +18,20 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "German A1 Vocabulary",
-  description: "Flashcards for German A1 vocabulary, lesson by lesson.",
+  title: "WortWerkstatt",
+  description: "German vocabulary flashcards, lesson by lesson.",
+  // On iPhone, "Add to Home Screen" opens it full screen like an app
+  // (the icon is src/app/apple-icon.png, the rest is in manifest.ts)
+  appleWebApp: {
+    capable: true,
+    title: "WortWerkstatt",
+    statusBarStyle: "default",
+  },
+};
+
+// The colour of the phone's status bar (time, battery): the page colour
+export const viewport: Viewport = {
+  themeColor: "#fbfbf8",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -27,7 +40,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${figtree.variable} ${fraunces.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <ServiceWorker />
+      </body>
     </html>
   );
 }

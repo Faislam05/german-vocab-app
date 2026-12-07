@@ -28,13 +28,30 @@ The project is currently a web app built with Next.js.
 - localStorage
 - Git
 - GitHub
+- Vercel (hosting)
+- PWA (manifest + service worker)
 - VS Code
 
-The app currently runs locally using:
+The app runs locally using:
 
 ```bash
 npm run dev
 ```
+
+---
+
+## Online (Vercel) and app on the phone (PWA)
+
+- **Online:** https://wortwerkstatt.vercel.app (Vercel, free Hobby plan, project "wortwerk"). Every push to `main` on GitHub goes online by itself within about a minute. The first address, wortwerk-five.vercel.app, still works, but always use **wortwerkstatt**: progress is saved per address. (wortwerk.vercel.app belongs to someone else.) The name was chosen so it still fits when grammar and levels A2–C2 come later.
+- **App name:** WortWerkstatt (browser tab, home-screen icon).
+- **PWA** (installable app, works offline):
+  - `src/app/manifest.ts`: name, colours, full screen, portrait, icons.
+  - Icons: the fox head on highlighter yellow (#ffe066). `public/icons/` (192, 512, and a "maskable" 512 with more space around the fox, for Android's round icons), `src/app/apple-icon.png` (iPhone), `src/app/icon.png` (browser tab).
+  - `public/sw.js`: the service worker. It saves the pages, the app code, the word lists and the fox pictures (about 2 MB), so the app works offline. Pages come from the internet first (always the newest version); word lists and pictures from the saved copy, refreshed in the background. It refreshes its copies at most every 12 hours. It reads `lessons.json`, so new lessons are saved automatically.
+  - `src/components/ServiceWorker.tsx` starts it (only in the built app, not in `npm run dev`).
+  - `next.config.ts`: `sw.js` is never cached by the browser, so phones always get its newest version.
+- **Install:** iPhone: open the address in Safari, Share → "Add to Home Screen". Android: Chrome menu → "Install app" (or "Add to Home screen").
+- Progress stays in the browser (localStorage), separately for each address and, on iPhone, separately for the installed app and Safari.
 
 ---
 
