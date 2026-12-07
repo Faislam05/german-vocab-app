@@ -1,4 +1,5 @@
 import ExampleSentences from "@/components/ExampleSentences";
+import FitText from "@/components/FitText";
 import { SpeakerIcon, speakGerman } from "@/components/ListenButton";
 import { VocabularyCard, formatPartOfSpeech } from "@/lib/vocabulary";
 
@@ -152,12 +153,12 @@ export default function WordCard({
                 )}
               </div>
 
-              {/* Line 2: the word. Every word has the same size: the
-                  size at which the longest word (Krankenschwester) still
-                  fits on one line on a small phone */}
-              <h1 className="h-9 mt-0.5 font-serif font-semibold text-[21px] sm:text-3xl leading-9 whitespace-nowrap">
+              {/* Line 2: the word. Every word has the same size; only a
+                  rare word too long for the line (5 of 1,019 on a small
+                  phone) shrinks itself just enough to fit */}
+              <h1 className="h-9 mt-0.5 font-serif font-semibold text-2xl sm:text-3xl leading-9 whitespace-nowrap">
                 {germanVisible ? (
-                  <span className={`block ${revealGerman}`}>{rest}</span>
+                  <FitText className={revealGerman}>{rest}</FitText>
                 ) : (
                   // Placeholder for the hidden German word
                   <>
@@ -199,11 +200,11 @@ export default function WordCard({
                   <dt className="w-[66px] shrink-0 whitespace-nowrap text-[11px] font-bold uppercase tracking-wide text-white/50">
                     Plural
                   </dt>
-                  <dd className="font-semibold truncate">
+                  <dd className="flex-1 min-w-0 font-semibold">
                     {showAnswer ? (
-                      <span className="reveal-fade inline-block">
+                      <FitText className="reveal-fade">
                         {word.plural || "N/A"}
-                      </span>
+                      </FitText>
                     ) : (
                       // keeps the row's height while it is empty
                       <span className="invisible">–</span>
