@@ -82,7 +82,7 @@ Lesson data lives in JSON files inside:
 public/data/
 ```
 
-`public/data/lessons.json` lists every chapter of the book (all 10) with `lesson`, `title` ("Lektion 2"), `chapter` (German chapter title), `chapter_en` (its English meaning) and `file`. `file` is the lesson's data file, or `null` when its words are not added yet (shown as a placeholder on Home). The app loads that list first, then every lesson file in it (`useBook()` / `useLessons()` in `src/lib/useLessons.ts`).
+`public/data/lessons.json` lists every chapter of the book (all 10) with `lesson`, `title` ("Lektion 2"), `chapter` (German chapter title), `chapter_en` (its English meaning) and `file`. `file` is the lesson's data file, or `null` when its words are not added yet (shown as a placeholder on the Lessons screen). The app loads that list first, then every lesson file in it (`useBook()` / `useLessons()` in `src/lib/useLessons.ts`).
 
 Current lessons:
 
@@ -131,7 +131,18 @@ Each enriched lesson file contains:
 
 # App Screens
 
-The app has three screens: Home → Lesson → Study, plus a one-time Welcome screen and a Profile screen.
+The app has a **tab bar** with four tabs: **Today** (`/`, where the app opens), **Lessons**, **Practice** and **Profile**. Lessons → Lesson → Study goes deeper. There is also a one-time Welcome screen.
+
+## Tab bar
+
+Like most phone apps (`src/components/TabBar.tsx`):
+
+- **Phones:** fixed to the bottom of the screen. Line icons (calendar, book, target) and the fox face for Profile; the open tab's icon is filled and sits on a yellow pill.
+- **Wider screens:** a sidebar on the left with "WortWerkstatt" on top; the open tab's row is yellow.
+- Shown on the screens in `src/app/(tabs)/` (Today, Lessons, Practice, Profile and the lesson pages), via `src/app/(tabs)/layout.tsx`. `(tabs)` is a "route group": it groups screens under one layout and is not part of the web address.
+- **Hidden while studying:** Study, Daily review and Welcome are outside `(tabs)`, so there is room for the study buttons and nothing distracts.
+- A lesson page (`/lesson/3`) highlights the Lessons tab.
+- Added 2026-12-08, after the app became a PWA (in Safari's browser view the browser's own bottom bar would sit right under it).
 
 ## Welcome screen (`/welcome`)
 
@@ -144,37 +155,37 @@ Shown only the first time the app is opened (`src/app/welcome/page.tsx`): "Hallo
 - Once you have started (something learned or Mastered), the A1 card shows the same two-tone progress bar and key as Home (`src/components/ProgressBar.tsx`, shared by both screens; `getProgress()` there computes the numbers). New users see no bar and the line "Not sure? Start with A1"; that line is hidden when changing level.
 - Later idea: more books per level, and other languages above levels (Language → Level → Book → Lesson). Progress is saved by the German word, so the same word in two books would share progress; other languages would need their own progress keys.
 
-## Home screen (`/`)
+## Today screen (`/`)
 
-The overview of the whole book (`src/app/page.tsx`). It shows:
+Where the app opens (`src/app/(tabs)/page.tsx`). Calm on purpose: what to do today, and where you left off.
 
-- "German A1" (your level), the **profile button** at the top right (the fox face on dark yellow, opens Profile), and overall progress: "Learned X | Mastered Y of Z words" (see "Daily Review") and a **two-tone bar** (`ProgressBar`, also used on Welcome): dark yellow = Mastered, light yellow = learned in Daily review but not Mastered yet. Under it a key: "16% learned · 4% mastered".
+- "German A1" (your level), overall progress "Learned X | Mastered Y of Z words" and the **two-tone bar** (`ProgressBar`, also on Welcome and Profile): dark yellow = Mastered, light yellow = learned in Daily review but not Mastered yet, with a key "16% learned · 4% mastered".
 - **Today** card (dark, the main button, with a small reading fox): opens Daily review (see "Daily Review"), e.g. "10 new words, 6 to review", or "All done for today ✓" (light, with a small sleeping fox: "See you tomorrow, or learn more") when nothing is left.
-- **Continue** card (same size as Today, three lines, but light so Today stays the main button; below Today on phones, next to it on wider screens): one tap back to the last Study session (same lesson, filter, direction and word type), e.g. "Continue / Lektion 2: Gegenstände in Haus und Haushalt / Verbs, Learning words (14), English → German". Hidden until the Study screen has been used once. The last session is saved in localStorage (`lastStudy`) by the Study screen.
-- **Lessons**: one card per chapter of the book (all 10, from `lessons.json`) with the German chapter title, its English meaning, word count and a Mastered bar. Chapters whose words are not added yet are dashed placeholders ("Not added yet") that cannot be clicked. An "All lessons" card studies every added lesson together.
-- **Practice**: dashed "Coming soon" placeholders for the planned activities (der / die / das quiz, Expressions, Grammar). They are listed in `PRACTICE_IDEAS` in `src/app/page.tsx`.
+- **Continue**: a slim line under Today ("↻ Continue: Lektion 2: …", and below it e.g. "Learning words (14), German → English"): one tap back to the last Study session (same lesson, filter, direction and word type). Hidden until the Study screen has been used once. Saved in localStorage (`lastStudy`) by the Study screen.
+- Sends you to Welcome when no level is saved yet.
 
-Layout (phone and desktop):
+## Lessons screen (`/lessons`)
 
-- Home is exactly one screen tall (`h-dvh`) with two parts: a **fixed top** (title, overall progress, Continue card, and the "Lessons" / "Practice" headings) and a **scroll area** below it.
-- In the scroll area there are two columns, on phones too: Lessons on the left (a bit wider, `3fr`) and Practice on the right (`2fr`). On desktop Lessons take two-thirds with two cards per row, Practice one-third.
-- Practice is `sticky`, so only the lesson list moves when you scroll.
-- On desktop everything fits without scrolling. On a small phone (375×667) the scroll area is about 260px tall (2–3 lessons visible at a time); on a normal phone (390×844) about 437px.
+Every chapter of the book (`src/app/(tabs)/lessons/page.tsx`, from `lessons.json`), full width: the lesson number in a dark square (like the lesson page cover), the German chapter title (up to two lines), its English meaning, a Mastered bar and "107 words · 1%". Chapters not added yet are dashed and cannot be tapped. "All lessons" (∑ on yellow) studies every lesson together.
+
+## Practice screen (`/practice`)
+
+Other ways to practise (`src/app/(tabs)/practice/page.tsx`): for now dashed "Coming soon" cards with a short description: der / die / das (the first one planned), Expressions, Grammar.
 
 ## Profile screen (`/profile`)
 
-Opened with the fox button at the top right of Home (`src/app/profile/page.tsx`). Same layout as the Lesson screen ("← Home", dark cover, white card):
+The fox tab (`src/app/(tabs)/profile/page.tsx`). Same layout as the Lesson screen (dark cover, white card):
 
 - **Cover**: the fox face on dark yellow, "German A1", "Beginner, X learned, Y mastered", and the progress bar.
-- **Settings card**: **Level** ("Change" opens Welcome) and **Tips** ("Show again" turns the first-time tips back on and goes to Home).
-- A dashed "Streak and stats, coming soon" placeholder. Planned here later: streak, words per day, daily goal, reset progress.
+- **Settings card**: **Level** ("Change" opens Welcome) and **Tips** ("Show again" turns the first-time tips back on and goes to Today).
+- A dashed "Streak and stats, coming soon" placeholder. Planned here later: streak, words per day, daily goal, reset progress, export / import progress.
 
 ## Lesson screen (`/lesson/2` or `/lesson/all`)
 
 The choices for studying one lesson (`src/app/lesson/[id]/`). `[id]` in the folder name means "any value": Next.js passes it in as `params.id` (read with `await` in this Next.js version). It shows:
 
-- "← Home" button (white pill)
-- a dark **cover** (graphite, like the Today card on Home): the lesson number in a white square, "Lektion 2", the German chapter title (always room for two lines, so every cover has the same height), its English meaning and the word count (one line), and the **two-tone bar** from Home (learned / mastered) with "18% learned · 4% mastered". The **peeking fox** holds on to the bar with its paws where the progress ends, so it moves along as you learn (kept inside the bar at 0% and 100%)
+- "← Lessons" button (white pill)
+- a dark **cover** (graphite, like the Today card): the lesson number in a white square, "Lektion 2", the German chapter title (always room for two lines, so every cover has the same height), its English meaning and the word count (one line), and the **two-tone bar** from Today (learned / mastered) with "18% learned · 4% mastered". The **peeking fox** holds on to the bar with its paws where the progress ends, so it moves along as you learn (kept inside the bar at 0% and 100%)
 - a white **settings card** ("how you'll study") with two small labelled groups:
   - **Word type** chips (see "Word Type Filter"): "All 76" on its own full-width row, then `Nouns 43` `Verbs 16` … which stretch (`grow`) so every row ends flush at the right edge, in a fixed order; on short screens (under 700px tall) they are one row you can swipe sideways. (Re-ordering chips to pack rows was considered and rejected: the order would change per lesson and screen.)
   - **Direction**: two rounded buttons, German → English and English → German (see "Study Direction")
@@ -184,9 +195,9 @@ The choices for studying one lesson (`src/app/lesson/[id]/`). `[id]` in the fold
   - Review Mastered words → `filter=mastered`
 - a keyboard shortcut hint (only on computers, hidden on phones)
 
-Layout: one centred column on all screens, the same width as the Study card (`max-w-lg`), so going from Lesson to Study does not shift sideways. It starts at the same top position as Home (no vertical centring).
+Layout: one centred column on all screens, the same width as the Study card (`max-w-lg`), so going from Lesson to Study does not shift sideways. It starts at the same top position as the other tab screens (no vertical centring).
 
-A chapter that is not added yet (e.g. `/lesson/5`) shows "The words of this lesson are not added yet"; an unknown number shows "Lesson not found". Both have a "Back to Home" button.
+A chapter that is not added yet (e.g. `/lesson/5`) shows "The words of this lesson are not added yet"; an unknown number shows "Lesson not found". Both have a "Back to Lessons" button.
 
 ## Study screen (`/study`)
 
@@ -599,7 +610,7 @@ The cards (Study and Daily review) follow a "dark word card" mockup made by the 
   - rows: WORD TYPE and PLURAL (shown once revealed)
   - right: the level badge (`cefr`) and the emoji, big, in a picture area that fills the rest of the right side. (Later idea: own pictures from a ChatGPT sheet, since emojis fill their box differently.)
   - English → German uses the same lines: the meaning is the question, the word's line shows a dashed blank until revealed.
-- **Buttons** (`.btn-primary` / `.btn-secondary`): fully rounded "game buttons" with a thicker bottom edge (hard shadow) that sink 4px when pressed. Primary = filled in the card's accent (Show meaning, Next, Got it); secondary = white with an accent border (←, Again, the star when not Mastered). "← Back" (Study) and "← Home" (Daily review) are white `btn-secondary` pills. Top-bar switches (shuffle, Flashcard) are white pills, filled with the accent when on. Off the cards the accent is graphite (`:root`), so the Lesson screen uses graphite game buttons. On dark backgrounds (the done screen) there are `.btn-light` (white button) and `.btn-outline-light` (white outline).
+- **Buttons** (`.btn-primary` / `.btn-secondary`): fully rounded "game buttons" with a thicker bottom edge (hard shadow) that sink 4px when pressed. Primary = filled in the card's accent (Show meaning, Next, Got it); secondary = white with an accent border (←, Again, the star when not Mastered). "← Back" (Study) and "← Today" (Daily review) are white `btn-secondary` pills. Top-bar switches (shuffle, Flashcard) are white pills, filled with the accent when on. Off the cards the accent is graphite (`:root`), so the Lesson screen uses graphite game buttons. On dark backgrounds (the done screen) there are `.btn-light` (white button) and `.btn-outline-light` (white outline).
 - **Examples panel:** frosted white panel with a small "EXAMPLE SENTENCES" heading, round listen button per sentence, German bold, English italic, thin dividers in the accent colour.
 - Pages without a word (e.g. "No words here") use the frosted card with a grey glow.
 
@@ -617,10 +628,10 @@ A friendly fox, used for **moments** (hello, well done, nothing to do), not on e
 | waving | Welcome screen, next to "Hallo!" |
 | celebrating | Daily review "All done for today", with "Super!" |
 | sleeping | Daily review "Nothing due right now" |
-| sleeping (small) | Home, on the Today card when all is done for today ("See you tomorrow, or learn more") |
-| reading | Home, on the dark Today card while there are words to learn or review ("Learn new words, repeat old ones") |
+| sleeping (small) | Today screen, on the Today card when all is done for today ("See you tomorrow, or learn more") |
+| reading | Today screen, on the dark Today card while there are words to learn or review ("Learn new words, repeat old ones") |
 | encouraging | Daily review, after **Again**: pops up over the picture on the dark card saying "Kein Problem!" for about 1.5s, then fades away (`.fox-moment`, passed as `overPicture`); the card doesn't change size, and taps go through it |
-| head | Profile button on Home and the Profile cover (on dark yellow); also the future logo / app icon |
+| head | Profile tab and the Profile cover (on dark yellow); also the app icon (on highlighter yellow) |
 | peeking | Lesson screen, holding on to the progress bar where your progress ends (30px) |
 | presenting | Every first-time tip, on the bubble's side away from the highlighted thing: sitting on top of the bubble, or standing under it (56px); hidden if there is no room on screen |
 
@@ -630,7 +641,7 @@ Ready but not used yet (PNGs on the Desktop): thinking (der/die/das quiz), neutr
 
 # Daily Review
 
-"Learn 10 new words a day, and review old words just before you forget them." Opened with the **Today** card on Home (`/review`). Logic in `src/lib/review.ts`, screen in `src/app/review/`.
+"Learn 10 new words a day, and review old words just before you forget them." Opened with the **Today** card on the Today screen (`/review`). Logic in `src/lib/review.ts`, screen in `src/app/review/`.
 
 **Leitner boxes** (the classic Karteikasten method): every learned word is in box 1–5. Words come back after 1, 2, 4, 8 or 16 days (`BOX_INTERVALS`).
 
@@ -641,7 +652,7 @@ Ready but not used yet (PNGs on the Desktop): thinking (der/die/das quiz), neutr
 
 1. **Reviews** first: learned words that are due today (or were missed earlier), oldest first. Answer hidden → Show meaning → Again / Got it.
 2. **New words** in groups of 5: **meet** the 5 words (answer shown: read, listen, Next), then **check** those 5 (answer hidden → Again / Got it). Got it = learned → box 1, back tomorrow.
-3. **Done** screen (dark, like the Today card) with today's totals, "Learn 10 more words" (white button) and Back to Home (white outline).
+3. **Done** screen (dark, like the Today card) with today's totals, "Learn 10 more words" (white button) and Back to Today (white outline).
 
 **Rules:**
 
@@ -668,8 +679,8 @@ Small tips that explain a feature the first time you see it (`src/lib/hints.ts` 
 
 | Screen | Points at | Tip |
 |---|---|---|
-| Home | Today card | Start here: 10 new words a day, and repeat older words before you would forget them |
-| Home | first lesson card | Or open a lesson to study it your way |
+| Today | Today card | Start here: 10 new words a day, and repeat older words before you would forget them |
+| Lessons | first lesson card | Open a lesson to study it your way |
 | Lesson | word type chips | Study just one kind of word, e.g. only verbs |
 | Lesson | the three study buttons | what Learning words / All words / Mastered words each mean |
 | Study | top bar (Flashcard switch) | Flashcard on hides the answer; Show meaning or Space to check |
@@ -783,8 +794,8 @@ Word type chips on the Lesson screen (`All 76`, `Nouns 43`, `Verbs 16`, …) lim
 
 - Shows only the types that exist in the lesson, with counts, e.g. `Verbs 16`. Order and names come from `wordTypesIn()` in `src/lib/vocabulary.ts`.
 - One type at a time; "All" is the default.
-- Not saved: it resets to "All" every visit, so a forgotten filter never hides words. (The Continue card on Home does bring back the word type of the last study session.)
-- The counts on the three study buttons follow the chosen type. The cover bar and the lesson percentages on Home stay per whole lesson.
+- Not saved: it resets to "All" every visit, so a forgotten filter never hides words. (The Continue line on Today does bring back the word type of the last study session.)
+- The counts on the three study buttons follow the chosen type. The cover bar and the lesson percentages on the Lessons screen stay per whole lesson.
 - Passed to Study as `&type=verb`; the Study screen does not show it (the card badge already shows the type).
 
 Order of filtering: lesson → word type → Learning/All/Mastered.
@@ -877,11 +888,17 @@ Important files currently include approximately:
 german-vocab-app/
 ├── src/
 │   ├── app/
-│   │   ├── page.tsx              ← Home screen (Continue, lessons, practice)
-│   │   ├── lesson/[id]/
-│   │   │   ├── page.tsx          ← /lesson/2 route (reads the lesson number)
-│   │   │   └── LessonOverview.tsx ← lesson screen (word type, direction,
-│   │   │                            study buttons)
+│   │   ├── (tabs)/               ← screens with the tab bar (not part
+│   │   │   │                        of the web address)
+│   │   │   ├── layout.tsx        ← adds the tab bar
+│   │   │   ├── page.tsx          ← Today screen (Daily review, Continue)
+│   │   │   ├── lessons/page.tsx  ← Lessons screen (all chapters)
+│   │   │   ├── practice/page.tsx ← Practice screen (coming soon)
+│   │   │   ├── profile/page.tsx  ← Profile screen
+│   │   │   └── lesson/[id]/
+│   │   │       ├── page.tsx      ← /lesson/2 route (reads the number)
+│   │   │       └── LessonOverview.tsx ← lesson screen (word type,
+│   │   │                            direction, study buttons)
 │   │   ├── review/
 │   │   │   ├── page.tsx          ← /review route
 │   │   │   └── ReviewSession.tsx ← Daily review screen (steps, answers)
@@ -893,6 +910,7 @@ german-vocab-app/
 │   │   ├── ListenButton.tsx      ← 🔊 button (pill or icon-only)
 │   │   ├── ExampleSentences.tsx  ← example sentence list
 │   │   ├── Hint.tsx              ← first-time tip (spotlight + bubble)
+│   │   ├── TabBar.tsx            ← tab bar (phones) / sidebar (desktop)
 │   │   ├── StudyTopBar.tsx       ← Study top bar + progress bar
 │   │   └── WordCard.tsx          ← one flashcard's content (used by
 │   │                                Study and Daily review)

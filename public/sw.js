@@ -14,7 +14,10 @@ const CACHE = "wortwerkstatt-v1";
 
 // The pages to keep for offline use (plus a page for each lesson, see
 // saveEverything)
-const PAGES = ["/", "/welcome", "/study", "/review", "/profile", "/lesson/all"];
+const PAGES = [
+  "/", "/lessons", "/practice", "/profile", "/welcome", "/study", "/review",
+  "/lesson/all",
+];
 
 const MASCOT = [
   "celebrating", "encouraging", "head", "peeking",

@@ -15,8 +15,7 @@ import { StudyStatus, loadStudyStatus, selectLesson } from "@/lib/vocabulary";
 // nothing to listen to.
 const noSubscribe = () => () => {};
 
-// The Profile screen, opened with the fox button at the top right of
-// Home. Your level, your overall progress and app settings. Later also
+// The Profile tab (the fox face in the tab bar). Your level, your overall progress and app settings. Later also
 // streak, stats and the daily goal (see "Future Features").
 export default function Profile() {
   const router = useRouter();
@@ -49,15 +48,8 @@ export default function Profile() {
 
   return (
     // Same layout as the Lesson screen: one centred column
-    <main className="min-h-screen flex justify-center px-4 pt-6 pb-8 sm:px-10 sm:pt-10">
+    <main className="flex justify-center px-4 pt-6 pb-8 sm:px-10 sm:pt-10">
       <div className="w-full max-w-md sm:max-w-lg">
-        <Link
-          href="/"
-          className="btn-secondary inline-flex items-center h-8 px-3 text-sm mb-2.5 sm:mb-4"
-        >
-          ← Home
-        </Link>
-
         {/* ---------- Cover: the fox, your level and progress ---------- */}
 
         <section className="rounded-3xl bg-graphite text-white shadow-[0_1px_2px_rgba(46,50,56,0.1),0_8px_24px_rgba(46,50,56,0.18)] p-3 sm:p-4 mb-4 sm:mb-5">

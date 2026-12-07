@@ -102,8 +102,8 @@ export default function LessonOverview({ lessonId }: LessonOverviewProps) {
               : "There is no lesson with this number."}
           </p>
 
-          <Link href="/" className="btn-primary inline-block px-6 py-2.5">
-            Back to Home
+          <Link href="/lessons" className="btn-primary inline-block px-6 py-2.5">
+            Back to Lessons
           </Link>
         </div>
       </main>
@@ -147,20 +147,20 @@ export default function LessonOverview({ lessonId }: LessonOverviewProps) {
   }
 
   return (
-    // Same top position as Home, so titles don't jump between pages.
+    // Same top position as the other tab screens, so titles don't jump between pages.
     // One centred column, the same width as the Study card, on all screens.
-    <main className="min-h-screen flex justify-center px-4 pt-6 pb-8 sm:px-10 sm:pt-10">
+    <main className="flex justify-center px-4 pt-6 pb-8 sm:px-10 sm:pt-10">
       <div className="w-full max-w-md sm:max-w-lg">
         <Link
-          href="/"
+          href="/lessons"
           className="btn-secondary inline-flex items-center h-8 px-3 text-sm mb-2.5 sm:mb-4"
         >
-          ← Home
+          ← Lessons
         </Link>
 
         {/* ---------- Cover ---------- */}
 
-        {/* Dark, like the Today card on Home */}
+        {/* Dark, like the Today card */}
         <section className="rounded-3xl bg-graphite text-white shadow-[0_1px_2px_rgba(46,50,56,0.1),0_8px_24px_rgba(46,50,56,0.18)] p-3 sm:p-4 mb-4 sm:mb-5">
           <div className="flex items-center gap-3.5">
             {/* Big lesson number */}

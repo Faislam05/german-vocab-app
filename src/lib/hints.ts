@@ -11,7 +11,7 @@ export const HINTS = {
     text: "Start here: learn 10 new words a day, and repeat older words just before you would forget them.",
   },
   "home-lessons": {
-    text: "Or open a lesson to study it your way: by word type, by direction, or only the words you're still learning.",
+    text: "Open a lesson to study it your way: by word type, by direction, or only the words you're still learning.",
   },
   "lesson-types": {
     text: "Study just one kind of word, e.g. only verbs. “All” studies every word of the lesson.",

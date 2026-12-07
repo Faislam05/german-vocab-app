@@ -264,7 +264,7 @@ function ReviewRunner({ lessons }: { lessons: LessonData[] }) {
               href="/"
               className="btn-outline-light flex items-center justify-center w-full h-12"
             >
-              Back to Home
+              Back to Today
             </Link>
           </div>
         </div>
@@ -280,14 +280,14 @@ function ReviewRunner({ lessons }: { lessons: LessonData[] }) {
   return (
     <main className="min-h-screen flex justify-center items-start p-2 sm:px-6 sm:pt-10 overflow-x-clip">
       <div className={`${cardStyle} ${cardFrame(step.word)} p-3 sm:p-5`}>
-        {/* Top bar: ← Home, what kind of card this is, and progress */}
+        {/* Top bar: ← Today, what kind of card this is, and progress */}
 
         <div className="flex items-center justify-between gap-2 whitespace-nowrap text-xs sm:text-sm mb-2">
           <Link
             href="/"
             className="btn-secondary inline-flex items-center h-8 px-3"
           >
-            ← Home
+            ← Today
           </Link>
 
           <span
